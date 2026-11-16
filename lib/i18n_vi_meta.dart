@@ -4,6 +4,22 @@ import 'i18n_vi.dart' show ViRule;
 
 const Map<String, String> kViMeta = {
   'Quests': 'Nhiệm vụ',
+  'Matrix': 'Ma trận',
+  'Eisenhower matrix': 'Ma trận Eisenhower',
+  'Do first': 'Làm ngay',
+  'Schedule': 'Lên lịch',
+  'Delegate': 'Ủy quyền',
+  'Eliminate': 'Loại bỏ',
+  'Urgent + Important': 'Gấp + Quan trọng',
+  'Not urgent + Important': 'Không gấp + Quan trọng',
+  'Urgent + Not important': 'Gấp + Không quan trọng',
+  'Not urgent + Not important': 'Không gấp + Không quan trọng',
+  'New note': 'Ghi chú mới',
+  'Write a note…': 'Viết ghi chú…',
+  'Tap + to add': 'Chạm + để thêm',
+  'Move to  ': 'Chuyển sang  ',
+  'Clear completed': 'Xóa việc đã xong',
+  'SAVE': 'LƯU',
   'Badges': 'Huy hiệu',
   'Daily quests': 'Nhiệm vụ hằng ngày',
   'Claim': 'Nhận',
@@ -45,6 +61,7 @@ const Map<String, String> kViMeta = {
 };
 
 final List<ViRule> kViMetaRules = [
+  ViRule(RegExp(r'^(\d+) open$'), (m) => '${m[1]} đang mở'),
   ViRule(RegExp(r'^(\d+)/(\d+) done$'), (m) => '${m[1]}/${m[2]} xong'),
   ViRule(RegExp(r'^(\d+)/(\d+) unlocked$'), (m) => 'Mở ${m[1]}/${m[2]}'),
   ViRule(RegExp(r'^Daily bonus: \+(\d+) XP and a free item when all 3 are claimed$'),

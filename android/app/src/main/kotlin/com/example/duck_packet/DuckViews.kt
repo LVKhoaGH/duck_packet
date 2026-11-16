@@ -2,6 +2,7 @@ package com.example.duck_packet
 
 import android.app.PendingIntent
 import android.content.Context
+import android.content.Intent
 import android.graphics.Color
 import android.view.View
 import android.widget.RemoteViews
@@ -219,6 +220,49 @@ object DuckViews {
             else -> "💤"
         }
         rv.setTextViewText(R.id.mBadge, "$tier $streak")
+        return rv
+    }
+
+    private val EIS_C = intArrayOf(R.id.eisC0, R.id.eisC1, R.id.eisC2, R.id.eisC3)
+    private val EIS_T = intArrayOf(R.id.eisT0, R.id.eisT1, R.id.eisT2, R.id.eisT3)
+    private val EIS_B = intArrayOf(R.id.eisB0, R.id.eisB1, R.id.eisB2, R.id.eisB3)
+    private val EIS_COL = arrayOf(RED, BLUE, ORANGE, "#9AA5B1")
+    private val EIS_EN = arrayOf("DO FIRST", "SCHEDULE", "DELEGATE", "ELIMINATE")
+    private val EIS_VI = arrayOf("LÀM NGAY", "LÊN LỊCH", "ỦY QUYỀN", "LOẠI BỎ")
+
+    // 6) Ma trận Eisenhower 2x2: chạm một ô để mở app và thêm ghi chú vào ô đó
+    fun eis(ctx: Context): RemoteViews {
+        val vi = DuckData.vi()
+        val dark = DuckData.isDark(ctx)
+        val rv = RemoteViews(ctx.packageName, R.layout.duck_eis_widget)
+        rv.setInt(R.id.root, "setBackgroundResource", if (dark) R.drawable.bg_dark else R.drawable.bg_eis_light)
+        val open = Array(4) { ArrayList<String>() }
+        try {
+            val arr = JSONArray(DuckData.sp(ctx).getString("eis", "[]") ?: "[]")
+            for (i in 0 until arr.length()) {
+                val o = arr.getJSONObject(i)
+                val q = o.optInt("q", 0)
+                if (q in 0..3 && o.optInt("d", 0) != 1) open[q].add(o.optString("t"))
+            }
+        } catch (e: Exception) {
+        }
+        val ink = c(if (dark) "#E8EAED" else "#3C3C3C")
+        val names = if (vi) EIS_VI else EIS_EN
+        for (q in 0..3) {
+            val n = open[q].size
+            rv.setTextViewText(EIS_T[q], if (n > 0) "${names[q]} · $n" else names[q])
+            rv.setTextColor(EIS_T[q], c(EIS_COL[q]))
+            val body = if (n == 0) "+" else open[q].take(3).joinToString("\n") { "• $it" }
+            rv.setTextViewText(EIS_B[q], body)
+            rv.setTextColor(EIS_B[q], ink)
+            val intent = Intent(ctx, MainActivity::class.java)
+            intent.putExtra("eis_q", q)
+            intent.flags = Intent.FLAG_ACTIVITY_SINGLE_TOP or Intent.FLAG_ACTIVITY_CLEAR_TOP
+            val pi = PendingIntent.getActivity(
+                ctx, 200 + q, intent, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+            )
+            rv.setOnClickPendingIntent(EIS_C[q], pi)
+        }
         return rv
     }
 }

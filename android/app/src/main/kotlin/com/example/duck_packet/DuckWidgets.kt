@@ -27,3 +27,9 @@ class DuckMiniWidget : AppWidgetProvider() {
         for (id in appWidgetIds) appWidgetManager.updateAppWidget(id, DuckViews.mini(context))
     }
 }
+
+class DuckEisWidget : AppWidgetProvider() {
+    override fun onUpdate(context: Context, appWidgetManager: AppWidgetManager, appWidgetIds: IntArray) {
+        for (id in appWidgetIds) appWidgetManager.updateAppWidget(id, DuckViews.eis(context))
+    }
+}

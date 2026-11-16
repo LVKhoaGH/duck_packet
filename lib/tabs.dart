@@ -5,6 +5,7 @@ import 'bag.dart';
 import 'duck.dart';
 import 'backup_service.dart';
 import 'bag_screen.dart';
+import 'eisenhower.dart';
 import 'extras.dart';
 import 'history.dart';
 import 'settings_screen.dart';
@@ -131,6 +132,7 @@ class ProfileTab extends ConsumerWidget {
     final bag = ref.watch(bagProvider);
     final meta = ref.watch(metaProvider);
     final claimable = questsClaimable(meta);
+    final eisOpen = ref.watch(eisProvider).where((e) => !e.done).length;
     final badgesGot = kAch.where((a) => meta.ach.containsKey(a.id)).length;
     final title = titleFor(stats.xp);
     final duck = ref.watch(duckProvider);
@@ -256,6 +258,9 @@ class ProfileTab extends ConsumerWidget {
         const SizedBox(width: 10),
         _tile(Icons.military_tech_rounded, AppColors.error, 'Badges', '$badgesGot/${kAch.length} unlocked',
             () => Navigator.push(context, slideUpRoute(const BadgesScreen()))),
+        const SizedBox(width: 10),
+        _tile(Icons.grid_view_rounded, AppColors.secondary, 'Matrix', '$eisOpen open',
+            () => Navigator.push(context, slideUpRoute(const EisenhowerScreen()))),
       ]),
       const SizedBox(height: 14),
       const _Fold(title: 'Progress chart', child: ProgressChartCard()),

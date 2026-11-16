@@ -7,6 +7,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 
+import 'eisenhower.dart' show openEisenhower;
 import 'library.dart' show courseProvider;
 import 'providers.dart';
 import 'quests.dart' show metaProvider, questsDoneCount;
@@ -29,10 +30,27 @@ Future<void> setExamDate(WidgetRef ref, String v) async {
   await syncHomeWidget(ref);
 }
 
+bool _wired = false;
+
+/// Nhận lệnh "mở màn Eisenhower" khi người dùng chạm một ô của widget.
+void _wire() {
+  if (_wired) return;
+  _wired = true;
+  _ch.setMethodCallHandler((call) async {
+    if (call.method == 'openEis') {
+      final q = (call.arguments as num?)?.toInt();
+      if (!openEisenhower(q)) throw PlatformException(code: 'nonav');
+      return true;
+    }
+    return null;
+  });
+}
+
 String _cut(String s, int n) => s.length <= n ? s : '${s.substring(0, n - 1)}…';
 
 Future<void> syncHomeWidget(WidgetRef ref) async {
   if (kIsWeb || defaultTargetPlatform != TargetPlatform.android) return;
+  _wire();
   try {
     final s = ref.read(statsProvider);
     final study = ref.read(studyProvider);
@@ -79,7 +97,11 @@ Future<void> syncHomeWidget(WidgetRef ref) async {
       'weak': weak,
       'theme': ref.read(settingsProvider).theme,
       'quests': questsDoneCount(ref.read(metaProvider)),
+      'eis': '${box.get('x_eis', defaultValue: '[]')}',
     });
+    // Mở app từ widget lúc app chưa chạy: lấy ô đã chạm
+    final p = await _ch.invokeMethod('getPending');
+    if (p is int && p >= 0) openEisenhower(p);
   } catch (_) {
     // widget chưa được thêm hoặc kênh chưa có: bỏ qua
   }

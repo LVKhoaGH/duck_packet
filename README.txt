@@ -1,17 +1,5 @@
-DuckPacket v14 - Eisenhower Matrix (ghi chu 4 o) + widget Android
-CHUA BIEN DICH. Dung han app, flutter pub get (khong them package), chay lai.
-
-FILE MOI:
- lib/eisenhower.dart
- android/app/src/main/res/layout/duck_eis_widget.xml
- android/app/src/main/res/xml/duck_eis_info.xml
- android/app/src/main/res/drawable/eis_q0.xml .. eis_q3.xml, bg_eis_light.xml
-FILE DE:
- lib/widget_sync.dart, lib/tabs.dart (CRLF giu nguyen), lib/i18n_vi_meta.dart
- android/app/src/main/AndroidManifest.xml
- android/app/src/main/kotlin/com/example/duck_packet/MainActivity.kt, DuckData.kt, DuckViews.kt, DuckWidgets.kt
-KHONG XOA FILE NAO.
-
-CACH DUNG: Profile -> o "Matrix" (hoac them widget "DuckPacket - Eisenhower").
-Cham 1 o tren widget -> app mo hop them ghi chu da chon san o do -> luu -> tu thoat.
-Trong app: cham dong = xong/chua, giu lau = chuyen o / xoa. Du lieu o Hive x_eis (Backup tu gom).
+DuckPacket v16 (CONG DON v14+v15). CHUA BIEN DICH. Dung han app, chay lai. Khong xoa file nao.
+FILE MOI: lib/outline.dart, samples/bilingual_sample.json, samples/outline_sample.txt (chi de thu, khong phai asset)
+FILE DE : lib/models.dart, lib/home_screen.dart, lib/game_session_screen.dart, lib/i18n_vi_meta.dart,
+          lib/tabs.dart, lib/session_save.dart (tu v15)
+Viec 1: nut EN/VI khi lam bai (chi hien khi cau co ban _en). Viec 3: icon de cuong tren thanh tren cung.

@@ -15,6 +15,7 @@ import 'models.dart';
 import 'providers.dart';
 import 'quests.dart';
 import 'quests_screen.dart';
+import 'session_save.dart';
 import 'sfx.dart';
 import 'study.dart';
 import 'theme.dart';
@@ -113,6 +114,7 @@ class ProfileTab extends ConsumerWidget {
       ref.read(historyProvider.notifier).reset();
       ref.read(bagProvider.notifier).reset();
       ref.read(metaProvider.notifier).reset();
+      clearSessionSaves();
       ref.read(duckProvider.notifier).reset();
       ref.read(duckMuscleProvider.notifier).reset();
     }

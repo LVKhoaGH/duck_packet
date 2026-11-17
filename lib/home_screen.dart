@@ -12,6 +12,7 @@ import 'history.dart';
 import 'library.dart';
 import 'library_screen.dart';
 import 'learn_tab.dart';
+import 'outline.dart';
 import 'models.dart';
 import 'practice_tab.dart';
 import 'providers.dart';
@@ -257,6 +258,15 @@ class _TopBar extends ConsumerWidget {
           padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
           decoration: duoCard(border: AppColors.secondary, radius: 12),
           child: Text(label, style: const TextStyle(color: AppColors.secondary, fontWeight: FontWeight.w700)),
+        ),
+        const SizedBox(width: 6),
+        InkWell(
+          borderRadius: BorderRadius.circular(12),
+          onTap: () => Navigator.push(context, slideUpRoute(const OutlineScreen())),
+          child: Padding(
+            padding: const EdgeInsets.all(6),
+            child: Icon(Icons.notes_rounded, size: 26, color: AppColors.icon),
+          ),
         ),
         const Spacer(),
         if (bag.boost > 0) ...[

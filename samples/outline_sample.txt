@@ -1,0 +1,8 @@
+# CCNP ENCOR 350-401
+## Ke hoach on thi
+1.0 Architecture (15%)
+  - Enterprise design: 2-tier, 3-tier, fabric
+  - SD-WAN, SD-Access
+3.0 Infrastructure (30%)
+  - OSPF, EIGRP, BGP
+    - LSA types 1, 2, 3, 5

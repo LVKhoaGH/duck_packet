@@ -1,8 +1,10 @@
+import 'dart:convert';
 import 'dart:math';
 import 'package:flutter/material.dart' hide Text;
 import 'i18n.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:hive_flutter/hive_flutter.dart';
 import 'ai_chat.dart';
 import 'bag.dart';
 import 'duck.dart';
@@ -43,6 +45,8 @@ class _GameSessionScreenState extends ConsumerState<GameSessionScreen> {
   int _acc = 0, _earnedXp = 0;
   bool _boosted = false;
   final Stopwatch _sw = Stopwatch()..start();
+  bool _en = !AppLang.vi; // hiển thị nội dung tiếng Anh (nếu câu có bản _en); mặc định theo Settings
+  int _baseSecs = 0; // giây đã làm ở lần trước (khi tiếp tục bài dở)
   final List<String> _qids = [];
   final List<bool> _oks = [];
   int _labsPassed = 0;
@@ -56,6 +60,101 @@ class _GameSessionScreenState extends ConsumerState<GameSessionScreen> {
   final Map<Question, int> _retries = {};
   int _correctCount = 0;
   int get _total => widget.node.questions.length;
+
+  // ───────────── lưu / tiếp tục bài làm dở (chỉ cho bài của một node: câu hỏi cố định) ─────────────
+  String get _saveKey => 'x_sess_${widget.node.id}';
+  String get _sig => widget.node.questions.map(qidOf).join(',');
+
+  @override
+  void initState() {
+    super.initState();
+    if (_isNode) WidgetsBinding.instance.addPostFrameCallback((_) => _offerResume());
+  }
+
+  void _saveProgress() {
+    if (!_isNode) return;
+    Hive.box('stats').put(
+      _saveKey,
+      jsonEncode({
+        'sig': _sig,
+        'i': _index,
+        'c': _combo,
+        'b': _bestCombo,
+        'm': _mistakes,
+        'cc': _correctCount,
+        'lp': _labsPassed,
+        'q': _queue.map(qidOf).toList(),
+        'r': {for (final e in _retries.entries) qidOf(e.key): e.value},
+        'qi': _qids,
+        'ok': _oks.map((e) => e ? 1 : 0).toList(),
+        's': _sw.elapsed.inSeconds + _baseSecs,
+      }),
+    );
+  }
+
+  void _clearSaved() => Hive.box('stats').delete(_saveKey);
+
+  Future<void> _offerResume() async {
+    Map<String, dynamic>? s;
+    try {
+      final raw = Hive.box('stats').get(_saveKey);
+      if (raw is String && raw.isNotEmpty) s = jsonDecode(raw) as Map<String, dynamic>;
+    } catch (_) {}
+    if (s == null) return;
+    final byId = <String, Question>{for (final q in widget.node.questions) qidOf(q): q};
+    final qList = ((s['q'] as List?) ?? const []).map((e) => '$e').toList();
+    final idx = (s['i'] as num?)?.toInt() ?? 0;
+    final valid = s['sig'] == _sig && qList.isNotEmpty && idx > 0 && idx < qList.length && qList.every(byId.containsKey);
+    if (!valid) {
+      _clearSaved();
+      return;
+    }
+    if (!mounted) return;
+    final cont = await showDialog<bool>(
+      context: context,
+      barrierDismissible: false,
+      builder: (ctx) => AlertDialog(
+        backgroundColor: AppColors.surface,
+        title: Text('Continue where you left off?', style: TextStyle(fontWeight: FontWeight.w700, color: AppColors.ink)),
+        content: Text('You were on question ${idx + 1} of ${qList.length}',
+            style: TextStyle(fontWeight: FontWeight.w600, color: AppColors.sub)),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(ctx, false), child: Text('START OVER')),
+          TextButton(onPressed: () => Navigator.pop(ctx, true), child: Text('CONTINUE')),
+        ],
+      ),
+    );
+    if (!mounted) return;
+    if (cont != true) {
+      _clearSaved();
+      return;
+    }
+    setState(() {
+      _queue
+        ..clear()
+        ..addAll(qList.map((id) => byId[id]!));
+      _retries.clear();
+      ((s!['r'] as Map?) ?? const {}).forEach((k, v) {
+        final q = byId['$k'];
+        if (q != null) _retries[q] = (v as num).toInt();
+      });
+      _qids
+        ..clear()
+        ..addAll(((s['qi'] as List?) ?? const []).map((e) => '$e'));
+      _oks
+        ..clear()
+        ..addAll(((s['ok'] as List?) ?? const []).map((e) => e == 1));
+      _index = idx;
+      _combo = (s['c'] as num?)?.toInt() ?? 0;
+      _bestCombo = (s['b'] as num?)?.toInt() ?? 0;
+      _mistakes = (s['m'] as num?)?.toInt() ?? 0;
+      _correctCount = (s['cc'] as num?)?.toInt() ?? 0;
+      _labsPassed = (s['lp'] as num?)?.toInt() ?? 0;
+      _baseSecs = (s['s'] as num?)?.toInt() ?? 0;
+      _ready = false;
+      _correct = false;
+    });
+  }
 
   void _onAnswer(bool ready, bool correct) {
     if (_ready != ready || _correct != correct) {
@@ -153,7 +252,7 @@ class _GameSessionScreenState extends ConsumerState<GameSessionScreen> {
       clipBehavior: Clip.none,
       backgroundColor: ok ? AppColors.success : AppColors.error,
       shape: const RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(24))),
-      builder: (ctx) => _sheet(ctx, q, ok),
+      builder: (ctx) => _sheet(ctx, _en ? q.toEn() : q, ok),
     );
     if (!mounted) return;
 
@@ -170,10 +269,12 @@ class _GameSessionScreenState extends ConsumerState<GameSessionScreen> {
         _ready = false;
         _correct = false;
       });
+      _saveProgress();
     }
   }
 
   void _finish() {
+    _clearSaved();
     final total = _total;
     _firstToday = !ref.read(statsProvider).practicedToday;
     _acc = ((total - min(_mistakes, total)) / total * 100).round();
@@ -203,7 +304,7 @@ class _GameSessionScreenState extends ConsumerState<GameSessionScreen> {
       total: total,
       mistakes: min(_mistakes, total),
       acc: _acc,
-      seconds: _sw.elapsed.inSeconds,
+      seconds: _sw.elapsed.inSeconds + _baseSecs,
       bestCombo: _bestCombo,
       earnedXp: _earnedXp,
       labsPassed: _labsPassed,
@@ -261,6 +362,9 @@ class _GameSessionScreenState extends ConsumerState<GameSessionScreen> {
                         Text(_answerText(q), style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 15)),
                       ]),
                     ),
+                  ],
+                  // Giải thích cho CẢ câu đúng lẫn câu sai
+                  if (q.explanation.isNotEmpty) ...[
                     const SizedBox(height: 10),
                     Text(q.explanation, style: const TextStyle(color: Colors.white, fontSize: 15, height: 1.4)),
                   ],
@@ -309,6 +413,7 @@ class _GameSessionScreenState extends ConsumerState<GameSessionScreen> {
     if (_finished) return _summary(total);
 
     final q = _queue[_index];
+    final lq = _en ? q.toEn() : q;
     final isRetry = _queue.indexOf(q) < _index;
     return Scaffold(
       backgroundColor: AppColors.surface,
@@ -337,6 +442,27 @@ class _GameSessionScreenState extends ConsumerState<GameSessionScreen> {
                     ? ProgressBar3D(1 - _correctCount / total, track: AppColors.line, fill: AppColors.error)
                     : ProgressBar3D(_correctCount / total, track: AppColors.line),
               ),
+              if (q.hasEn)
+                Padding(
+                  padding: const EdgeInsets.only(left: 10),
+                  child: GestureDetector(
+                    onTap: () => setState(() {
+                      _en = !_en;
+                      _ready = false;
+                      _correct = false;
+                    }),
+                    child: Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                      decoration: BoxDecoration(
+                        color: AppColors.tint,
+                        borderRadius: BorderRadius.circular(20),
+                        border: Border.all(color: AppColors.primary, width: 2),
+                      ),
+                      child: Text(_en ? 'EN' : 'VI',
+                          style: const TextStyle(color: AppColors.primaryShadow, fontWeight: FontWeight.w700, fontSize: 13)),
+                    ),
+                  ),
+                ),
               AnimatedSize(
                 duration: const Duration(milliseconds: 250),
                 child: _combo >= 2
@@ -373,7 +499,7 @@ class _GameSessionScreenState extends ConsumerState<GameSessionScreen> {
                   ),
                 ),
                 child: KeyedSubtree(
-                  key: ValueKey(_index),
+                  key: ValueKey('$_index${_en ? 'e' : 'v'}'),
                   child: Shake(
                     trigger: _shake,
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -389,30 +515,30 @@ class _GameSessionScreenState extends ConsumerState<GameSessionScreen> {
                       Text(_instruction(q), style: TextStyle(fontSize: 24, fontWeight: FontWeight.w700, color: AppColors.ink)),
                       const SizedBox(height: 16),
                       _PromptBubble(
-                        text: q.prompt,
+                        text: lq.prompt,
                         mood: _combo >= 3 ? DuckMood.happy : DuckMood.idle,
                       ),
                       const SizedBox(height: 24),
                       if (q.type == 'reorder')
-                        ReorderQuestion(q: q, onAnswer: _onAnswer)
+                        ReorderQuestion(q: lq, onAnswer: _onAnswer)
                       else if (q.type == 'match_pairs')
-                        MatchQuestion(q: q, onAnswer: _onAnswer)
+                        MatchQuestion(q: lq, onAnswer: _onAnswer)
                       else if (q.type == 'fill_code')
-                        FillCodeQuestion(q: q, onAnswer: _onAnswer)
+                        FillCodeQuestion(q: lq, onAnswer: _onAnswer)
                       else if (q.type == 'multiple_choice')
-                        MultipleChoiceQuestion(q: q, onAnswer: _onAnswer)
+                        MultipleChoiceQuestion(q: lq, onAnswer: _onAnswer)
                       else if (q.type == 'categorize')
-                        CategorizeQuestion(q: q, onAnswer: _onAnswer)
+                        CategorizeQuestion(q: lq, onAnswer: _onAnswer)
                       else if (q.type == 'multi_select')
-                        MultiSelectQuestion(q: q, onAnswer: _onAnswer)
+                        MultiSelectQuestion(q: lq, onAnswer: _onAnswer)
                       else if (q.type == 'lab')
-                        LabQuestion(q: q, onAnswer: _onAnswer)
+                        LabQuestion(q: lq, onAnswer: _onAnswer)
                       else if (q.type == 'show_output')
-                        ShowOutputQuestion(q: q, onAnswer: _onAnswer)
+                        ShowOutputQuestion(q: lq, onAnswer: _onAnswer)
                       else if (q.type == 'route_predict')
-                        RoutePredictQuestion(q: q, onAnswer: _onAnswer)
+                        RoutePredictQuestion(q: lq, onAnswer: _onAnswer)
                       else if (q.type == 'topology_drag')
-                        TopologyDragQuestion(q: q, onAnswer: _onAnswer)
+                        TopologyDragQuestion(q: lq, onAnswer: _onAnswer)
                       else
                         Text('Unsupported question type: ${q.type}'),
                     ]),

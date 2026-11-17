@@ -4,6 +4,14 @@ import 'i18n_vi.dart' show ViRule;
 
 const Map<String, String> kViMeta = {
   'Quests': 'Nhiệm vụ',
+  'Course outline': 'Đề cương khóa học',
+  'Import outline (.txt)': 'Nhập đề cương (.txt)',
+  'No outline yet. Import a .txt or .md file with your course notes.': 'Chưa có đề cương. Hãy nhập file .txt hoặc .md chứa ghi chú khóa học.',
+  'Remove outline?': 'Xóa đề cương?',
+  'Could not read the file': 'Không đọc được file',
+  'Continue where you left off?': 'Tiếp tục bài đang làm dở?',
+  'START OVER': 'LÀM LẠI TỪ ĐẦU',
+  'CONTINUE': 'TIẾP TỤC',
   'Matrix': 'Ma trận',
   'Eisenhower matrix': 'Ma trận Eisenhower',
   'Do first': 'Làm ngay',
@@ -61,6 +69,7 @@ const Map<String, String> kViMeta = {
 };
 
 final List<ViRule> kViMetaRules = [
+  ViRule(RegExp(r'^You were on question (\d+) of (\d+)$'), (m) => 'Bạn đang ở câu ${m[1]} trên ${m[2]}'),
   ViRule(RegExp(r'^(\d+) open$'), (m) => '${m[1]} đang mở'),
   ViRule(RegExp(r'^(\d+)/(\d+) done$'), (m) => '${m[1]}/${m[2]} xong'),
   ViRule(RegExp(r'^(\d+)/(\d+) unlocked$'), (m) => 'Mở ${m[1]}/${m[2]}'),

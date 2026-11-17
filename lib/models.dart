@@ -53,6 +53,57 @@ class Question {
         raw: Map<String, dynamic>.from(j),
       );
 
+  /// Có nội dung tiếng Anh tùy chọn (prompt_en, explanation_en, options_en, items_en, pairs_en, template_en)?
+  bool get hasEn =>
+      raw.containsKey('prompt_en') ||
+      raw.containsKey('explanation_en') ||
+      raw.containsKey('options_en') ||
+      raw.containsKey('items_en') ||
+      raw.containsKey('pairs_en') ||
+      raw.containsKey('template_en');
+
+  /// Bản tiếng Anh của câu hỏi. Trường nào không có bản _en (hoặc sai độ dài) thì giữ tiếng Việt.
+  /// Các danh sách _en phải CÙNG THỨ TỰ với bản gốc; đáp án đúng tự suy ra theo vị trí.
+  Question toEn() {
+    if (!hasEn) return this;
+    List<String> strs(String k) => ((raw[k] as List?) ?? const []).map((e) => '$e').toList();
+    String one(String k, String d) {
+      final v = '${raw[k] ?? ''}'.trim();
+      return v.isEmpty ? d : v;
+    }
+
+    final oEn = strs('options_en');
+    final useOpt = oEn.isNotEmpty && oEn.length == options.length;
+    String mapOne(String a) {
+      final i = options.indexOf(a);
+      return (useOpt && i >= 0) ? oEn[i] : a;
+    }
+
+    final iEn = strs('items_en');
+    final useItems = iEn.isNotEmpty && iEn.length == items.length;
+    var pEn = pairs;
+    try {
+      final pr = raw['pairs_en'];
+      if (pr is List && pr.isNotEmpty && pr.length == pairs.length) {
+        pEn = pr.map((e) => PairItem.fromJson(Map<String, dynamic>.from(e))).toList();
+      }
+    } catch (_) {}
+    return Question(
+      type: type,
+      prompt: one('prompt_en', prompt),
+      explanation: one('explanation_en', explanation),
+      items: useItems ? iEn : items,
+      options: useOpt ? oEn : options,
+      correctOrder: correctOrder,
+      pairs: pEn,
+      template: one('template_en', template),
+      correctAnswer: mapOne(correctAnswer),
+      correctAnswers: correctAnswers.map(mapOne).toList(),
+      lab: lab,
+      raw: raw,
+    );
+  }
+
   Map<String, dynamic> toJson() => {
         ...raw,
         'type': type,

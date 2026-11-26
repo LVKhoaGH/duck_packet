@@ -147,6 +147,7 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
   List<_ExamItem> _items = [];
   int _i = 0;
   bool _ready = false, _correct = false;
+  bool _en = !AppLang.vi; // show the English text of a question (if it has *_en); default follows Settings
   int _left = 0; // seconds
   Timer? _timer;
 
@@ -453,6 +454,7 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
   Widget _run() {
     final it = _items[_i];
     final q = it.q;
+    final lq = _en ? q.toEn() : q; // what the student sees; grading/records still use the original q
     final last = _i + 1 >= _items.length;
     final low = _left <= 300;
     return SafeArea(
@@ -462,6 +464,27 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
           child: Row(children: [
             IconButton(icon: Icon(Icons.close_rounded, size: 30, color: AppColors.icon), onPressed: _confirmQuit),
             Expanded(child: ProgressBar3D(_i / _items.length, track: AppColors.line)),
+            if (q.hasEn)
+              Padding(
+                padding: const EdgeInsets.only(left: 10),
+                child: GestureDetector(
+                  onTap: () => setState(() {
+                    _en = !_en;
+                    _ready = false;
+                    _correct = false;
+                  }),
+                  child: Container(
+                    padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                    decoration: BoxDecoration(
+                      color: AppColors.tint,
+                      borderRadius: BorderRadius.circular(20),
+                      border: Border.all(color: AppColors.primary, width: 2),
+                    ),
+                    child: Text(_en ? 'EN' : 'VI',
+                        style: const TextStyle(color: AppColors.primaryShadow, fontWeight: FontWeight.w700, fontSize: 13)),
+                  ),
+                ),
+              ),
             if (_timed) ...[
             const SizedBox(width: 10),
             Container(
@@ -484,7 +507,7 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
           child: SingleChildScrollView(
             padding: const EdgeInsets.fromLTRB(20, 12, 20, 20),
             child: KeyedSubtree(
-              key: ValueKey(_i),
+              key: ValueKey('$_i${_en ? 'e' : 'v'}'),
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text('Question ${_i + 1} of ${_items.length}',
                     style: TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: AppColors.faint)),
@@ -495,29 +518,29 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
                   width: double.infinity,
                   padding: const EdgeInsets.all(14),
                   decoration: duoCard(border: AppColors.line, shadow: Colors.transparent),
-                  child: Text(q.prompt, style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.ink)),
+                  child: Text(lq.prompt, style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.ink)),
                 ),
                 const SizedBox(height: 22),
                 if (q.type == 'reorder')
-                  ReorderQuestion(q: q, onAnswer: _onAnswer)
+                  ReorderQuestion(q: lq, onAnswer: _onAnswer)
                 else if (q.type == 'match_pairs')
-                  MatchQuestion(q: q, onAnswer: _onAnswer)
+                  MatchQuestion(q: lq, onAnswer: _onAnswer)
                 else if (q.type == 'fill_code')
-                  FillCodeQuestion(q: q, onAnswer: _onAnswer)
+                  FillCodeQuestion(q: lq, onAnswer: _onAnswer)
                 else if (q.type == 'multiple_choice')
-                  MultipleChoiceQuestion(q: q, onAnswer: _onAnswer)
+                  MultipleChoiceQuestion(q: lq, onAnswer: _onAnswer)
                 else if (q.type == 'categorize')
-                  CategorizeQuestion(q: q, onAnswer: _onAnswer)
+                  CategorizeQuestion(q: lq, onAnswer: _onAnswer)
                 else if (q.type == 'multi_select')
-                  MultiSelectQuestion(q: q, onAnswer: _onAnswer)
+                  MultiSelectQuestion(q: lq, onAnswer: _onAnswer)
                 else if (q.type == 'lab')
-                  LabQuestion(q: q, onAnswer: _onAnswer)
+                  LabQuestion(q: lq, onAnswer: _onAnswer)
                 else if (q.type == 'show_output')
-                  ShowOutputQuestion(q: q, onAnswer: _onAnswer)
+                  ShowOutputQuestion(q: lq, onAnswer: _onAnswer)
                 else if (q.type == 'route_predict')
-                  RoutePredictQuestion(q: q, onAnswer: _onAnswer)
+                  RoutePredictQuestion(q: lq, onAnswer: _onAnswer)
                 else if (q.type == 'topology_drag')
-                  TopologyDragQuestion(q: q, onAnswer: _onAnswer)
+                  TopologyDragQuestion(q: lq, onAnswer: _onAnswer)
                 else
                   Text('Unsupported question type: ${q.type}'),
               ]),

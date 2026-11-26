@@ -4,6 +4,8 @@ import 'i18n_vi.dart' show ViRule;
 
 const Map<String, String> kViMeta = {
   'Quests': 'Nhiệm vụ',
+  'Your progress is saved. You can continue this lesson later.': 'Tiến độ đã được lưu. Bạn có thể tiếp tục bài này sau.',
+  'SAVE & EXIT': 'LƯU & THOÁT',
   'Course outline': 'Đề cương khóa học',
   'Import outline (.txt)': 'Nhập đề cương (.txt)',
   'No outline yet. Import a .txt or .md file with your course notes.': 'Chưa có đề cương. Hãy nhập file .txt hoặc .md chứa ghi chú khóa học.',

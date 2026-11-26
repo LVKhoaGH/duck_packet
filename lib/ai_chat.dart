@@ -45,7 +45,7 @@ Future<void> showAiSheet(BuildContext context, {String? contextText}) {
     context: context,
     isScrollControlled: true,
     useSafeArea: true,
-    backgroundColor: Colors.white,
+    backgroundColor: AppColors.surface,
     clipBehavior: Clip.antiAlias,
     constraints: const BoxConstraints(maxWidth: 720),
     shape: const RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(24))),
@@ -133,16 +133,21 @@ class _AiSheetState extends ConsumerState<AiSheet> {
     });
     try {
       await AiService.ask([AiMsg(true, 'Reply with the single word: OK')], only: [k]);
-      await _saved(k);
+      await _saved(_withFixed(k));
     } on AiError catch (e) {
       if (e.status == 429) {
-        await _saved(k); // key hợp lệ nhưng đang hết lượt: vẫn lưu
+        await _saved(_withFixed(k)); // key hợp lệ nhưng đang hết lượt: vẫn lưu
       } else if (mounted) {
         setState(() => _setupErr = e.message);
       }
     } finally {
       if (mounted) setState(() => _testing = false);
     }
+  }
+
+  AiKey _withFixed(AiKey k) {
+    final fx = AiService.fixedModel(k.id); // model Gemini tự dò được khi model gõ vào đã bị ngừng
+    return fx == null ? k : AiKey(id: k.id, provider: k.provider, key: k.key, model: fx, base: k.base);
   }
 
   Future<void> _saved(AiKey k) async {
@@ -365,7 +370,7 @@ class _AiSheetState extends ConsumerState<AiSheet> {
               'Giữ key riêng tư: không chia sẻ, không đăng lên GitHub hay ảnh chụp màn hình. Gói miễn phí có giới hạn lượt dùng, '
                   'và một số nhà cung cấp có thể dùng nội dung của gói miễn phí để cải thiện sản phẩm, nên đừng gửi dữ liệu riêng tư. '
                   'Key chỉ lưu trên thiết bị này. Hãy dùng key của chính bạn: tạo nhiều tài khoản chỉ để né giới hạn có thể vi phạm quy định của nhà cung cấp.'),
-          style: const TextStyle(fontSize: 13, height: 1.35, color: Color(0xFF7A5B00)),
+          style: TextStyle(fontSize: 13, height: 1.35, color: AppColors.dark ? const Color(0xFFFFD36B) : const Color(0xFF7A5B00)),
         ),
       ),
       const SizedBox(height: 16),

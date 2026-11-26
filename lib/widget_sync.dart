@@ -1,4 +1,4 @@
-// widget_sync.dart  (ĐÈ BẢN CŨ)  Gửi dữ liệu sang 5 widget Android qua kênh "duckpacket/widget".
+// widget_sync.dart  (ĐÈ BẢN CŨ)  Gửi dữ liệu sang các widget Android qua kênh "duckpacket/widget".
 // Trên web / Windows không làm gì (chỉ lưu ngày thi).
 import 'dart:convert';
 
@@ -10,7 +10,7 @@ import 'package:hive_flutter/hive_flutter.dart';
 import 'eisenhower.dart' show openEisenhower;
 import 'library.dart' show courseProvider;
 import 'providers.dart';
-import 'quests.dart' show metaProvider, questsDoneCount;
+import 'quests.dart' show metaProvider, questsClaimable, questsDoneCount;
 import 'settings.dart';
 import 'study.dart';
 
@@ -97,6 +97,7 @@ Future<void> syncHomeWidget(WidgetRef ref) async {
       'weak': weak,
       'theme': ref.read(settingsProvider).theme,
       'quests': questsDoneCount(ref.read(metaProvider)),
+      'qclaim': questsClaimable(ref.read(metaProvider)),
       'eis': '${box.get('x_eis', defaultValue: '[]')}',
     });
     // Mở app từ widget lúc app chưa chạy: lấy ô đã chạm

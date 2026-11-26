@@ -37,7 +37,7 @@ object DuckData {
         val e = sp(ctx).edit()
         fun int(k: String) { if (a.containsKey(k)) e.putInt(k, (a[k] as? Number)?.toInt() ?: 0) }
         fun str(k: String, d: String) { if (a.containsKey(k)) e.putString(k, a[k] as? String ?: d) }
-        int("streak"); int("freezes"); int("wrong"); int("quests")
+        int("streak"); int("freezes"); int("wrong"); int("quests"); int("qclaim")
         str("lastDay", ""); str("days", ""); str("glossary", "[]"); str("dueDays", "")
         str("exam", ""); str("weak", ""); str("theme", "auto"); str("eis", "[]")
         if (a.containsKey("dueDays")) {
@@ -148,6 +148,7 @@ object DuckData {
         upd(ctx, mgr, DuckExamWidget::class.java) { DuckViews.exam(it) }
         upd(ctx, mgr, DuckMiniWidget::class.java) { DuckViews.mini(it) }
         upd(ctx, mgr, DuckEisWidget::class.java) { DuckViews.eis(it) }
+        upd(ctx, mgr, DuckQuestsWidget::class.java) { DuckViews.quests(it) }
     }
 
     private fun upd(ctx: Context, mgr: AppWidgetManager, cls: Class<*>, build: (Context) -> RemoteViews) {

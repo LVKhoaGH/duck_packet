@@ -27,7 +27,7 @@ class AiProvider {
 
 /// Tên model do nhà cung cấp đổi thường xuyên: người dùng sửa được khi thêm key.
 const List<AiProvider> kProviders = [
-  AiProvider('gemini', 'Google Gemini', '', 'gemini-2.5-flash'),
+  AiProvider('gemini', 'Google Gemini', '', 'gemini-3.8-flash'),
   AiProvider('groq', 'Groq', 'https://api.groq.com/openai/v1', 'llama-3.3-70b-versatile'),
   AiProvider('openrouter', 'OpenRouter', 'https://openrouter.ai/api/v1', 'meta-llama/llama-3.3-70b-instruct:free'),
   AiProvider('openai', 'OpenAI', 'https://api.openai.com/v1', 'gpt-4o-mini'),
@@ -62,6 +62,17 @@ class AiService {
 
   static const Duration _timeout = Duration(seconds: 30);
   static int _rr = 0; // vòng xoay: mỗi câu hỏi bắt đầu từ key kế tiếp
+  static final Map<String, String> _fixed = {}; // key.id -> model Gemini đã tự dò được
+
+  /// Model đã được tự sửa cho key này (null nếu không phải sửa).
+  static String? fixedModel(String id) => _fixed[id];
+
+  static Future<void> _setModel(String id, String model) async {
+    final l = await keys();
+    await _save([
+      for (final k in l) k.id == id ? AiKey(id: k.id, provider: k.provider, key: k.key, model: model, base: k.base) : k
+    ]);
+  }
 
   static Future<Box> _box() async => Hive.isBoxOpen('ai') ? Hive.box('ai') : await Hive.openBox('ai');
 
@@ -106,7 +117,10 @@ class AiService {
     for (var i = 0; i < list.length; i++) {
       final k = list[(start + i) % list.length];
       try {
-        return await _askOne(k, history, contextText);
+        final out = await _askOne(k, history, contextText);
+        final fx = _fixed[k.id];
+        if (only == null && fx != null && fx != k.model) await _setModel(k.id, fx);
+        return out;
       } on AiError catch (e) {
         last = e;
       }
@@ -126,7 +140,70 @@ class AiService {
       ? _system
       : '$_system\n\nThe student is asking about this question from the app:\n$ctx';
 
+  /// Gemini hay ngừng model cũ (404). Khi đó tự hỏi Google danh sách model còn dùng được
+  /// và thử lần lượt các bản flash mới nhất; model chạy được sẽ được lưu lại cho key.
   static Future<String> _askOne(AiKey k, List<AiMsg> history, String? ctx) async {
+    try {
+      return await _call(k, history, ctx);
+    } on AiError catch (e) {
+      if (k.provider != 'gemini' || e.status != 404) rethrow;
+      final tried = <String>{k.model};
+      AiError last = e;
+      for (final m in [...await _geminiCandidates(k.key), 'gemini-flash-latest']) {
+        if (!tried.add(m)) continue;
+        try {
+          final r = await _call(AiKey(id: k.id, provider: k.provider, key: k.key, model: m, base: k.base), history, ctx);
+          _fixed[k.id] = m;
+          return r;
+        } on AiError catch (e2) {
+          last = e2;
+          if (![400, 403, 404, 429].contains(e2.status)) rethrow; // key đã hợp lệ (liệt kê được model) nên các lỗi này = model không dùng được, thử bản kế
+        }
+      }
+      throw last;
+    }
+  }
+
+  static Future<List<String>> _geminiCandidates(String key) async {
+    try {
+      final uri = Uri.https('generativelanguage.googleapis.com', '/v1beta/models', {'key': key, 'pageSize': '200'});
+      final res = await http.get(uri).timeout(_timeout);
+      if (res.statusCode != 200) return [];
+      final data = jsonDecode(utf8.decode(res.bodyBytes));
+      final list = data is Map ? data['models'] : null;
+      if (list is! List) return [];
+      final c = <_Cand>[];
+      final g = <String>[];
+      for (final m in list) {
+        if (m is! Map) continue;
+        final name = '${m['name'] ?? ''}'.replaceFirst('models/', '');
+        final methods = m['supportedGenerationMethods'];
+        if (methods is! List || !methods.contains('generateContent')) continue;
+        if (RegExp(r'^gemma-\d+-.*-it$').hasMatch(name)) {
+          g.add(name);
+          continue;
+        }
+        final r = RegExp(r'^gemini-(\d+(?:\.\d+)?)-flash(.*)$').firstMatch(name);
+        if (r == null) continue;
+        final suffix = r.group(2) ?? '';
+        if (RegExp(r'image|tts|live|audio|native|thinking|robotics|computer').hasMatch(suffix)) continue;
+        c.add(_Cand(name, double.tryParse(r.group(1)!) ?? 0, suffix.contains('lite'), suffix.contains('preview') || suffix.contains('exp')));
+      }
+      c.sort((a, b) {
+        final v = b.ver.compareTo(a.ver);
+        if (v != 0) return v;
+        if (a.lite != b.lite) return a.lite ? 1 : -1;
+        if (a.preview != b.preview) return a.preview ? 1 : -1;
+        return a.name.length.compareTo(b.name.length);
+      });
+      g.sort((a, b) => b.compareTo(a));
+      return [...c.take(4).map((e) => e.name), ...g.take(2)]; // Gemma để cuối: thường có hạn mức miễn phí
+    } catch (_) {
+      return [];
+    }
+  }
+
+  static Future<String> _call(AiKey k, List<AiMsg> history, String? ctx) async {
     final msgs = history.where((m) => !m.error).toList();
     http.Response res;
     try {
@@ -136,17 +213,19 @@ class AiService {
             .post(uri,
                 headers: {'Content-Type': 'application/json'},
                 body: jsonEncode({
-                  'system_instruction': {
-                    'parts': [
-                      {'text': _sys(ctx)}
-                    ]
-                  },
+                  // Gemma không nhận system_instruction: gộp lời dặn vào tin nhắn đầu tiên.
+                  if (!k.model.startsWith('gemma'))
+                    'system_instruction': {
+                      'parts': [
+                        {'text': _sys(ctx)}
+                      ]
+                    },
                   'contents': [
-                    for (final m in msgs)
+                    for (var i = 0; i < msgs.length; i++)
                       {
-                        'role': m.user ? 'user' : 'model',
+                        'role': msgs[i].user ? 'user' : 'model',
                         'parts': [
-                          {'text': m.text}
+                          {'text': (i == 0 && k.model.startsWith('gemma')) ? '${_sys(ctx)}\n\n${msgs[i].text}' : msgs[i].text}
                         ]
                       }
                   ],
@@ -210,4 +289,11 @@ class AiService {
     if (code >= 500) return 'Server error ($code). Try again later.';
     return 'Error $code. $raw';
   }
+}
+
+class _Cand {
+  final String name;
+  final double ver;
+  final bool lite, preview;
+  _Cand(this.name, this.ver, this.lite, this.preview);
 }

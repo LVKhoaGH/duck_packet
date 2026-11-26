@@ -166,7 +166,7 @@ class _GameSessionScreenState extends ConsumerState<GameSessionScreen> {
   }
 
   Future<void> _confirmQuit() async {
-    final quit = await showQuitSheet(context);
+    final quit = await showQuitSheet(context, saved: _isNode);
     if (quit == true && mounted) Navigator.pop(context);
   }
 

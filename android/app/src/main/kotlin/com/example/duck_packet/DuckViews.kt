@@ -223,6 +223,31 @@ object DuckViews {
         return rv
     }
 
+    // 7) Nhiệm vụ hôm nay: x/3 + chấm + số phần thưởng chờ nhận
+    fun quests(ctx: Context): RemoteViews {
+        val vi = DuckData.vi()
+        val dark = DuckData.isDark(ctx)
+        val q = DuckData.questsDone(ctx)
+        val claim = DuckData.sp(ctx).getInt("qclaim", 0)
+        val rv = base(ctx, R.layout.duck_quests_widget, if (q >= 3) "cheer" else null)
+        rv.setInt(R.id.root, "setBackgroundResource", if (dark) R.drawable.bg_dark else R.drawable.bg_quest)
+        rv.setTextColor(R.id.qNum, c(if (dark) ORANGE else WHITE))
+        rv.setTextColor(R.id.qDots, c(if (dark) ORANGE else WHITE))
+        rv.setTextColor(R.id.qLbl, c(if (dark) SUB_DARK else "#F2FFFFFF"))
+        rv.setTextColor(R.id.qMsg, c(if (dark) SUB_DARK else SOFT))
+        rv.setTextViewText(R.id.qNum, "$q/3")
+        rv.setTextViewText(R.id.qLbl, if (vi) "nhiệm vụ hôm nay" else "quests today")
+        rv.setTextViewText(R.id.qDots, (0..2).joinToString(" ") { if (it < q) "●" else "○" })
+        val msg = when {
+            claim > 0 -> if (vi) "$claim phần thưởng đang chờ nhận!" else "$claim reward(s) waiting to claim!"
+            q >= 3 -> if (vi) "Xong hết rồi. Giỏi lắm!" else "All done. Great job!"
+            q == 0 -> if (vi) "Làm một bài để bắt đầu" else "Do a lesson to get started"
+            else -> if (vi) "Còn ${3 - q} nhiệm vụ nữa" else "${3 - q} more to go"
+        }
+        rv.setTextViewText(R.id.qMsg, msg)
+        return rv
+    }
+
     private val EIS_C = intArrayOf(R.id.eisC0, R.id.eisC1, R.id.eisC2, R.id.eisC3)
     private val EIS_T = intArrayOf(R.id.eisT0, R.id.eisT1, R.id.eisT2, R.id.eisT3)
     private val EIS_B = intArrayOf(R.id.eisB0, R.id.eisB1, R.id.eisB2, R.id.eisB3)

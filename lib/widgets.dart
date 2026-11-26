@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:math';
 import 'package:flutter/material.dart';
 import 'duck.dart';
+import 'i18n.dart' show tr;
 import 'providers.dart';
 import 'sfx.dart';
 import 'theme.dart';
@@ -372,9 +373,10 @@ class WeekRow extends StatelessWidget {
 }
 
 /// Returns true when the user chooses to end the session.
-Future<bool?> showQuitSheet(BuildContext context) => showModalBottomSheet<bool>(
+/// saved = true: the lesson progress is auto-saved (node lessons), so the text says you can continue later.
+Future<bool?> showQuitSheet(BuildContext context, {bool saved = false}) => showModalBottomSheet<bool>(
       context: context,
-      backgroundColor: Colors.white,
+      backgroundColor: AppColors.surface,
       shape: const RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(24))),
       builder: (ctx) => SafeArea(
         child: Padding(
@@ -382,15 +384,17 @@ Future<bool?> showQuitSheet(BuildContext context) => showModalBottomSheet<bool>(
           child: Column(mainAxisSize: MainAxisSize.min, children: [
             const DuckView(size: 100, mood: DuckMood.confused),
             const SizedBox(height: 12),
-            Text("Wait, don't go!", style: TextStyle(fontSize: 22, fontWeight: FontWeight.w700, color: AppColors.ink)),
+            Text(tr("Wait, don't go!"), style: TextStyle(fontSize: 22, fontWeight: FontWeight.w700, color: AppColors.ink)),
             const SizedBox(height: 6),
-            Text("You'll lose your progress on this lesson.", style: TextStyle(color: AppColors.mid)),
+            Text(tr(saved ? 'Your progress is saved. You can continue this lesson later.' : "You'll lose your progress on this lesson."),
+                textAlign: TextAlign.center, style: TextStyle(color: AppColors.mid)),
             const SizedBox(height: 20),
             Button3D(label: 'Keep learning', onPressed: () => Navigator.pop(ctx, false)),
             const SizedBox(height: 6),
             TextButton(
               onPressed: () => Navigator.pop(ctx, true),
-              child: const Text('END SESSION', style: TextStyle(color: AppColors.error, fontWeight: FontWeight.w700, letterSpacing: 0.8)),
+              child: Text(tr(saved ? 'SAVE & EXIT' : 'END SESSION'),
+                  style: const TextStyle(color: AppColors.error, fontWeight: FontWeight.w700, letterSpacing: 0.8)),
             ),
           ]),
         ),

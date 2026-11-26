@@ -159,15 +159,20 @@ class CourseNode {
   final String id, title, icon;
   final List<Question> questions;
   final List<LessonCard> lesson;
-  CourseNode({required this.id, required this.title, required this.icon, required this.questions, this.lesson = const []});
+
+  /// "extends": true = this node adds its questions/lesson cards to the node with the same node_id from another file.
+  final bool extend;
+  CourseNode({required this.id, required this.title, required this.icon, required this.questions, this.lesson = const [], this.extend = false});
   factory CourseNode.fromJson(Map<String, dynamic> j) => CourseNode(
         id: j['node_id'],
         title: j['node_title'],
         icon: j['icon'] ?? 'router.svg',
         questions: (j['questions'] as List? ?? []).map((e) => Question.fromJson(Map<String, dynamic>.from(e))).toList(),
         lesson: (j['lesson'] as List? ?? []).map((e) => LessonCard(Map<String, dynamic>.from(e))).toList(),
+        extend: j['extends'] == true,
       );
   Map<String, dynamic> toJson() => {
+        if (extend) 'extends': true,
         'node_id': id,
         'node_title': title,
         'icon': icon,
@@ -179,14 +184,22 @@ class CourseNode {
 class Chapter {
   final String id, title;
   final List<CourseNode> nodes;
-  Chapter({required this.id, required this.title, required this.nodes});
+
+  /// "extends": true = this chapter continues the chapter with the same chapter_id from another file.
+  final bool extend;
+  Chapter({required this.id, required this.title, required this.nodes, this.extend = false});
   factory Chapter.fromJson(Map<String, dynamic> j) => Chapter(
         id: j['chapter_id'],
         title: j['chapter_title'],
         nodes: (j['nodes'] as List? ?? []).map((e) => CourseNode.fromJson(Map<String, dynamic>.from(e))).toList(),
+        extend: j['extends'] == true,
       );
-  Map<String, dynamic> toJson() =>
-      {'chapter_id': id, 'chapter_title': title, 'nodes': nodes.map((e) => e.toJson()).toList()};
+  Map<String, dynamic> toJson() => {
+        if (extend) 'extends': true,
+        'chapter_id': id,
+        'chapter_title': title,
+        'nodes': nodes.map((e) => e.toJson()).toList(),
+      };
 }
 
 class Course {
@@ -207,4 +220,60 @@ class Course {
         'glossary': glossary.map((e) => e.toJson()).toList(),
       };
   List<CourseNode> get allNodes => chapters.expand((c) => c.nodes).toList();
+}
+
+/// Folds "extends" chapters/nodes (from later files) into the chapters they continue.
+/// Order-independent: normal chapters keep their place; extending chapters are applied afterwards, in list order.
+/// An extending chapter whose chapter_id does not exist is kept as a normal chapter (appended at the end).
+/// Questions of an extending node that already exist in the base node (same type + prompt) are skipped.
+List<Chapter> foldChapters(List<Chapter> input) {
+  final base = <Chapter>[];
+  final at = <String, int>{};
+  final ext = <Chapter>[];
+  for (final ch in input) {
+    if (ch.extend) {
+      ext.add(ch);
+    } else {
+      at.putIfAbsent(ch.id, () => base.length);
+      base.add(ch);
+    }
+  }
+  if (ext.isEmpty) return input;
+  for (final ch in ext) {
+    final i = at[ch.id];
+    if (i == null) {
+      at[ch.id] = base.length;
+      base.add(ch);
+    } else {
+      base[i] = _mergeChapter(base[i], ch);
+    }
+  }
+  return base;
+}
+
+Chapter _mergeChapter(Chapter a, Chapter b) {
+  final nodes = [...a.nodes];
+  final idx = <String, int>{};
+  for (var i = 0; i < nodes.length; i++) {
+    idx.putIfAbsent(nodes[i].id, () => i);
+  }
+  for (final n in b.nodes) {
+    final i = idx[n.id];
+    if (n.extend && i != null) {
+      final x = nodes[i];
+      final keys = <String>{for (final q in x.questions) '${q.type}|${q.prompt}'};
+      nodes[i] = CourseNode(
+        id: x.id,
+        title: x.title,
+        icon: x.icon,
+        questions: [...x.questions, ...n.questions.where((q) => keys.add('${q.type}|${q.prompt}'))],
+        lesson: [...x.lesson, ...n.lesson],
+        extend: x.extend,
+      );
+    } else {
+      idx.putIfAbsent(n.id, () => nodes.length);
+      nodes.add(n);
+    }
+  }
+  return Chapter(id: a.id, title: a.title, nodes: nodes, extend: a.extend);
 }

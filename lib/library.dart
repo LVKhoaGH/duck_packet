@@ -25,6 +25,10 @@ class Pack {
   Set<String> get chapterIds => course.chapters.map((c) => c.id).toSet();
   Set<String> get nodeIds => course.allNodes.map((n) => n.id).toSet();
 
+  /// Ids this file CREATES (chapters/nodes marked "extends": true only continue an existing one, so they may reuse its id).
+  Set<String> get ownChapterIds => course.chapters.where((c) => !c.extend).map((c) => c.id).toSet();
+  Set<String> get ownNodeIds => course.chapters.expand((c) => c.nodes).where((n) => !n.extend).map((n) => n.id).toSet();
+
   Map<String, dynamic> toJson() => {'id': id, 'name': name, 'enabled': enabled, 'folder': folder, 'data': data};
   factory Pack.fromJson(Map<String, dynamic> j) => Pack(
         id: '${j['id']}',
@@ -92,11 +96,11 @@ class PackNotifier extends Notifier<List<Pack>> {
       usedNodes.addAll(state[i].nodeIds);
     }
     final dup = <String>[
-      for (final c in pack.chapterIds) if (usedCh.contains(c)) 'chapter_id "$c"',
-      for (final n in pack.nodeIds) if (usedNodes.contains(n)) 'node_id "$n"',
+      for (final c in pack.ownChapterIds) if (usedCh.contains(c)) 'chapter_id "$c"',
+      for (final n in pack.ownNodeIds) if (usedNodes.contains(n)) 'node_id "$n"',
     ];
     if (dup.isNotEmpty) {
-      return 'IDs already used by another file: ${dup.take(6).join(', ')}${dup.length > 6 ? ', ...' : ''}\nGive them unique ids, or remove the other file first.';
+      return 'IDs already used by another file: ${dup.take(6).join(', ')}${dup.length > 6 ? ', ...' : ''}\nGive them unique ids, mark them "extends": true to continue that chapter/node, or remove the other file first.';
     }
     final l = [...state];
     if (at >= 0) {
@@ -259,7 +263,7 @@ Course? mergeCourse(List<Pack> packs, [List<PackFolder> folders = const []]) {
     }
   }
   final first = on.first.course;
-  return Course(id: first.id, title: first.title, chapters: [for (final p in on) ...p.course.chapters], glossary: gl);
+  return Course(id: first.id, title: first.title, chapters: foldChapters([for (final p in on) ...p.course.chapters]), glossary: gl);
 }
 
 /// Same type the rest of the app already uses (`.when`, `.valueOrNull`).
@@ -287,7 +291,7 @@ List<String> validatePack(Map<String, dynamic> j) {
       final cid = _s(ch['chapter_id']).trim();
       if (cid.isEmpty) {
         e.add('chapters[$ci]: missing chapter_id');
-      } else if (!chIds.add(cid)) {
+      } else if (ch['extends'] != true && !chIds.add(cid)) {
         e.add('Duplicate chapter_id "$cid"');
       }
       if (_s(ch['chapter_title']).trim().isEmpty) e.add('chapter "$cid": missing chapter_title');
@@ -305,7 +309,7 @@ List<String> validatePack(Map<String, dynamic> j) {
         final nid = _s(n['node_id']).trim();
         if (nid.isEmpty) {
           e.add('chapter "$cid" nodes[$ni]: missing node_id');
-        } else if (!nodeIds.add(nid)) {
+        } else if (n['extends'] != true && !nodeIds.add(nid)) {
           e.add('Duplicate node_id "$nid"');
         }
         if (_s(n['node_title']).trim().isEmpty) e.add('node "$nid": missing node_title');

@@ -113,7 +113,7 @@ class Bundled {
           }
         }
         if (chapters.isNotEmpty) {
-          byTrack[t.id] = Course(id: t.id, title: title.isEmpty ? t.title : title, chapters: chapters, glossary: glossary);
+          byTrack[t.id] = Course(id: t.id, title: title.isEmpty ? t.title : title, chapters: foldChapters(chapters), glossary: glossary);
         }
       }
     } catch (_) {}

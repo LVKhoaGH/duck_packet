@@ -1,5 +1,6 @@
 // ai_service.dart  (ĐÈ BẢN CŨ)  Nhiều API key, nhiều nhà cung cấp, tự xoay vòng khi key lỗi/hết lượt.
 // Key lưu trong box Hive riêng 'ai' (không nằm trong Backup).
+import 'dart:async';
 import 'dart:convert';
 
 import 'package:hive_flutter/hive_flutter.dart';
@@ -27,13 +28,29 @@ class AiProvider {
 
 /// Tên model do nhà cung cấp đổi thường xuyên: người dùng sửa được khi thêm key.
 const List<AiProvider> kProviders = [
-  AiProvider('gemini', 'Google Gemini', '', 'gemini-3.8-flash'),
+  AiProvider('gemini', 'Google Gemini', '', 'gemini-flash-lite-latest'),
   AiProvider('groq', 'Groq', 'https://api.groq.com/openai/v1', 'llama-3.3-70b-versatile'),
   AiProvider('openrouter', 'OpenRouter', 'https://openrouter.ai/api/v1', 'meta-llama/llama-3.3-70b-instruct:free'),
   AiProvider('openai', 'OpenAI', 'https://api.openai.com/v1', 'gpt-4o-mini'),
   AiProvider('xai', 'xAI Grok', 'https://api.x.ai/v1', 'grok-3-mini'),
   AiProvider('custom', 'Custom (OpenAI-compatible)', '', ''),
 ];
+
+/// Model gợi ý: bấm mũi tên trong ô Model để chọn nhanh (vẫn gõ tay được).
+const Map<String, List<String>> kModelPresets = {
+  'gemini': [
+    'gemini-flash-lite-latest',
+    'gemini-flash-latest',
+    'gemini-4-hydrogen',
+    'gemini-3.8-flash',
+    'gemini-3.6-flash',
+    'gemini-3.5-flash-lite',
+  ],
+  'groq': ['llama-3.3-70b-versatile', 'llama-3.1-8b-instant'],
+  'openrouter': ['meta-llama/llama-3.3-70b-instruct:free'],
+  'openai': ['gpt-4o-mini'],
+  'xai': ['grok-3-mini'],
+};
 
 AiProvider providerOf(String id) => kProviders.firstWhere((p) => p.id == id, orElse: () => kProviders.first);
 
@@ -60,7 +77,7 @@ class AiService {
       'accurate. If you are not sure, say so instead of guessing. Use short paragraphs and simple '
       'bullet points.';
 
-  static const Duration _timeout = Duration(seconds: 30);
+  static const Duration _timeout = Duration(seconds: 45);
   static int _rr = 0; // vòng xoay: mỗi câu hỏi bắt đầu từ key kế tiếp
   static final Map<String, String> _fixed = {}; // key.id -> model Gemini đã tự dò được
 
@@ -146,10 +163,12 @@ class AiService {
     try {
       return await _call(k, history, ctx);
     } on AiError catch (e) {
-      if (k.provider != 'gemini' || e.status != 404) rethrow;
+      if (k.provider != 'gemini' || (e.status != 404 && e.status != 408)) rethrow;
       final tried = <String>{k.model};
       AiError last = e;
-      for (final m in [...await _geminiCandidates(k.key), 'gemini-flash-latest']) {
+      final cands = ['gemini-flash-lite-latest', ...await _geminiCandidates(k.key), 'gemini-flash-latest'].where((m) => !tried.contains(m)).toList();
+      // hết thời gian chờ: chỉ thử tối đa 2 model khác để không bắt người dùng chờ quá lâu
+      for (final m in (e.status == 408 ? cands.take(2).toList() : cands)) {
         if (!tried.add(m)) continue;
         try {
           final r = await _call(AiKey(id: k.id, provider: k.provider, key: k.key, model: m, base: k.base), history, ctx);
@@ -157,7 +176,7 @@ class AiService {
           return r;
         } on AiError catch (e2) {
           last = e2;
-          if (![400, 403, 404, 429].contains(e2.status)) rethrow; // key đã hợp lệ (liệt kê được model) nên các lỗi này = model không dùng được, thử bản kế
+          if (![400, 403, 404, 408, 429].contains(e2.status)) rethrow; // key đã hợp lệ (liệt kê được model) nên các lỗi này = model không dùng được, thử bản kế
         }
       }
       throw last;
@@ -167,7 +186,7 @@ class AiService {
   static Future<List<String>> _geminiCandidates(String key) async {
     try {
       final uri = Uri.https('generativelanguage.googleapis.com', '/v1beta/models', {'key': key, 'pageSize': '200'});
-      final res = await http.get(uri).timeout(_timeout);
+      final res = await http.get(uri).timeout(const Duration(seconds: 15));
       if (res.statusCode != 200) return [];
       final data = jsonDecode(utf8.decode(res.bodyBytes));
       final list = data is Map ? data['models'] : null;
@@ -246,7 +265,13 @@ class AiService {
             .timeout(_timeout);
       }
     } catch (e) {
-      throw AiError('${providerOf(k.provider).name}: no connection, timeout, or the browser blocked the request. (${_scrub('$e', k.key)})');
+      if (e is TimeoutException) {
+        // 408 (tự đặt): model chậm/bận -> Gemini sẽ thử model khác
+        throw AiError(
+            '${providerOf(k.provider).name}: no answer after ${_timeout.inSeconds}s. The model may be slow or busy. Try another model name in the Model box (for example gemini-flash-lite-latest).',
+            408);
+      }
+      throw AiError('${providerOf(k.provider).name}: no connection, or the browser blocked the request. (${_scrub('$e', k.key)})');
     }
 
     dynamic data;

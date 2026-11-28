@@ -411,6 +411,16 @@ class _AiSheetState extends ConsumerState<AiSheet> {
         decoration: InputDecoration(
           labelText: _t('Model (change only if it errors)', 'Model (chỉ đổi khi báo lỗi)'),
           border: OutlineInputBorder(borderRadius: BorderRadius.circular(12)),
+          suffixIcon: (kModelPresets[_prov] ?? const <String>[]).isEmpty
+              ? null
+              : PopupMenuButton<String>(
+                  icon: const Icon(Icons.arrow_drop_down_rounded),
+                  tooltip: _t('Pick a model', 'Chọn model'),
+                  onSelected: (m) => setState(() => _modelCtl.text = m),
+                  itemBuilder: (_) => [
+                    for (final m in kModelPresets[_prov]!) PopupMenuItem<String>(value: m, child: Text(m)),
+                  ],
+                ),
         ),
       ),
       if (_prov == 'custom') ...[

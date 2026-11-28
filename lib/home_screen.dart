@@ -23,6 +23,7 @@ import 'sfx.dart';
 import 'study.dart';
 import 'tabs.dart';
 import 'theme.dart';
+import 'tracks.dart';
 import 'widgets.dart';
 import 'duck_mood.dart';
 import 'ai_chat.dart';
@@ -254,10 +255,16 @@ class _TopBar extends ConsumerWidget {
       padding: const EdgeInsets.symmetric(horizontal: 14),
       decoration: BoxDecoration(color: AppColors.surface, border: Border(bottom: BorderSide(color: AppColors.line, width: 2))),
       child: Row(children: [
-        Container(
-          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
-          decoration: duoCard(border: AppColors.secondary, radius: 12),
-          child: Text(label, style: const TextStyle(color: AppColors.secondary, fontWeight: FontWeight.w700)),
+        GestureDetector(
+          onTap: () => Navigator.push(context, slideUpRoute(const TrackPickerScreen())),
+          child: Container(
+            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+            decoration: duoCard(border: AppColors.secondary, radius: 12),
+            child: Row(mainAxisSize: MainAxisSize.min, children: [
+              Text(label, style: const TextStyle(color: AppColors.secondary, fontWeight: FontWeight.w700)),
+              const Icon(Icons.expand_more_rounded, size: 18, color: AppColors.secondary),
+            ]),
+          ),
         ),
         const SizedBox(width: 6),
         InkWell(

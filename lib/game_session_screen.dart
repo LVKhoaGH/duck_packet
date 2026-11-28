@@ -8,6 +8,7 @@ import 'package:hive_flutter/hive_flutter.dart';
 import 'ai_chat.dart';
 import 'bag.dart';
 import 'duck.dart';
+import 'duck_mood.dart';
 import 'lab_screen.dart';
 import 'multi_select_question.dart';
 import 'question_extras.dart';
@@ -110,13 +111,17 @@ class _GameSessionScreenState extends ConsumerState<GameSessionScreen> {
       return;
     }
     if (!mounted) return;
+    final done = ((s['qi'] as List?) ?? const []).length.clamp(0, widget.node.questions.length);
     final cont = await showDialog<bool>(
       context: context,
       barrierDismissible: false,
       builder: (ctx) => AlertDialog(
         backgroundColor: AppColors.surface,
         title: Text('Continue where you left off?', style: TextStyle(fontWeight: FontWeight.w700, color: AppColors.ink)),
-        content: Text('You were on question ${idx + 1} of ${qList.length}',
+        content: Text(
+            AppLang.vi
+                ? 'Đã làm $done/${widget.node.questions.length} câu · còn ${qList.length - idx} lượt (gồm câu làm lại)'
+                : 'Answered $done of ${widget.node.questions.length} questions · ${qList.length - idx} left (incl. retries)',
             style: TextStyle(fontWeight: FontWeight.w600, color: AppColors.sub)),
         actions: [
           TextButton(onPressed: () => Navigator.pop(ctx, false), child: Text('START OVER')),
@@ -323,6 +328,17 @@ class _GameSessionScreenState extends ConsumerState<GameSessionScreen> {
       'Question: ${q.prompt}\nCorrect answer: ${_answerText(q)}\nExplanation: ${q.explanation}\n'
       'The student answered ${ok ? "correctly" : "incorrectly"}.';
 
+  DuckFace _faceFor(bool ok) {
+    if (ok) {
+      if (_isBoss) return DuckFace.determined;
+      if (_combo >= 5) return DuckFace.cool;
+      if (_combo >= 3) return DuckFace.cheer;
+      return _index % 4 == 3 ? DuckFace.love : DuckFace.happy;
+    }
+    const bad = [DuckFace.confused, DuckFace.worried, DuckFace.dizzy, DuckFace.shocked];
+    return bad[_mistakes % bad.length];
+  }
+
   Widget _sheet(BuildContext ctx, Question q, bool ok) {
     final dark = ok ? AppColors.successShadow : AppColors.errorShadow;
     final maxH = MediaQuery.of(ctx).size.height * 0.5;
@@ -401,7 +417,7 @@ class _GameSessionScreenState extends ConsumerState<GameSessionScreen> {
           duration: const Duration(milliseconds: 450),
           curve: Curves.easeOutBack,
           builder: (_, v, c) => Transform.translate(offset: Offset(0, 40 * (1 - v)), child: c),
-          child: DuckView(size: 70, mood: ok ? DuckMood.happy : DuckMood.confused),
+          child: DuckFaceView(face: _faceFor(ok), size: 78),
         ),
       ),
     ]);

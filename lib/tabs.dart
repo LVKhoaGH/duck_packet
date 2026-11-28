@@ -5,7 +5,6 @@ import 'bag.dart';
 import 'duck.dart';
 import 'backup_service.dart';
 import 'bag_screen.dart';
-import 'eisenhower.dart';
 import 'extras.dart';
 import 'history.dart';
 import 'settings_screen.dart';
@@ -55,6 +54,25 @@ class ProfileTab extends ConsumerWidget {
               const SizedBox(height: 6),
               Text(title, style: TextStyle(fontSize: 17, fontWeight: FontWeight.w700, color: AppColors.ink)),
               Text(sub, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: AppColors.faint)),
+            ]),
+          ),
+        ),
+      );
+
+  Widget _mini(IconData icon, Color color, String label, VoidCallback onTap) => Expanded(
+        child: PressScale(
+          scale: 0.97,
+          onTap: () {
+            Sfx.play('tap');
+            onTap();
+          },
+          child: Container(
+            height: 44,
+            decoration: duoCard(radius: 12),
+            child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+              Icon(icon, color: color, size: 22),
+              const SizedBox(width: 8),
+              Flexible(child: Text(label, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: AppColors.ink))),
             ]),
           ),
         ),
@@ -134,7 +152,6 @@ class ProfileTab extends ConsumerWidget {
     final bag = ref.watch(bagProvider);
     final meta = ref.watch(metaProvider);
     final claimable = questsClaimable(meta);
-    final eisOpen = ref.watch(eisProvider).where((e) => !e.done).length;
     final badgesGot = kAch.where((a) => meta.ach.containsKey(a.id)).length;
     final title = titleFor(stats.xp);
     final duck = ref.watch(duckProvider);
@@ -244,16 +261,6 @@ class ProfileTab extends ConsumerWidget {
       ),
       const SizedBox(height: 14),
       Row(children: [
-        _tile(Icons.backpack_rounded, AppColors.streak, 'Bag', '${bag.freeze} freeze · ${bag.xp2} x2',
-            () => Navigator.push(context, slideUpRoute(const BagScreen()))),
-        const SizedBox(width: 10),
-        _tile(title.icon, title.color, 'Titles', title.name,
-            () => Navigator.push(context, slideUpRoute(const TitlesScreen()))),
-        const SizedBox(width: 10),
-        _tile(Icons.checkroom_rounded, AppColors.secondary, 'Wardrobe', '$duckGot unlocked', openDuck),
-      ]),
-      const SizedBox(height: 10),
-      Row(children: [
         _tile(Icons.task_alt_rounded, AppColors.success, 'Quests',
             claimable > 0 ? 'Claim reward!' : '${questsDoneCount(meta)}/3 done',
             () => Navigator.push(context, slideUpRoute(const QuestsScreen()))),
@@ -261,40 +268,37 @@ class ProfileTab extends ConsumerWidget {
         _tile(Icons.military_tech_rounded, AppColors.error, 'Badges', '$badgesGot/${kAch.length} unlocked',
             () => Navigator.push(context, slideUpRoute(const BadgesScreen()))),
         const SizedBox(width: 10),
-        _tile(Icons.grid_view_rounded, AppColors.secondary, 'Matrix', '$eisOpen open',
-            () => Navigator.push(context, slideUpRoute(const EisenhowerScreen()))),
+        _tile(Icons.checkroom_rounded, AppColors.secondary, 'Duck', '$duckGot unlocked', openDuck),
+      ]),
+      const SizedBox(height: 10),
+      Row(children: [
+        _mini(Icons.backpack_rounded, AppColors.streak, 'Bag · ${bag.freeze + bag.xp2}',
+            () => Navigator.push(context, slideUpRoute(const BagScreen()))),
+        const SizedBox(width: 10),
+        _mini(title.icon, title.color, 'Titles', () => Navigator.push(context, slideUpRoute(const TitlesScreen()))),
       ]),
       const SizedBox(height: 14),
-      const _Fold(title: 'Progress chart', child: ProgressChartCard()),
-      const SizedBox(height: 10),
       _Fold(
-        title: 'Statistics',
+        title: 'Progress',
         open: true,
         child: Column(children: [
           Row(children: [
             _card(const SvgIcon('ic_fire', size: 30), '${stats.streak}', 'Day streak', AppColors.streak),
-            const SizedBox(width: 10),
-            _card(const Icon(Icons.bolt_rounded, color: AppColors.primary, size: 30), '${stats.xp}', 'Total XP', AppColors.primary),
-          ]),
-          const SizedBox(height: 10),
-          Row(children: [
+            const SizedBox(width: 8),
             _card(const Icon(Icons.flag_rounded, color: AppColors.success, size: 30), '$pct%', 'Course cleared', AppColors.success),
-            const SizedBox(width: 10),
+            const SizedBox(width: 8),
             _card(const Icon(Icons.whatshot_rounded, color: AppColors.error, size: 30), '$bosses/$totalBosses', 'Bosses', AppColors.error),
           ]),
+          const SizedBox(height: 10),
+          const ProgressChartCard(),
+          const SizedBox(height: 10),
+          Container(padding: const EdgeInsets.all(16), decoration: duoCard(), child: WeekRow(stats.days)),
         ]),
-      ),
-      const SizedBox(height: 10),
-      _Fold(
-        title: 'This week',
-        child: Container(padding: const EdgeInsets.all(16), decoration: duoCard(), child: WeekRow(stats.days)),
       ),
       const SizedBox(height: 10),
       _Fold(
         title: 'Data',
         child: Column(children: [
-          Button3D(label: 'Course library', onPressed: onImport),
-          const SizedBox(height: 10),
           Button3D(label: 'Backup progress', color: AppColors.success, shadow: AppColors.successShadow, onPressed: () => _backup(context, ref)),
           const SizedBox(height: 10),
           Button3D(label: 'Restore backup', color: AppColors.secondary, shadow: AppColors.primaryShadow, onPressed: () => _restore(context, ref)),

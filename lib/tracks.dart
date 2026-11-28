@@ -6,6 +6,7 @@ import 'package:hive_flutter/hive_flutter.dart';
 import 'duck.dart';
 import 'i18n.dart';
 import 'library.dart';
+import 'library_screen.dart';
 import 'models.dart';
 import 'sfx.dart';
 import 'theme.dart';
@@ -201,6 +202,27 @@ class TrackPickerScreen extends ConsumerWidget {
                         if (cur == t.id) const Icon(Icons.check_circle_rounded, color: AppColors.success, size: 28),
                       ]),
                     ),
+                  ),
+                ),
+              if (!first && cur == kTrackCustom)
+                PressScale(
+                  scale: 0.98,
+                  onTap: () {
+                    Sfx.play('tap');
+                    Navigator.push(context, slideUpRoute(const LibraryScreen()));
+                  },
+                  child: Container(
+                    padding: const EdgeInsets.all(14),
+                    decoration: duoCard(border: AppColors.streak, shadow: AppColors.streakShadow),
+                    child: Row(children: [
+                      const Icon(Icons.folder_open_rounded, color: AppColors.streak, size: 30),
+                      const SizedBox(width: 14),
+                      Expanded(
+                        child: Text('Manage my JSON files',
+                            style: TextStyle(fontSize: 17, fontWeight: FontWeight.w700, color: AppColors.ink)),
+                      ),
+                      Icon(Icons.chevron_right_rounded, color: AppColors.faint),
+                    ]),
                   ),
                 ),
             ]),

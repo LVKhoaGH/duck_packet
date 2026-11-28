@@ -92,8 +92,8 @@ class PackNotifier extends Notifier<List<Pack>> {
     final usedCh = <String>{}, usedNodes = <String>{};
     for (var i = 0; i < state.length; i++) {
       if (i == at) continue;
-      usedCh.addAll(state[i].chapterIds);
-      usedNodes.addAll(state[i].nodeIds);
+      usedCh.addAll(state[i].ownChapterIds); // file 'extends' không giữ id nên không chặn file gốc nhập sau
+      usedNodes.addAll(state[i].ownNodeIds);
     }
     final dup = <String>[
       for (final c in pack.ownChapterIds) if (usedCh.contains(c)) 'chapter_id "$c"',

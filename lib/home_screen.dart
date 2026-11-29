@@ -10,7 +10,7 @@ import 'extras.dart';
 import 'game_session_screen.dart';
 import 'history.dart';
 import 'library.dart';
-import 'library_screen.dart';
+import 'courses_screen.dart';
 import 'learn_tab.dart';
 import 'outline.dart';
 import 'models.dart';
@@ -83,7 +83,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
     }
   }
 
-  void _openLibrary() => Navigator.push(context, slideUpRoute(const LibraryScreen()));
+  void _openLibrary() => Navigator.push(context, slideUpRoute(const CoursesScreen()));
 
   Widget _pages(AsyncValue<Course?> courseAsync, Course? course) => KeyedSubtree(
         key: _pagesKey,
@@ -111,7 +111,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
     final courseAsync = ref.watch(courseProvider);
     final stats = ref.watch(statsProvider);
     final course = courseAsync.valueOrNull;
-    final label = course?.id.split('_').first.toUpperCase() ?? 'DUCK';
+    final label = trackLabel(ref.watch(trackProvider), ref.watch(userCoursesProvider));
 
     return LayoutBuilder(builder: (context, c) {
       final wide = c.maxWidth >= 800;
@@ -256,14 +256,20 @@ class _TopBar extends ConsumerWidget {
       decoration: BoxDecoration(color: AppColors.surface, border: Border(bottom: BorderSide(color: AppColors.line, width: 2))),
       child: Row(children: [
         GestureDetector(
-          onTap: () => Navigator.push(context, slideUpRoute(const TrackPickerScreen())),
-          child: Container(
-            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
-            decoration: duoCard(border: AppColors.secondary, radius: 12),
-            child: Row(mainAxisSize: MainAxisSize.min, children: [
-              Text(label, style: const TextStyle(color: AppColors.secondary, fontWeight: FontWeight.w700)),
-              const Icon(Icons.expand_more_rounded, size: 18, color: AppColors.secondary),
-            ]),
+          onTap: () => Navigator.push(context, slideUpRoute(const CoursesScreen())),
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 150),
+            child: Container(
+              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+              decoration: duoCard(border: AppColors.secondary, radius: 12),
+              child: Row(mainAxisSize: MainAxisSize.min, children: [
+                Flexible(
+                  child: Text(label,
+                      maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(color: AppColors.secondary, fontWeight: FontWeight.w700)),
+                ),
+                const Icon(Icons.expand_more_rounded, size: 18, color: AppColors.secondary),
+              ]),
+            ),
           ),
         ),
         const SizedBox(width: 6),

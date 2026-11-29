@@ -8,6 +8,7 @@ import 'extras.dart';
 import 'library.dart';
 import 'providers.dart';
 import 'study.dart';
+import 'tracks.dart' show trackProvider;
 
 /// Export / restore all progress (+ the imported course) as one JSON file.
 class BackupService {
@@ -21,6 +22,7 @@ class BackupService {
         'stats': Map<String, dynamic>.from(Hive.box('stats').toMap().map((k, v) => MapEntry('$k', v))),
         'packs': Hive.box('course').get('packs'),
         'folders': Hive.box('course').get('folders'),
+        'ucourses': Hive.box('course').get('ucourses'),
       });
 
   /// Returns a short message for the user, or null if cancelled.
@@ -79,11 +81,19 @@ class BackupService {
       await cbox.delete('folders');
     }
 
+    if (m['ucourses'] is String) {
+      await cbox.put('ucourses', m['ucourses']);
+    } else {
+      await cbox.delete('ucourses');
+    }
+
     ref.invalidate(statsProvider);
     ref.invalidate(extrasProvider);
     ref.invalidate(studyProvider);
     ref.invalidate(packsProvider);
     ref.invalidate(foldersProvider);
+    ref.invalidate(userCoursesProvider);
+    ref.invalidate(trackProvider);
     return 'Progress restored';
   }
 }

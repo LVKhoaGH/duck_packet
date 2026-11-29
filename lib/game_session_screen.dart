@@ -111,7 +111,6 @@ class _GameSessionScreenState extends ConsumerState<GameSessionScreen> {
       return;
     }
     if (!mounted) return;
-    final done = ((s['qi'] as List?) ?? const []).length.clamp(0, widget.node.questions.length);
     final cont = await showDialog<bool>(
       context: context,
       barrierDismissible: false,
@@ -120,8 +119,8 @@ class _GameSessionScreenState extends ConsumerState<GameSessionScreen> {
         title: Text('Continue where you left off?', style: TextStyle(fontWeight: FontWeight.w700, color: AppColors.ink)),
         content: Text(
             AppLang.vi
-                ? 'Đã làm $done/${widget.node.questions.length} câu · còn ${qList.length - idx} lượt (gồm câu làm lại)'
-                : 'Answered $done of ${widget.node.questions.length} questions · ${qList.length - idx} left (incl. retries)',
+                ? 'Còn ${qList.length - idx} câu nữa (gồm cả câu sai phải làm lại)'
+                : '${qList.length - idx} questions left (including ones to retry)',
             style: TextStyle(fontWeight: FontWeight.w600, color: AppColors.sub)),
         actions: [
           TextButton(onPressed: () => Navigator.pop(ctx, false), child: Text('START OVER')),
@@ -240,9 +239,13 @@ class _GameSessionScreenState extends ConsumerState<GameSessionScreen> {
     if (ok) {
       _correctCount++;
       _combo++;
+      _shocked = false;
+      _lastOk = true;
       _bestCombo = max(_bestCombo, _combo);
       Sfx.play('correct');
     } else {
+      _shocked = _combo >= 5;
+      _lastOk = false;
       _combo = 0;
       _mistakes++;
       Sfx.play('wrong');
@@ -327,6 +330,21 @@ class _GameSessionScreenState extends ConsumerState<GameSessionScreen> {
   String _aiContext(Question q, bool ok) =>
       'Question: ${q.prompt}\nCorrect answer: ${_answerText(q)}\nExplanation: ${q.explanation}\n'
       'The student answered ${ok ? "correctly" : "incorrectly"}.';
+
+  bool? _lastOk;
+  bool _shocked = false;
+
+  /// Mood of the duck beside the question: reacts to your combo and to the last answer.
+  DuckMood get _duckMood {
+    if (_combo >= 5) return DuckMood.cheer;
+    if (_combo >= 2) return DuckMood.happy;
+    if (_lastOk == false) {
+      if (_shocked) return DuckMood.shocked;
+      if (_mistakes >= 3) return DuckMood.sad;
+      return _mistakes.isEven ? DuckMood.determined : DuckMood.worried;
+    }
+    return DuckMood.idle;
+  }
 
   DuckFace _faceFor(bool ok) {
     if (ok) {
@@ -532,7 +550,7 @@ class _GameSessionScreenState extends ConsumerState<GameSessionScreen> {
                       const SizedBox(height: 16),
                       _PromptBubble(
                         text: lq.prompt,
-                        mood: _combo >= 3 ? DuckMood.happy : DuckMood.idle,
+                        mood: _duckMood,
                       ),
                       const SizedBox(height: 24),
                       if (q.type == 'reorder')
@@ -595,7 +613,7 @@ class _GameSessionScreenState extends ConsumerState<GameSessionScreen> {
             padding: const EdgeInsets.all(24),
             child: Column(children: [
               const Spacer(),
-              DuckView(size: 160, mood: lost ? DuckMood.confused : (acc >= 60 ? DuckMood.happy : DuckMood.idle)),
+              DuckView(size: 160, mood: lost ? DuckMood.sad : (acc >= 100 ? DuckMood.love : (acc >= 85 ? DuckMood.cheer : (acc >= 60 ? DuckMood.happy : DuckMood.idle)))),
               const SizedBox(height: 16),
               Pop(
                 child: Text(title,

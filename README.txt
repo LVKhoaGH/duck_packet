@@ -1,8 +1,9 @@
-DuckPacket v23 (chua bien dich)
-DE (ghi de trong lib/): game_session_screen.dart, tabs.dart (CRLF giu nguyen), home_screen.dart, settings_screen.dart, tracks.dart
-Khong them/xoa file. Khong them package.
-- Hop thoai "Tiep tuc bai dang lam do": hien "Da lam x/N cau, con y luot (gom cau lam lai)"
-- Bang dung/sai: vit bieu cam (DuckFaceView) theo combo/sai/boss
-- Chip khoa hoc tren top bar: bam de mo man chon khoa; khoa Custom co nut "Manage my JSON files"
-- Settings: bo muc Course. Profile: bo nut Course library + o Matrix; Quests/Badges/Duck + Bag/Titles gon; gop Progress/Statistics/This week thanh 1 the
-- Widget Eisenhower van nguyen (bam widget van mo man them ghi chu)
+DuckPacket v24 (chua bien dich)
+MOI : lib/courses_screen.dart
+DE  : library, import_service, backup_service, tracks, home_screen, tabs (giu CRLF), game_session_screen, bag_screen, duck
+XOA : lib/library_screen.dart  (git rm lib/library_screen.dart) - da thay bang courses_screen.dart
+Khong them package.
+- Man "Courses": chon khoa, file JSON cua MOI khoa luon hien (ENCOR/CCBA: file them vao se noi sau bai co san), tao/doi ten/xoa khoa Custom, Sample JSON, Backup/Restore/Reset.
+- Folder bi bo (thu tu file cu duoc giu); file cu tu ve "Custom 1".
+- Vit mac do co them bieu cam: cheer, worried, determined, love, sad, shocked. Vit canh cau hoi doi mat theo combo/cau sai.
+- Bo muc trang phuc trong Bag. Hop thoai tiep tuc bai gon hon.

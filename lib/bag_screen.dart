@@ -150,18 +150,6 @@ class BagScreen extends ConsumerWidget {
                   ),
                 ),
               ),
-              Container(
-                padding: const EdgeInsets.all(12),
-                decoration: duoCard(border: AppColors.line, fill: AppColors.soft, shadow: AppColors.line),
-                child: Row(children: [
-                  Icon(Icons.lock_rounded, color: AppColors.locked),
-                  SizedBox(width: 10),
-                  Expanded(
-                    child: Text('Duck outfits: coming soon',
-                        style: TextStyle(fontWeight: FontWeight.w700, color: AppColors.lockedShadow)),
-                  ),
-                ]),
-              ),
               const SizedBox(height: 16),
               Text('Beat a boss, then open the chest at the end of the section to earn items.',
                   textAlign: TextAlign.center,

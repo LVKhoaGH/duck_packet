@@ -3,10 +3,8 @@ import 'i18n.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'bag.dart';
 import 'duck.dart';
-import 'backup_service.dart';
 import 'bag_screen.dart';
 import 'extras.dart';
-import 'history.dart';
 import 'settings_screen.dart';
 import 'stats_chart.dart';
 import 'titles.dart';
@@ -14,7 +12,6 @@ import 'models.dart';
 import 'providers.dart';
 import 'quests.dart';
 import 'quests_screen.dart';
-import 'session_save.dart';
 import 'sfx.dart';
 import 'study.dart';
 import 'theme.dart';
@@ -77,66 +74,6 @@ class ProfileTab extends ConsumerWidget {
           ),
         ),
       );
-
-  void _snack(BuildContext c, String t) => ScaffoldMessenger.of(c).showSnackBar(SnackBar(content: Text(t)));
-
-  Future<void> _backup(BuildContext context, WidgetRef ref) async {
-    try {
-      final msg = await ref.read(backupServiceProvider).export();
-      if (msg != null && context.mounted) _snack(context, msg);
-    } catch (e) {
-      if (context.mounted) _snack(context, 'Backup failed: $e');
-    }
-  }
-
-  Future<void> _restore(BuildContext context, WidgetRef ref) async {
-    final ok = await showDialog<bool>(
-      context: context,
-      builder: (ctx) => AlertDialog(
-        title: const Text('Restore backup?'),
-        content: const Text('Current progress will be replaced by the backup file.'),
-        actions: [
-          TextButton(onPressed: () => Navigator.pop(ctx, false), child: const Text('CANCEL')),
-          TextButton(onPressed: () => Navigator.pop(ctx, true), child: const Text('CHOOSE FILE')),
-        ],
-      ),
-    );
-    if (ok != true) return;
-    try {
-      final msg = await ref.read(backupServiceProvider).restore();
-      if (msg != null && context.mounted) _snack(context, msg);
-    } catch (e) {
-      if (context.mounted) _snack(context, 'Restore failed: $e');
-    }
-  }
-
-  Future<void> _reset(BuildContext context, WidgetRef ref) async {
-    final ok = await showDialog<bool>(
-      context: context,
-      builder: (ctx) => AlertDialog(
-        title: const Text('Reset progress?'),
-        content: const Text('XP, streak, cleared stages, mistakes, history and bag items will be cleared.'),
-        actions: [
-          TextButton(onPressed: () => Navigator.pop(ctx, false), child: const Text('CANCEL')),
-          TextButton(
-              onPressed: () => Navigator.pop(ctx, true),
-              child: const Text('RESET', style: TextStyle(color: AppColors.error, fontWeight: FontWeight.w700))),
-        ],
-      ),
-    );
-    if (ok == true) {
-      Sfx.play('tap');
-      ref.read(statsProvider.notifier).reset();
-      ref.read(extrasProvider.notifier).reset();
-      ref.read(studyProvider.notifier).reset();
-      ref.read(historyProvider.notifier).reset();
-      ref.read(bagProvider.notifier).reset();
-      ref.read(metaProvider.notifier).reset();
-      clearSessionSaves();
-      ref.read(duckProvider.notifier).reset();
-      ref.read(duckMuscleProvider.notifier).reset();
-    }
-  }
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -293,25 +230,6 @@ class ProfileTab extends ConsumerWidget {
           const ProgressChartCard(),
           const SizedBox(height: 10),
           Container(padding: const EdgeInsets.all(16), decoration: duoCard(), child: WeekRow(stats.days)),
-        ]),
-      ),
-      const SizedBox(height: 10),
-      _Fold(
-        title: 'Data',
-        child: Column(children: [
-          Button3D(label: 'Backup progress', color: AppColors.success, shadow: AppColors.successShadow, onPressed: () => _backup(context, ref)),
-          const SizedBox(height: 10),
-          Button3D(label: 'Restore backup', color: AppColors.secondary, shadow: AppColors.primaryShadow, onPressed: () => _restore(context, ref)),
-          const SizedBox(height: 18),
-          GestureDetector(
-            onTap: () => _reset(context, ref),
-            child: Container(
-              height: 54,
-              alignment: Alignment.center,
-              decoration: duoCard(border: AppColors.error, shadow: AppColors.errorShadow),
-              child: const Text('RESET PROGRESS', style: TextStyle(color: AppColors.error, fontWeight: FontWeight.w700, letterSpacing: 0.8)),
-            ),
-          ),
         ]),
       ),
       const SizedBox(height: 40),

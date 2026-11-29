@@ -85,7 +85,7 @@ DuckItem? duckItemById(String? id) {
 }
 
 // ───────────────────────── look ─────────────────────────
-enum DuckMood { idle, happy, confused, sleepy }
+enum DuckMood { idle, happy, confused, sleepy, cheer, worried, determined, love, sad, shocked }
 
 class DuckLook {
   final Color color;
@@ -317,7 +317,7 @@ class DuckPainter extends CustomPainter {
     canvas.translate(-90, 140);
 
     final m = look.muscle;
-    final closed = blink || mood == DuckMood.sleepy || mood == DuckMood.happy;
+    final closed = blink || mood == DuckMood.sleepy || _smiling;
 
     // legend aura
     if (m >= 6) {
@@ -352,11 +352,15 @@ class DuckPainter extends CustomPainter {
 
     // eyes
     if (closed) {
-      _closedEyes(canvas, mood == DuckMood.happy && !blink);
+      _closedEyes(canvas, _smiling && !blink);
     } else {
       _img(canvas, DuckArt.eyes, false);
       if (mood == DuckMood.confused) {
         _brows(canvas, false);
+      } else if (mood == DuckMood.worried || mood == DuckMood.sad) {
+        _browsWorried(canvas);
+      } else if (mood == DuckMood.determined) {
+        _brows(canvas, true);
       } else if (m >= 4) {
         _brows(canvas, true);
       }
@@ -394,6 +398,7 @@ class DuckPainter extends CustomPainter {
       _sparkle(canvas, const Offset(1120, 380), 28, const Color(0xFFFFD54A));
       _sparkle(canvas, const Offset(240, 560), 30, const Color(0xFFFFD54A));
     }
+    _moodFx(canvas);
 
     canvas.restore();
   }
@@ -461,6 +466,64 @@ class DuckPainter extends CustomPainter {
     } else {
       canvas.drawLine(_eyeL.translate(-110, -135), _eyeL.translate(110, -180), p);
       canvas.drawLine(_eyeR.translate(-110, -100), _eyeR.translate(110, -95), p);
+    }
+  }
+
+  bool get _smiling => mood == DuckMood.happy || mood == DuckMood.cheer || mood == DuckMood.love;
+
+  void _browsWorried(Canvas canvas) {
+    final p = _stroke(_ink, 30);
+    canvas.drawLine(_eyeL.translate(-110, -110), _eyeL.translate(110, -170), p);
+    canvas.drawLine(_eyeR.translate(-110, -170), _eyeR.translate(110, -110), p);
+  }
+
+  void _drop(Canvas canvas, Offset c, double r, Color col) {
+    final p = Path()
+      ..moveTo(c.dx, c.dy - r * 1.5)
+      ..cubicTo(c.dx + r, c.dy - r * 0.2, c.dx + r, c.dy + r, c.dx, c.dy + r)
+      ..cubicTo(c.dx - r, c.dy + r, c.dx - r, c.dy - r * 0.2, c.dx, c.dy - r * 1.5)
+      ..close();
+    canvas.drawPath(p, _fill(col));
+  }
+
+  void _heart(Canvas canvas, Offset c, double r, Color col) {
+    final p = Path()
+      ..moveTo(c.dx, c.dy + r)
+      ..cubicTo(c.dx - r * 1.6, c.dy - r * 0.2, c.dx - r * 0.8, c.dy - r * 1.5, c.dx, c.dy - r * 0.5)
+      ..cubicTo(c.dx + r * 0.8, c.dy - r * 1.5, c.dx + r * 1.6, c.dy - r * 0.2, c.dx, c.dy + r)
+      ..close();
+    canvas.drawPath(p, _fill(col));
+  }
+
+  /// Extra marks for the newer moods (sparkles, hearts, sweat drop, tears, exclamation).
+  void _moodFx(Canvas canvas) {
+    switch (mood) {
+      case DuckMood.cheer:
+        for (final o in const [Offset(1040, 250), Offset(1130, 390), Offset(240, 560), Offset(300, 250)]) {
+          _sparkle(canvas, o, 40, const Color(0xFFFFD54A));
+        }
+        break;
+      case DuckMood.worried:
+        _drop(canvas, const Offset(1010, 330), 34, const Color(0xFF4FC3F7));
+        break;
+      case DuckMood.determined:
+        _text(canvas, '!', const Offset(1000, 150), 240, const Color(0xFFFF7043));
+        break;
+      case DuckMood.love:
+        _heart(canvas, const Offset(1040, 250), 52, const Color(0xFFEF5350));
+        _heart(canvas, const Offset(1130, 400), 34, const Color(0xFFF48FB1));
+        _heart(canvas, const Offset(240, 560), 38, const Color(0xFFF48FB1));
+        break;
+      case DuckMood.sad:
+        _drop(canvas, _eyeL.translate(-10, 120), 26, const Color(0xFF4FC3F7));
+        _drop(canvas, _eyeR.translate(10, 120), 26, const Color(0xFF4FC3F7));
+        break;
+      case DuckMood.shocked:
+        _text(canvas, '!', const Offset(985, 140), 270, const Color(0xFFFFB300));
+        _text(canvas, '!', const Offset(1090, 200), 180, const Color(0xFFFFB300));
+        break;
+      default:
+        break;
     }
   }
 

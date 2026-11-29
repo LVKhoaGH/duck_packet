@@ -12,12 +12,15 @@ class Pack {
 
   /// Id of the folder this file sits in; '' = not in a folder. Stored by the app, never inside the user's JSON.
   final String folder;
-  Pack({required this.id, required this.name, required this.enabled, required this.data, this.folder = ''});
+
+  /// Which course this file belongs to: 'encor', 'ccba' or the id of a custom course ('custom', 'c123...').
+  final String courseId;
+  Pack({required this.id, required this.name, required this.enabled, required this.data, this.folder = '', this.courseId = 'custom'});
 
   late final Course course = Course.fromJson(data);
 
   Pack copy({bool? enabled, String? folder}) =>
-      Pack(id: id, name: name, enabled: enabled ?? this.enabled, data: data, folder: folder ?? this.folder);
+      Pack(id: id, name: name, enabled: enabled ?? this.enabled, data: data, folder: folder ?? this.folder, courseId: courseId);
 
   int get nodeCount => course.chapters.fold(0, (a, c) => a + c.nodes.length);
   int get questionCount => course.allNodes.fold(0, (a, n) => a + n.questions.length);
@@ -29,12 +32,13 @@ class Pack {
   Set<String> get ownChapterIds => course.chapters.where((c) => !c.extend).map((c) => c.id).toSet();
   Set<String> get ownNodeIds => course.chapters.expand((c) => c.nodes).where((n) => !n.extend).map((n) => n.id).toSet();
 
-  Map<String, dynamic> toJson() => {'id': id, 'name': name, 'enabled': enabled, 'folder': folder, 'data': data};
+  Map<String, dynamic> toJson() => {'id': id, 'name': name, 'enabled': enabled, 'folder': folder, 'course': courseId, 'data': data};
   factory Pack.fromJson(Map<String, dynamic> j) => Pack(
         id: '${j['id']}',
         name: '${j['name']}',
         enabled: j['enabled'] != false,
         folder: '${j['folder'] ?? ''}',
+        courseId: '${j['course'] ?? 'custom'}',
         data: Map<String, dynamic>.from(j['data'] as Map),
       );
 }
@@ -44,6 +48,28 @@ class PackNotifier extends Notifier<List<Pack>> {
   Box get _box => Hive.box('course');
 
   void _persist(List<Pack> l) => _box.put('packs', jsonEncode(l.map((p) => p.toJson()).toList()));
+
+  /// Folders no longer exist: flatten old folders into one list (same order as before) and clear the folder field.
+  List<Pack> _unfold(List<Pack> l) {
+    if (!l.any((p) => p.folder.isNotEmpty)) return l;
+    final order = <String>[];
+    final raw = _box.get('folders');
+    if (raw is String && raw.isNotEmpty) {
+      try {
+        for (final e in jsonDecode(raw) as List) {
+          order.add('${(e as Map)['id']}');
+        }
+      } catch (_) {}
+    }
+    final sorted = <Pack>[];
+    for (final f in order) {
+      sorted.addAll(l.where((p) => p.folder == f));
+    }
+    sorted.addAll(l.where((p) => !order.contains(p.folder)));
+    final flat = <Pack>[for (final p in sorted) p.copy(folder: '')];
+    _persist(flat);
+    return flat;
+  }
 
   @override
   List<Pack> build() {
@@ -59,7 +85,7 @@ class PackNotifier extends Notifier<List<Pack>> {
           } catch (_) {}
         }
       } catch (_) {}
-      return out;
+      return _unfold(out);
     }
     // Migrate the single course saved by older versions ('active').
     final old = _box.get('active');
@@ -76,22 +102,24 @@ class PackNotifier extends Notifier<List<Pack>> {
   }
 
   /// Adds a file (or replaces the pack with the same name). Returns an error text, or null on success.
-  String? add(String name, Map<String, dynamic> data, {String folder = ''}) {
+  String? add(String name, Map<String, dynamic> data,
+      {String folder = '', String courseId = 'custom', Set<String> reservedChapters = const {}, Set<String> reservedNodes = const {}}) {
     final errs = validatePack(data);
     if (errs.isNotEmpty) {
       return errs.take(8).join('\n') + (errs.length > 8 ? '\n... and ${errs.length - 8} more' : '');
     }
-    final at = state.indexWhere((p) => p.name == name);
+    final at = state.indexWhere((p) => p.name == name && p.courseId == courseId);
     final pack = Pack(
       id: at >= 0 ? state[at].id : DateTime.now().microsecondsSinceEpoch.toString(),
       name: name,
       enabled: at >= 0 ? state[at].enabled : true,
       data: data,
       folder: at >= 0 ? state[at].folder : folder,
+      courseId: courseId,
     );
-    final usedCh = <String>{}, usedNodes = <String>{};
+    final usedCh = <String>{...reservedChapters}, usedNodes = <String>{...reservedNodes};
     for (var i = 0; i < state.length; i++) {
-      if (i == at) continue;
+      if (i == at || state[i].courseId != courseId) continue;
       usedCh.addAll(state[i].ownChapterIds); // file 'extends' không giữ id nên không chặn file gốc nhập sau
       usedNodes.addAll(state[i].ownNodeIds);
     }
@@ -127,7 +155,7 @@ class PackNotifier extends Notifier<List<Pack>> {
   void move(String id, int delta) {
     final i = state.indexWhere((p) => p.id == id);
     if (i < 0) return;
-    final same = <int>[for (var k = 0; k < state.length; k++) if (state[k].folder == state[i].folder) k];
+    final same = <int>[for (var k = 0; k < state.length; k++) if (state[k].courseId == state[i].courseId) k];
     final pos = same.indexOf(i);
     final to = pos + delta;
     if (to < 0 || to >= same.length) return;
@@ -161,6 +189,12 @@ class PackNotifier extends Notifier<List<Pack>> {
     _persist(state);
   }
 
+  /// Removes every file of one course.
+  void removeInCourse(String courseId) {
+    state = state.where((p) => p.courseId != courseId).toList();
+    _persist(state);
+  }
+
   /// Takes every file out of the folder (used when a folder is deleted but its files are kept).
   void ungroup(String folder) {
     state = [for (final p in state) p.folder == folder ? p.copy(folder: '') : p];
@@ -169,6 +203,57 @@ class PackNotifier extends Notifier<List<Pack>> {
 }
 
 final packsProvider = NotifierProvider<PackNotifier, List<Pack>>(PackNotifier.new);
+
+// ───────────────────────── custom courses ─────────────────────────
+/// A course the user made (Custom 1, Custom 2...). ENCOR and CCBA are built in and are not listed here.
+class UserCourse {
+  final String id, name;
+  const UserCourse(this.id, this.name);
+  Map<String, dynamic> toJson() => {'id': id, 'name': name};
+}
+
+/// Stored in Hive box 'course', key 'ucourses'. There is always at least one ('custom' = the old Custom course).
+class UserCourseNotifier extends Notifier<List<UserCourse>> {
+  Box get _box => Hive.box('course');
+
+  void _persist(List<UserCourse> l) => _box.put('ucourses', jsonEncode(l.map((c) => c.toJson()).toList()));
+
+  @override
+  List<UserCourse> build() {
+    final raw = _box.get('ucourses');
+    if (raw is String && raw.isNotEmpty) {
+      try {
+        final out = <UserCourse>[];
+        for (final e in jsonDecode(raw) as List) {
+          final m = Map<String, dynamic>.from(e as Map);
+          out.add(UserCourse('${m['id']}', '${m['name']}'));
+        }
+        if (out.isNotEmpty) return out;
+      } catch (_) {}
+    }
+    return const [UserCourse('custom', 'Custom 1')];
+  }
+
+  String create(String name) {
+    final id = 'c${DateTime.now().microsecondsSinceEpoch}';
+    state = [...state, UserCourse(id, name)];
+    _persist(state);
+    return id;
+  }
+
+  void rename(String id, String name) {
+    state = [for (final c in state) c.id == id ? UserCourse(id, name) : c];
+    _persist(state);
+  }
+
+  void remove(String id) {
+    if (state.length <= 1) return;
+    state = state.where((c) => c.id != id).toList();
+    _persist(state);
+  }
+}
+
+final userCoursesProvider = NotifierProvider<UserCourseNotifier, List<UserCourse>>(UserCourseNotifier.new);
 
 // ───────────────────────── folders ─────────────────────────
 /// A folder that groups several imported files. Purely organisational; the JSON files are untouched.

@@ -6,7 +6,7 @@ import 'package:hive_flutter/hive_flutter.dart';
 import 'duck.dart';
 import 'i18n.dart';
 import 'library.dart';
-import 'library_screen.dart';
+import 'courses_screen.dart';
 import 'models.dart';
 import 'sfx.dart';
 import 'theme.dart';
@@ -121,13 +121,35 @@ class Bundled {
   }
 }
 
-/// Makes courseProvider follow the chosen course: bundled files for ENCOR / CCBA, imported files for Custom.
+/// Built-in lessons + the user's own files of the same course (user chapters go after the built-in ones).
+Course? combineCourses(Course? base, Course? user) {
+  if (base == null) return user;
+  if (user == null) return base;
+  final seen = <String>{};
+  final gl = <GlossaryItem>[];
+  for (final g in [...base.glossary, ...user.glossary]) {
+    if (seen.add(g.term.toLowerCase())) gl.add(g);
+  }
+  return Course(id: base.id, title: base.title, chapters: foldChapters([...base.chapters, ...user.chapters]), glossary: gl);
+}
+
+/// Short name for the course chip in the top bar.
+String trackLabel(String id, List<UserCourse> users) {
+  if (id == 'encor') return 'ENCOR';
+  if (id == 'ccba') return 'CCBA';
+  for (final c in users) {
+    if (c.id == id) return c.name;
+  }
+  return 'DUCK';
+}
+
+/// Makes courseProvider follow the chosen course: built-in files (ENCOR / CCBA) plus the files the user added to it.
 Override courseOverride() => courseProvider.overrideWith((ref) {
       final t = ref.watch(trackProvider);
-      if (t.isEmpty || t == kTrackCustom) {
-        return AsyncData<Course?>(mergeCourse(ref.watch(packsProvider), ref.watch(foldersProvider)));
-      }
-      return AsyncData<Course?>(Bundled.byTrack[t]);
+      final id = t.isEmpty ? kTrackCustom : t;
+      final packs = ref.watch(packsProvider);
+      final user = mergeCourse([for (final p in packs) if (p.courseId == id) p], ref.watch(foldersProvider));
+      return AsyncData<Course?>(combineCourses(Bundled.byTrack[id], user));
     });
 
 // ───────────────────────── screens ─────────────────────────
@@ -204,27 +226,6 @@ class TrackPickerScreen extends ConsumerWidget {
                     ),
                   ),
                 ),
-              if (!first && cur == kTrackCustom)
-                PressScale(
-                  scale: 0.98,
-                  onTap: () {
-                    Sfx.play('tap');
-                    Navigator.push(context, slideUpRoute(const LibraryScreen()));
-                  },
-                  child: Container(
-                    padding: const EdgeInsets.all(14),
-                    decoration: duoCard(border: AppColors.streak, shadow: AppColors.streakShadow),
-                    child: Row(children: [
-                      const Icon(Icons.folder_open_rounded, color: AppColors.streak, size: 30),
-                      const SizedBox(width: 14),
-                      Expanded(
-                        child: Text('Manage my JSON files',
-                            style: TextStyle(fontSize: 17, fontWeight: FontWeight.w700, color: AppColors.ink)),
-                      ),
-                      Icon(Icons.chevron_right_rounded, color: AppColors.faint),
-                    ]),
-                  ),
-                ),
             ]),
           ),
         ),
@@ -259,7 +260,7 @@ class NoContentScreen extends ConsumerWidget {
                 width: 240,
                 child: Button3D(
                   label: 'Change course',
-                  onPressed: () => Navigator.push(context, slideUpRoute(const TrackPickerScreen())),
+                  onPressed: () => Navigator.push(context, slideUpRoute(const CoursesScreen())),
                 ),
               ),
             ]),

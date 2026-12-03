@@ -9,6 +9,7 @@ import 'i18n.dart';
 import 'settings.dart';
 import 'sfx.dart';
 import 'theme.dart';
+import 'update_service.dart';
 import 'widgets.dart';
 
 class SettingsScreen extends ConsumerWidget {
@@ -189,6 +190,8 @@ class SettingsScreen extends ConsumerWidget {
                   ]),
                 ),
               ),
+              if (UpdateService.supported) _head('App update'),
+              const UpdateTile(),
             ]),
           ),
         ]),

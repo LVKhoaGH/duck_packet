@@ -1,0 +1,132 @@
+{
+  "course_id": "diagram_demo",
+  "course_title": "Diagram + quick check demo",
+  "chapters": [
+    {
+      "chapter_id": "chap_diag_demo",
+      "chapter_title": "Demo · SD-Access basics",
+      "nodes": [
+        {
+          "node_id": "node_diag_sda",
+          "node_title": "SD-Access planes (diagram demo)",
+          "icon": "router.svg",
+          "lesson": [
+            {
+              "type": "diagram",
+              "title": "Bốn mặt phẳng của SD-Access",
+              "body": "Mỗi mặt phẳng làm một việc riêng. Catalyst Center tự động hóa cả ba mặt phẳng còn lại.",
+              "diagram": {
+                "kind": "layers",
+                "layers": [
+                  {"label": "Management plane", "sub": "Cisco Catalyst Center", "color": "secondary"},
+                  {"label": "Control plane", "sub": "LISP: ánh xạ EID → RLOC", "color": "primary"},
+                  {"label": "Data plane", "sub": "VXLAN: đóng gói MAC-in-IP, thêm tối thiểu 50 byte", "color": "success"},
+                  {"label": "Policy plane", "sub": "Cisco TrustSec: SGT 16-bit do ISE gán", "color": "streak"}
+                ],
+                "caption": "Học thuộc theo thứ tự: Management, Control, Data, Policy."
+              },
+              "note": "Chỉ cần nhớ mỗi mặt phẳng dùng công nghệ nào."
+            },
+            {
+              "type": "diagram",
+              "title": "Edge node đăng ký endpoint",
+              "diagram": {
+                "kind": "chain",
+                "boxes": [
+                  {"label": "Endpoint", "sub": "cắm cáp hoặc kết nối Wi-Fi", "color": "primary"},
+                  {"label": "Fabric edge node", "sub": "thêm endpoint vào EID-table cục bộ", "color": "success"},
+                  {"label": "Control plane node", "sub": "cập nhật host tracking database (HTDB)", "color": "streak"}
+                ],
+                "arrows": ["được phát hiện trên cổng", "LISP map-register"]
+              },
+              "bullets": ["Nếu không phân giải được RLOC đích, lưu lượng được gửi tới default fabric border node."]
+            },
+            {
+              "type": "diagram",
+              "title": "Một fabric site đơn giản",
+              "diagram": {
+                "kind": "topology",
+                "ratio": 0.7,
+                "nodes": [
+                  {"id": "b", "label": "Border + CP", "kind": "router", "x": 50, "y": 16},
+                  {"id": "e1", "label": "Edge 1", "kind": "switch", "x": 22, "y": 52},
+                  {"id": "e2", "label": "Edge 2", "kind": "switch", "x": 78, "y": 52},
+                  {"id": "h1", "label": "Host A", "kind": "pc", "x": 22, "y": 88},
+                  {"id": "h2", "label": "Host B", "kind": "pc", "x": 78, "y": 88}
+                ],
+                "links": [
+                  {"a": "b", "b": "e1", "label": "underlay L3"},
+                  {"a": "b", "b": "e2", "label": "underlay L3"},
+                  {"a": "e1", "b": "h1"},
+                  {"a": "e2", "b": "h2"}
+                ]
+              }
+            },
+            {
+              "type": "tip",
+              "title": "Mẹo thi",
+              "body": "Underlay là IP routed access; mọi thứ của người dùng nằm trong overlay (fabric)."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Mặt phẳng nào của SD-Access dùng LISP?",
+              "options": ["Control plane", "Data plane", "Policy plane", "Management plane"],
+              "correct_answer": "Control plane",
+              "explanation": "LISP là giao thức control plane, lưu ánh xạ EID → RLOC.",
+              "lesson_ref": 1,
+              "prompt_en": "Which SD-Access plane uses LISP?",
+              "options_en": ["Control plane", "Data plane", "Policy plane", "Management plane"],
+              "explanation_en": "LISP is the control plane protocol; it stores EID-to-RLOC mappings."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Đóng gói VXLAN thêm tối thiểu bao nhiêu byte overhead?",
+              "options": ["20 byte", "50 byte", "100 byte", "1500 byte"],
+              "correct_answer": "50 byte",
+              "explanation": "Header VXLAN, UDP, IP ngoài và Ethernet ngoài cộng lại tối thiểu 50 byte.",
+              "lesson_ref": 1,
+              "prompt_en": "How many bytes of overhead does VXLAN encapsulation add at a minimum?",
+              "options_en": ["20 bytes", "50 bytes", "100 bytes", "1500 bytes"],
+              "explanation_en": "The VXLAN, UDP, outer IP and outer Ethernet headers add at least 50 bytes."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Khi edge node phát hiện endpoint mới, nó gửi thông điệp nào tới control plane node?",
+              "options": ["LISP map-register", "LISP map-request", "SXP update", "OSPF LSA"],
+              "correct_answer": "LISP map-register",
+              "explanation": "Edge node gửi map-register để control plane node cập nhật HTDB.",
+              "lesson_ref": 2,
+              "prompt_en": "When an edge node detects a new endpoint, which message does it send to the control plane node?",
+              "options_en": ["LISP map-register", "LISP map-request", "SXP update", "OSPF LSA"],
+              "explanation_en": "The edge node sends a map-register so the control plane node updates the HTDB."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Nếu không phân giải được RLOC đích, lưu lượng được gửi tới đâu?",
+              "options": ["Default fabric border node", "Catalyst Center", "Cisco ISE", "Bị loại bỏ"],
+              "correct_answer": "Default fabric border node",
+              "explanation": "Khi không phân giải được RLOC, lưu lượng đi tới default fabric border node.",
+              "lesson_ref": 2,
+              "prompt_en": "If the destination RLOC cannot be resolved, where is the traffic sent?",
+              "options_en": ["Default fabric border node", "Catalyst Center", "Cisco ISE", "It is dropped"],
+              "explanation_en": "When the RLOC cannot be resolved, traffic goes to the default fabric border node."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Thành phần nào gán SGT cho người dùng khi họ kết nối vào mạng?",
+              "options": ["Cisco ISE", "Edge node tự chọn ngẫu nhiên", "Control plane node", "Border node"],
+              "correct_answer": "Cisco ISE",
+              "explanation": "SGT được Cisco ISE gán trong authorization policy khi người dùng hoặc thiết bị kết nối.",
+              "lesson_ref": 1,
+              "prompt_en": "Which component assigns the SGT when a user connects to the network?",
+              "options_en": ["Cisco ISE", "The edge node, randomly", "The control plane node", "The border node"],
+              "explanation_en": "Cisco ISE assigns the SGT in an authorization policy when a user or device connects."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

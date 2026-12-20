@@ -6,7 +6,7 @@ MOI:  lib/course_image.dart (ImageStore + widget CourseImage: cham de phong to)
 DE:   pubspec.yaml (them 2 thu muc images vao assets -> chay flutter pub get)
       lib/import_service.dart, lib/library.dart, lib/learn_tab.dart, lib/game_session_screen.dart, lib/exam_screen.dart
 XOA:  khong
-GHI CHU: library.dart / learn_tab.dart / game_session_screen.dart la ban v26 + them phan anh (hay ap v26 truoc).
+GHI CHU: ZIP NAY GOM LUON CA V26 (lesson_check.dart, lesson_diagram.dart, models.dart, samples/diagram_gate_sample.json) + V27. Giai nen de len la du.
 
 JSON: the lesson hoac cau hoi them  "image": "ten.png"  hoac  "image": "https://..."
 Import: Courses -> ADD JSON FILES -> chon .zip (JSON + anh) hoac chon json va cac file anh cung luc.

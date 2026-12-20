@@ -53,6 +53,13 @@ class Question {
         raw: Map<String, dynamic>.from(j),
       );
 
+  /// Thẻ lesson liên quan tới câu này (field tùy chọn "lesson_ref", 1 = thẻ đầu tiên). null = không khai báo.
+  int? get lessonRef {
+    final v = raw['lesson_ref'];
+    final n = v is num ? v.toInt() : int.tryParse('$v');
+    return (n != null && n >= 1) ? n : null;
+  }
+
   /// Có nội dung tiếng Anh tùy chọn (prompt_en, explanation_en, options_en, items_en, pairs_en, template_en)?
   bool get hasEn =>
       raw.containsKey('prompt_en') ||
@@ -121,7 +128,7 @@ class Question {
 }
 
 /// One swipeable lesson card. Kept as a raw map so new card types never break old files.
-/// type: text | flow | code | compare | tip | warn
+/// type: text | flow | code | compare | tip | warn | diagram
 class LessonCard {
   final Map<String, dynamic> m;
   LessonCard(this.m);

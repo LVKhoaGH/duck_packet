@@ -49,11 +49,15 @@ List<_ExamItem> _buildExam(Course c, int n, ExamProfile pf) {
   final rnd = Random();
   final groups = domainStats(c).where((g) => _ok(g.qs, pf).isNotEmpty).toList();
   if (groups.isEmpty) return [];
-  final sumW = groups.fold<int>(0, (a, g) => a + (pf.weights[g.order] ?? 10));
+  // Nhóm không thuộc domain nào của đề thi (ví dụ chương giới thiệu/phụ lục của BABOK) không được tính vào
+  // Full exam, trừ khi khóa không có domain nào nhận diện được (khi đó chia đều như trước).
+  final anyKnown = groups.any((g) => pf.weights.containsKey(g.order));
+  int wOf(DomainStat g) => pf.weights[g.order] ?? (anyKnown ? 0 : 10);
+  final sumW = groups.fold<int>(0, (a, g) => a + wOf(g));
   final picked = <_ExamItem>[];
   final used = <Question>{};
   for (final g in groups) {
-    final w = pf.weights[g.order] ?? 10;
+    final w = wOf(g);
     final want = (n * w / sumW).round();
     final pool = _ok(g.qs, pf)..shuffle(rnd);
     for (final q in pool.take(min(want, pool.length))) {

@@ -1,0 +1,1320 @@
+{
+  "course_id": "babok_v3_appD",
+  "course_title": "BABOK® Guide v3 - Appendix D: Summary of Changes from v2.0",
+  "chapters": [
+    {
+      "chapter_id": "babok_appD",
+      "chapter_title": "Appendix D: Summary of Changes from BABOK® Guide v2.0 (Thay đổi so với v2.0)",
+      "nodes": [
+        {
+          "node_id": "babok_D_0_b1",
+          "node_title": "Appendix D: Summary of Changes from BABOK® Guide v2.0 – Tổng quan và Introduction",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Mục đích",
+              "body": "BABOK v3 đã sửa, tái cấu trúc, viết lại sâu rộng v2.0. Phụ lục này cho biết chủ đề của v2.0 nằm ở đâu trong v3."
+            },
+            {
+              "type": "warn",
+              "title": "Không đầy đủ",
+              "body": "Đây không phải mô tả đầy đủ mọi thay đổi; một số task, kỹ thuật đã đổi phạm vi đáng kể ở mức chi tiết."
+            },
+            {
+              "type": "text",
+              "title": "Business Analysis",
+              "body": "Định nghĩa khái niệm chính được cập nhật để khớp các thay đổi khác, đặc biệt là Business Analysis Core Concept Model (BACCM)."
+            },
+            {
+              "type": "text",
+              "title": "BACCM (MỚI)",
+              "body": "Model gồm 6 thuật ngữ có nghĩa chung với mọi người làm BA, giúp thảo luận BA và các quan hệ bằng thuật ngữ chung."
+            },
+            {
+              "type": "text",
+              "title": "Requirements and Design (MỚI)",
+              "body": "Phần mới mô tả sự phân biệt và chồng lấn giữa hai khái niệm then chốt: requirements và design."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Phần nào là MỚI trong Business Analysis Key Concepts của v3?",
+              "options": [
+                "Requirements Classification Schema",
+                "Glossary",
+                "Underlying Competencies",
+                "BACCM và Requirements and Design"
+              ],
+              "correct_answer": "BACCM và Requirements and Design",
+              "prompt_en": "Which parts are NEW in v3 Business Analysis Key Concepts?",
+              "options_en": [
+                "Requirements Classification Schema",
+                "Glossary",
+                "Underlying Competencies",
+                "BACCM and Requirements and Design"
+              ],
+              "explanation_en": "BACCM; Requirements and Design.",
+              "explanation": "BACCM and the Requirements and Design section are new in v3 key concepts."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Vì sao định nghĩa business analysis được cập nhật trong v3?",
+              "options": [
+                "Để bỏ khái niệm stakeholder",
+                "Để thay bằng định nghĩa của PMI",
+                "Để khớp với các thay đổi khác, đặc biệt là BACCM",
+                "Để chỉ áp dụng cho IT"
+              ],
+              "correct_answer": "Để khớp với các thay đổi khác, đặc biệt là BACCM",
+              "prompt_en": "Why was the definition of business analysis updated in v3?",
+              "options_en": [
+                "To drop stakeholders",
+                "To adopt PMI's",
+                "To align with other changes, especially BACCM",
+                "To apply to IT only"
+              ],
+              "explanation_en": "Align with BACCM.",
+              "explanation": "The definition was updated to align with other changes, specifically the BACCM."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Appendix D có mô tả đầy đủ mọi thay đổi giữa v2.0 và v3 không?",
+              "options": [
+                "Có, đầy đủ từng dòng",
+                "Chỉ mô tả kỹ thuật mới",
+                "Không; chỉ là tổng quan, một số phạm vi đã đổi ở mức chi tiết hơn",
+                "Chỉ mô tả perspective"
+              ],
+              "correct_answer": "Không; chỉ là tổng quan, một số phạm vi đã đổi ở mức chi tiết hơn",
+              "prompt_en": "Does Appendix D fully describe every change?",
+              "options_en": [
+                "Yes, line by line",
+                "Only new techniques",
+                "No; it is an overview",
+                "Only perspectives"
+              ],
+              "explanation_en": "No, overview only.",
+              "explanation": "The summary is not a complete description; some task or technique scopes changed at a lower level."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_D_1_b1",
+          "node_title": "Appendix D: Summary of Changes from BABOK® Guide v2.0 – Bài 1: Đổi tên Knowledge Area",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Planning and Monitoring",
+              "body": "Giữ nguyên tên và trọng tâm. Một số task đổi tên, thêm 1 task mới, sắp xếp lại một số element."
+            },
+            {
+              "type": "text",
+              "title": "Elicitation → Elicitation and Collaboration",
+              "body": "Mở rộng: nhận chủ đề communication từ v2.0 và chủ đề MỚI collaboration; thêm hướng dẫn chi tiết."
+            },
+            {
+              "type": "tip",
+              "title": "Điểm mới của E&C",
+              "body": "Nhắc rõ unplanned elicitation (elicit không chính thức trong hội thoại). Đối tượng elicit là business analysis information, không chỉ requirements."
+            },
+            {
+              "type": "text",
+              "title": "RMC → Requirements Life Cycle Management",
+              "body": "Requirements Management and Communication đổi tên để nhấn mạnh requirement có vòng đời riêng và quản lý là hoạt động liên tục. Phần communication chuyển sang E&C."
+            },
+            {
+              "type": "text",
+              "title": "Enterprise Analysis → Strategy Analysis",
+              "body": "Enterprise Analysis tập trung việc đầu dự án. Strategy Analysis rộng hơn: hiểu current state, định nghĩa future state, xây change strategy, đánh giá rủi ro."
+            },
+            {
+              "type": "text",
+              "title": "Requirements Analysis → RADD",
+              "body": "Đổi tên vì mở rộng nội dung: thêm chủ đề design và vai trò BA trong design; nhận một số task từ Solution Assessment and Validation (đánh giá solution trước khi xây)."
+            },
+            {
+              "type": "text",
+              "title": "SA&V → Solution Evaluation",
+              "body": "Ít tập trung vào triển khai, tập trung đánh giá: solution có mang lại value không và điều gì cản tổ chức nhận đủ value."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Knowledge Area nào giữ nguyên tên từ v2.0 sang v3?",
+              "options": [
+                "Requirements Analysis",
+                "Enterprise Analysis",
+                "Elicitation",
+                "Business Analysis Planning and Monitoring"
+              ],
+              "correct_answer": "Business Analysis Planning and Monitoring",
+              "prompt_en": "Which knowledge area kept its name from v2.0 to v3?",
+              "options_en": [
+                "Requirements Analysis",
+                "Enterprise Analysis",
+                "Elicitation",
+                "BA Planning and Monitoring"
+              ],
+              "explanation_en": "Planning and Monitoring.",
+              "explanation": "Business Analysis Planning and Monitoring kept its name and focus."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Tên v3 của Enterprise Analysis là gì?",
+              "options": [
+                "Requirements Life Cycle Management",
+                "Solution Evaluation",
+                "Strategy Analysis",
+                "Business Architecture"
+              ],
+              "correct_answer": "Strategy Analysis",
+              "prompt_en": "What is Enterprise Analysis called in v3?",
+              "options_en": [
+                "RLCM",
+                "Solution Evaluation",
+                "Strategy Analysis",
+                "Business Architecture"
+              ],
+              "explanation_en": "Strategy Analysis.",
+              "explanation": "Enterprise Analysis (v2.0) is now Strategy Analysis (v3), with a broader purpose."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Vì sao RMC được đổi tên thành Requirements Life Cycle Management?",
+              "options": [
+                "Vì gộp với Strategy Analysis",
+                "Vì chỉ dùng cho agile",
+                "Vì bỏ hẳn traceability",
+                "Nhấn mạnh requirement có vòng đời riêng và quản lý là hoạt động liên tục"
+              ],
+              "correct_answer": "Nhấn mạnh requirement có vòng đời riêng và quản lý là hoạt động liên tục",
+              "prompt_en": "Why was RMC renamed Requirements Life Cycle Management?",
+              "options_en": [
+                "Merged with Strategy Analysis",
+                "Agile only",
+                "Traceability removed",
+                "To stress requirements' own life cycle and ongoing management"
+              ],
+              "explanation_en": "Life cycle, ongoing.",
+              "explanation": "The new name emphasizes that requirements have their own life cycle and management is ongoing."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Các hoạt động communication của RMC v2.0 được chuyển sang KA nào trong v3?",
+              "options": [
+                "RADD",
+                "Solution Evaluation",
+                "Strategy Analysis",
+                "Elicitation and Collaboration"
+              ],
+              "correct_answer": "Elicitation and Collaboration",
+              "prompt_en": "Where did RMC's communication activities move in v3?",
+              "options_en": [
+                "RADD",
+                "Solution Evaluation",
+                "Strategy Analysis",
+                "Elicitation and Collaboration"
+              ],
+              "explanation_en": "E&C.",
+              "explanation": "Communication activities moved from RMC to Elicitation and Collaboration."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Solution Evaluation v3 khác SA&V v2.0 chủ yếu ở điểm nào?",
+              "options": [
+                "Tập trung nhiều hơn vào triển khai",
+                "Chỉ đánh giá trước khi xây",
+                "Bỏ đánh giá giới hạn tổ chức",
+                "Ít tập trung triển khai, tập trung đánh giá value của solution"
+              ],
+              "correct_answer": "Ít tập trung triển khai, tập trung đánh giá value của solution",
+              "prompt_en": "How does v3 Solution Evaluation mainly differ from v2.0 SA&V?",
+              "options_en": [
+                "More on implementation",
+                "Only pre-build assessment",
+                "Dropped enterprise limits",
+                "Less on implementation, more on evaluating value"
+              ],
+              "explanation_en": "Evaluating value.",
+              "explanation": "v3 focuses less on implementing and more on evaluating whether value is delivered."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Đánh giá solution đề xuất TRƯỚC khi xây dựng thuộc KA nào trong v3?",
+              "options": [
+                "Solution Evaluation",
+                "Elicitation and Collaboration",
+                "Strategy Analysis",
+                "Requirements Analysis and Design Definition"
+              ],
+              "correct_answer": "Requirements Analysis and Design Definition",
+              "prompt_en": "In v3, where does assessing proposed solutions before construction belong?",
+              "options_en": [
+                "Solution Evaluation",
+                "E&C",
+                "Strategy Analysis",
+                "RADD"
+              ],
+              "explanation_en": "RADD.",
+              "explanation": "Assessing proposed solutions before construction is now part of RADD."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_D_2_b1",
+          "node_title": "Appendix D: Summary of Changes from BABOK® Guide v2.0 – Bài 2: Task Planning & Monitoring, Elicitation",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "2.1 Plan BA Approach",
+              "body": "→ 3.1 Plan BA Approach. Nội dung Prioritization và Change Management chuyển sang 3.3 Plan BA Governance."
+            },
+            {
+              "type": "text",
+              "title": "2.2, 2.3",
+              "body": "2.2 Conduct Stakeholder Analysis → 3.2 Plan Stakeholder Engagement. 2.3 Plan BA Activities → 3.1 Plan BA Approach."
+            },
+            {
+              "type": "text",
+              "title": "2.4, 2.5",
+              "body": "2.4 Plan BA Communication → 3.2 Plan Stakeholder Engagement. 2.5 Plan Requirements Management Process → 3.4 Plan BA Information Management (prioritization, change mgmt sang 3.3)."
+            },
+            {
+              "type": "text",
+              "title": "2.6",
+              "body": "Manage BA Performance → 3.5 Identify BA Performance Improvements."
+            },
+            {
+              "type": "text",
+              "title": "Elicitation v2 → v3",
+              "body": "Gồm:",
+              "bullets": [
+                "3.1 Prepare for Elicitation → 4.1",
+                "3.2 Conduct Elicitation Activity → 4.2 Conduct Elicitation",
+                "3.4 Confirm Elicitation Results → 4.3",
+                "3.3 Document Elicitation Results → 4.4 Communicate BA Information"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Task MỚI",
+              "body": "4.5 Manage Stakeholder Collaboration không có tương ứng ở v2.0."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Task v2.0 'Conduct Stakeholder Analysis' tương ứng task nào ở v3?",
+              "options": [
+                "3.3 Plan BA Governance",
+                "4.5 Manage Stakeholder Collaboration",
+                "3.1 Plan BA Approach",
+                "3.2 Plan Stakeholder Engagement"
+              ],
+              "correct_answer": "3.2 Plan Stakeholder Engagement",
+              "prompt_en": "Which v3 task corresponds to v2.0 Conduct Stakeholder Analysis?",
+              "options_en": [
+                "3.3 Plan BA Governance",
+                "4.5 Manage Stakeholder Collaboration",
+                "3.1 Plan BA Approach",
+                "3.2 Plan Stakeholder Engagement"
+              ],
+              "explanation_en": "3.2.",
+              "explanation": "2.2 Conduct Stakeholder Analysis maps to 3.2 Plan Stakeholder Engagement."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Nội dung Prioritization và Change Management trong planning v2.0 chuyển tới đâu ở v3?",
+              "options": [
+                "3.2 Plan Stakeholder Engagement",
+                "3.5 Identify BA Performance Improvements",
+                "5.3 Prioritize Requirements",
+                "3.3 Plan Business Analysis Governance"
+              ],
+              "correct_answer": "3.3 Plan Business Analysis Governance",
+              "prompt_en": "Where did v2.0 planning content on prioritization and change management go?",
+              "options_en": [
+                "3.2",
+                "3.5",
+                "5.3",
+                "3.3 Plan BA Governance"
+              ],
+              "explanation_en": "3.3.",
+              "explanation": "Prioritization and change management content shifted to 3.3 Plan Business Analysis Governance."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào ở v3 KHÔNG có tương ứng trong v2.0?",
+              "options": [
+                "4.3 Confirm Elicitation Results",
+                "4.1 Prepare for Elicitation",
+                "4.5 Manage Stakeholder Collaboration",
+                "3.1 Plan BA Approach"
+              ],
+              "correct_answer": "4.5 Manage Stakeholder Collaboration",
+              "prompt_en": "Which v3 task has no v2.0 counterpart?",
+              "options_en": [
+                "4.3",
+                "4.1",
+                "4.5 Manage Stakeholder Collaboration",
+                "3.1"
+              ],
+              "explanation_en": "4.5.",
+              "explanation": "4.5 Manage Stakeholder Collaboration has no v2.0 counterpart (n/a)."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task v2.0 'Document Elicitation Results' tương ứng task nào ở v3?",
+              "options": [
+                "4.4 Communicate Business Analysis Information",
+                "3.4 Plan BA Information Management",
+                "5.2 Maintain Requirements",
+                "4.3 Confirm Elicitation Results"
+              ],
+              "correct_answer": "4.4 Communicate Business Analysis Information",
+              "prompt_en": "Which v3 task corresponds to v2.0 Document Elicitation Results?",
+              "options_en": [
+                "4.4 Communicate BA Information",
+                "3.4",
+                "5.2",
+                "4.3"
+              ],
+              "explanation_en": "4.4.",
+              "explanation": "3.3 Document Elicitation Results maps to 4.4 Communicate Business Analysis Information."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task v2.0 'Plan Requirements Management Process' chủ yếu tương ứng task nào ở v3?",
+              "options": [
+                "3.5 Identify BA Performance Improvements",
+                "3.1 Plan BA Approach",
+                "5.1 Trace Requirements",
+                "3.4 Plan Business Analysis Information Management"
+              ],
+              "correct_answer": "3.4 Plan Business Analysis Information Management",
+              "prompt_en": "Which v3 task mainly corresponds to v2.0 Plan Requirements Management Process?",
+              "options_en": [
+                "3.5",
+                "3.1",
+                "5.1",
+                "3.4 Plan BA Information Management"
+              ],
+              "explanation_en": "3.4.",
+              "explanation": "2.5 Plan Requirements Management Process maps to 3.4 Plan BA Information Management."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_D_3_b1",
+          "node_title": "Appendix D: Summary of Changes from BABOK® Guide v2.0 – Bài 3: Task RMC → RLCM",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "4.1 Manage Solution Scope and Requirements",
+              "body": "Solution Scope Management → 5.1 Trace Requirements. Conflict and Issue Management, Presenting Requirements for Review → 5.5 Approve Requirements."
+            },
+            {
+              "type": "text",
+              "title": "4.2 Manage Requirements Traceability",
+              "body": "Relationships, Configuration Management → 5.1 Trace Requirements. Impact Analysis → 5.4 Assess Requirements Changes."
+            },
+            {
+              "type": "text",
+              "title": "4.3, 4.4, 4.5",
+              "body": "4.3 Maintain Requirements for Reuse → 5.2 Maintain Requirements. 4.4 Prepare Requirements Package và 4.5 Communicate Requirements → 4.4 Communicate BA Information."
+            },
+            {
+              "type": "text",
+              "title": "5.3 Prioritize Requirements",
+              "body": "Chuyển từ 6.1 Prioritize Requirements (Requirements Analysis v2.0) sang RLCM."
+            },
+            {
+              "type": "text",
+              "title": "5.5 Approve Requirements (MỚI)",
+              "body": "Gồm Conflict and Issue Management, Presenting Requirements for Review và Approval từ task v2 Manage Solution Scope and Requirements."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Impact Analysis của v2.0 được xử lý ở task nào trong v3?",
+              "options": [
+                "5.5 Approve Requirements",
+                "5.1 Trace Requirements",
+                "5.4 Assess Requirements Changes",
+                "5.2 Maintain Requirements"
+              ],
+              "correct_answer": "5.4 Assess Requirements Changes",
+              "prompt_en": "Where is v2.0 Impact Analysis addressed in v3?",
+              "options_en": [
+                "5.5",
+                "5.1",
+                "5.4 Assess Requirements Changes",
+                "5.2"
+              ],
+              "explanation_en": "5.4.",
+              "explanation": "Impact Analysis is addressed in 5.4 Assess Requirements Changes."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào của v3 là MỚI, gom Conflict and Issue Management và Presenting Requirements for Review?",
+              "options": [
+                "5.4 Assess Requirements Changes",
+                "4.4 Communicate BA Information",
+                "5.3 Prioritize Requirements",
+                "5.5 Approve Requirements"
+              ],
+              "correct_answer": "5.5 Approve Requirements",
+              "prompt_en": "Which new v3 task gathers Conflict and Issue Management and Presenting Requirements for Review?",
+              "options_en": [
+                "5.4",
+                "4.4",
+                "5.3",
+                "5.5 Approve Requirements"
+              ],
+              "explanation_en": "5.5.",
+              "explanation": "5.5 Approve Requirements is new and includes those v2 elements plus approval."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Prioritize Requirements trong v3 (5.3) được chuyển từ KA nào của v2.0?",
+              "options": [
+                "Requirements Analysis",
+                "Enterprise Analysis",
+                "Solution Assessment and Validation",
+                "Elicitation"
+              ],
+              "correct_answer": "Requirements Analysis",
+              "prompt_en": "From which v2.0 KA did Prioritize Requirements (5.3) move?",
+              "options_en": [
+                "Requirements Analysis",
+                "Enterprise Analysis",
+                "SA&V",
+                "Elicitation"
+              ],
+              "explanation_en": "Requirements Analysis.",
+              "explanation": "5.3 Prioritize Requirements moved from 6.1 Prioritize Requirements in v2.0 Requirements Analysis."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Prepare Requirements Package và Communicate Requirements của v2.0 gộp vào task nào?",
+              "options": [
+                "4.4 Communicate Business Analysis Information",
+                "5.5 Approve Requirements",
+                "3.4 Plan BA Information Management",
+                "5.2 Maintain Requirements"
+              ],
+              "correct_answer": "4.4 Communicate Business Analysis Information",
+              "prompt_en": "Into which v3 task did Prepare Requirements Package and Communicate Requirements merge?",
+              "options_en": [
+                "4.4 Communicate BA Information",
+                "5.5",
+                "3.4",
+                "5.2"
+              ],
+              "explanation_en": "4.4.",
+              "explanation": "Both map to 4.4 Communicate Business Analysis Information."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Solution Scope Management (v2.0) được xử lý ở đâu trong v3?",
+              "options": [
+                "5.1 Trace Requirements",
+                "7.4 Define Requirements Architecture",
+                "6.4 Define Change Strategy",
+                "5.5 Approve Requirements"
+              ],
+              "correct_answer": "5.1 Trace Requirements",
+              "prompt_en": "Where is v2.0 Solution Scope Management handled in v3?",
+              "options_en": [
+                "5.1 Trace Requirements",
+                "7.4",
+                "6.4",
+                "5.5"
+              ],
+              "explanation_en": "5.1.",
+              "explanation": "Solution Scope Management is addressed within 5.1 Trace Requirements."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_D_4_b1",
+          "node_title": "Appendix D: Summary of Changes from BABOK® Guide v2.0 – Bài 4: Task Enterprise Analysis → Strategy Analysis",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "5.1 Define Business Need",
+              "body": "Business Problem or Opportunity → 6.1 Analyze Current State. Business Goals and Objectives, Desired Outcome → 6.2 Define Future State."
+            },
+            {
+              "type": "text",
+              "title": "5.2 Assess Capability Gaps",
+              "body": "Current Capability Analysis → 6.1. New Capability Requirements, Assumptions → 6.2. Cũng liên quan 6.4 Define Change Strategy."
+            },
+            {
+              "type": "tip",
+              "title": "Gap Analysis",
+              "body": "6.4 Define Change Strategy có Gap Analysis, điều không nêu rõ ở 5.2 Assess Capability Gaps nhưng vốn là ý định của task đó."
+            },
+            {
+              "type": "text",
+              "title": "5.3 Determine Solution Approach",
+              "body": "Alternative Generation, Assumptions and Constraints → 6.2. Ranking and Selection of Approaches → 7.5 Define Design Options và 7.6 Analyze Potential Value and Recommend Solution."
+            },
+            {
+              "type": "text",
+              "title": "5.4, 5.5",
+              "body": "5.4 Define Solution Scope → 6.4 Define Change Strategy. 5.5 Define Business Case → 7.6 Analyze Potential Value and Recommend Solution và kỹ thuật 10.7 Business Cases."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Define Solution Scope (v2.0) tương ứng task nào ở v3?",
+              "options": [
+                "5.1 Trace Requirements",
+                "7.5 Define Design Options",
+                "6.2 Define Future State",
+                "6.4 Define Change Strategy"
+              ],
+              "correct_answer": "6.4 Define Change Strategy",
+              "prompt_en": "Which v3 task corresponds to v2.0 Define Solution Scope?",
+              "options_en": [
+                "5.1",
+                "7.5",
+                "6.2",
+                "6.4 Define Change Strategy"
+              ],
+              "explanation_en": "6.4.",
+              "explanation": "5.4 Define Solution Scope maps to 6.4 Define Change Strategy."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Define Business Case (v2.0) trở thành gì ở v3?",
+              "options": [
+                "Task 6.1 Analyze Current State",
+                "Task 7.6 Analyze Potential Value and Recommend Solution và kỹ thuật 10.7 Business Cases",
+                "Task 5.5 Approve Requirements",
+                "Bị loại bỏ"
+              ],
+              "correct_answer": "Task 7.6 Analyze Potential Value and Recommend Solution và kỹ thuật 10.7 Business Cases",
+              "prompt_en": "What did v2.0 Define Business Case become in v3?",
+              "options_en": [
+                "Task 6.1",
+                "Task 7.6 and technique 10.7 Business Cases",
+                "Task 5.5",
+                "Removed"
+              ],
+              "explanation_en": "7.6 and 10.7.",
+              "explanation": "5.5 Define Business Case maps to 7.6 and the 10.7 Business Cases technique."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Business Problem or Opportunity (v2.0) nằm ở task nào trong v3?",
+              "options": [
+                "6.1 Analyze Current State",
+                "6.2 Define Future State",
+                "6.3 Assess Risks",
+                "6.4 Define Change Strategy"
+              ],
+              "correct_answer": "6.1 Analyze Current State",
+              "prompt_en": "Where is v2.0 Business Problem or Opportunity addressed?",
+              "options_en": [
+                "6.1 Analyze Current State",
+                "6.2",
+                "6.3",
+                "6.4"
+              ],
+              "explanation_en": "6.1.",
+              "explanation": "Business Problem or Opportunity is addressed in 6.1 Analyze Current State."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Ranking and Selection of Approaches (v2.0) được xử lý ở đâu trong v3?",
+              "options": [
+                "7.5 Define Design Options và 7.6 Analyze Potential Value and Recommend Solution",
+                "6.2 Define Future State",
+                "6.3 Assess Risks",
+                "5.3 Prioritize Requirements"
+              ],
+              "correct_answer": "7.5 Define Design Options và 7.6 Analyze Potential Value and Recommend Solution",
+              "prompt_en": "Where is v2.0 Ranking and Selection of Approaches handled?",
+              "options_en": [
+                "7.5 and 7.6",
+                "6.2",
+                "6.3",
+                "5.3"
+              ],
+              "explanation_en": "7.5 and 7.6.",
+              "explanation": "Ranking and Selection of Approaches is addressed in 7.5 and 7.6."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task v3 nào có Gap Analysis vốn là ý định của Assess Capability Gaps (v2.0)?",
+              "options": [
+                "6.1 Analyze Current State",
+                "6.4 Define Change Strategy",
+                "6.3 Assess Risks",
+                "8.4 Assess Enterprise Limitations"
+              ],
+              "correct_answer": "6.4 Define Change Strategy",
+              "prompt_en": "Which v3 task includes the gap analysis intended by v2.0 Assess Capability Gaps?",
+              "options_en": [
+                "6.1",
+                "6.4 Define Change Strategy",
+                "6.3",
+                "8.4"
+              ],
+              "explanation_en": "6.4.",
+              "explanation": "Define Change Strategy includes a gap analysis, the intent of v2.0 Assess Capability Gaps."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_D_5_b1",
+          "node_title": "Appendix D: Summary of Changes from BABOK® Guide v2.0 – Bài 5: Task Requirements Analysis → RADD",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "6.1, 6.2, 6.3",
+              "body": "6.1 Prioritize Requirements → 5.3 (RLCM). 6.2 Organize Requirements → 7.4 Define Requirements Architecture. 6.3 Specify and Model Requirements → 7.1."
+            },
+            {
+              "type": "text",
+              "title": "6.4 Define Assumptions and Constraints",
+              "body": "Assumptions và Business Constraints → 6.2 Define Future State. Technical Constraints → 7.6 Analyze Potential Value and Recommend Solution."
+            },
+            {
+              "type": "text",
+              "title": "6.5, 6.6",
+              "body": "6.5 Verify Requirements → 7.2. 6.6 Validate Requirements → 7.3."
+            },
+            {
+              "type": "text",
+              "title": "7.5 Define Design Options (MỚI)",
+              "body": "Gộp 5.3 Determine Solution Approach (EA), 7.1 Assess Proposed Solution và 7.2 Allocate Requirements (SA&V)."
+            },
+            {
+              "type": "text",
+              "title": "7.6 Analyze Potential Value (MỚI)",
+              "body": "Gộp 5.5 Define Business Case (EA) và 7.1 Assess Proposed Solution (SA&V)."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Organize Requirements (v2.0) tương ứng task nào ở v3?",
+              "options": [
+                "7.4 Define Requirements Architecture",
+                "5.2 Maintain Requirements",
+                "7.5 Define Design Options",
+                "7.1 Specify and Model Requirements"
+              ],
+              "correct_answer": "7.4 Define Requirements Architecture",
+              "prompt_en": "Which v3 task corresponds to v2.0 Organize Requirements?",
+              "options_en": [
+                "7.4 Define Requirements Architecture",
+                "5.2",
+                "7.5",
+                "7.1"
+              ],
+              "explanation_en": "7.4.",
+              "explanation": "6.2 Organize Requirements maps to 7.4 Define Requirements Architecture."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Technical Constraints của v2.0 được xử lý ở đâu trong v3?",
+              "options": [
+                "7.2 Verify Requirements",
+                "6.2 Define Future State",
+                "3.1 Plan BA Approach",
+                "7.6 Analyze Potential Value and Recommend Solution"
+              ],
+              "correct_answer": "7.6 Analyze Potential Value and Recommend Solution",
+              "prompt_en": "Where are v2.0 technical constraints handled in v3?",
+              "options_en": [
+                "7.2",
+                "6.2",
+                "3.1",
+                "7.6"
+              ],
+              "explanation_en": "7.6.",
+              "explanation": "Technical constraints are addressed in 7.6; assumptions and business constraints in 6.2."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Allocate Requirements (v2.0) được gộp vào task nào?",
+              "options": [
+                "7.6 Analyze Potential Value and Recommend Solution",
+                "5.1 Trace Requirements",
+                "7.4 Define Requirements Architecture",
+                "7.5 Define Design Options"
+              ],
+              "correct_answer": "7.5 Define Design Options",
+              "prompt_en": "Into which v3 task was Allocate Requirements merged?",
+              "options_en": [
+                "7.6",
+                "5.1",
+                "7.4",
+                "7.5 Define Design Options"
+              ],
+              "explanation_en": "7.5.",
+              "explanation": "7.2 Allocate Requirements is incorporated into 7.5 Define Design Options."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Assess Proposed Solution (v2.0) được gộp vào những task nào?",
+              "options": [
+                "6.1 và 6.2",
+                "7.5 Define Design Options và 7.6 Analyze Potential Value and Recommend Solution",
+                "Chỉ 8.3",
+                "8.1 và 8.2"
+              ],
+              "correct_answer": "7.5 Define Design Options và 7.6 Analyze Potential Value and Recommend Solution",
+              "prompt_en": "Into which v3 tasks was Assess Proposed Solution merged?",
+              "options_en": [
+                "6.1 and 6.2",
+                "7.5 and 7.6",
+                "8.3 only",
+                "8.1 and 8.2"
+              ],
+              "explanation_en": "7.5 and 7.6.",
+              "explanation": "7.1 Assess Proposed Solution is incorporated into both 7.5 and 7.6."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_D_6_b1",
+          "node_title": "Appendix D: Summary of Changes from BABOK® Guide v2.0 – Bài 6: Task SA&V → Solution Evaluation",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "7.1, 7.2 (v2.0)",
+              "body": "7.1 Assess Proposed Solution → 7.5 và 7.6 (RADD). 7.2 Allocate Requirements → 7.5 Define Design Options (RADD)."
+            },
+            {
+              "type": "text",
+              "title": "7.3, 7.4 (v2.0)",
+              "body": "7.3 Assess Organizational Readiness → 6.4 Define Change Strategy. 7.4 Define Transition Requirements → 6.4 và 2.3 Requirements Classification Schema."
+            },
+            {
+              "type": "text",
+              "title": "7.5, 7.6 (v2.0)",
+              "body": "7.5 Validate Solution → 8.3 Assess Solution Limitations. 7.6 Evaluate Solution Performance → 8.5 Recommend Actions to Increase Solution Value."
+            },
+            {
+              "type": "text",
+              "title": "8.1 Measure Solution Performance (MỚI)",
+              "body": "Định nghĩa thước đo hiệu suất solution và đo hiệu suất thực tế."
+            },
+            {
+              "type": "text",
+              "title": "8.2 Analyze Performance Measures (MỚI)",
+              "body": "So sánh value thực tế (hiệu suất solution) với value kỳ vọng."
+            },
+            {
+              "type": "text",
+              "title": "8.4 Assess Enterprise Limitations (MỚI)",
+              "body": "Xác định điều gì BÊN NGOÀI solution có thể ngăn nó mang lại value kỳ vọng."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Task MỚI nào ở v3 xác định yếu tố bên ngoài solution cản trở value?",
+              "options": [
+                "8.3 Assess Solution Limitations",
+                "8.2 Analyze Performance Measures",
+                "6.3 Assess Risks",
+                "8.4 Assess Enterprise Limitations"
+              ],
+              "correct_answer": "8.4 Assess Enterprise Limitations",
+              "prompt_en": "Which new v3 task identifies what outside the solution prevents value?",
+              "options_en": [
+                "8.3",
+                "8.2",
+                "6.3",
+                "8.4 Assess Enterprise Limitations"
+              ],
+              "explanation_en": "8.4.",
+              "explanation": "8.4 Assess Enterprise Limitations identifies what external to the solution prevents value."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Assess Organizational Readiness (v2.0) tương ứng task nào ở v3?",
+              "options": [
+                "6.1 Analyze Current State",
+                "8.5 Recommend Actions",
+                "8.4 Assess Enterprise Limitations",
+                "6.4 Define Change Strategy"
+              ],
+              "correct_answer": "6.4 Define Change Strategy",
+              "prompt_en": "Which v3 task corresponds to v2.0 Assess Organizational Readiness?",
+              "options_en": [
+                "6.1",
+                "8.5",
+                "8.4",
+                "6.4 Define Change Strategy"
+              ],
+              "explanation_en": "6.4.",
+              "explanation": "7.3 Assess Organizational Readiness maps to 6.4 Define Change Strategy."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Validate Solution (v2.0) tương ứng task nào ở v3?",
+              "options": [
+                "8.5 Recommend Actions",
+                "8.1 Measure Solution Performance",
+                "7.3 Validate Requirements",
+                "8.3 Assess Solution Limitations"
+              ],
+              "correct_answer": "8.3 Assess Solution Limitations",
+              "prompt_en": "Which v3 task corresponds to v2.0 Validate Solution?",
+              "options_en": [
+                "8.5",
+                "8.1",
+                "7.3",
+                "8.3 Assess Solution Limitations"
+              ],
+              "explanation_en": "8.3.",
+              "explanation": "7.5 Validate Solution maps to 8.3 Assess Solution Limitations."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task MỚI nào so sánh value thực tế với value kỳ vọng?",
+              "options": [
+                "8.2 Analyze Performance Measures",
+                "7.6 Analyze Potential Value",
+                "8.1 Measure Solution Performance",
+                "6.2 Define Future State"
+              ],
+              "correct_answer": "8.2 Analyze Performance Measures",
+              "prompt_en": "Which new task compares actual value against expected value?",
+              "options_en": [
+                "8.2 Analyze Performance Measures",
+                "7.6",
+                "8.1",
+                "6.2"
+              ],
+              "explanation_en": "8.2.",
+              "explanation": "8.2 Analyze Performance Measures compares actual against expected value."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Define Transition Requirements (v2.0) được xử lý ở đâu trong v3?",
+              "options": [
+                "6.4 Define Change Strategy và 2.3 Requirements Classification Schema",
+                "8.5 Recommend Actions",
+                "7.4 Define Requirements Architecture",
+                "5.2 Maintain Requirements"
+              ],
+              "correct_answer": "6.4 Define Change Strategy và 2.3 Requirements Classification Schema",
+              "prompt_en": "Where is v2.0 Define Transition Requirements handled in v3?",
+              "options_en": [
+                "6.4 and 2.3",
+                "8.5",
+                "7.4",
+                "5.2"
+              ],
+              "explanation_en": "6.4 and 2.3.",
+              "explanation": "7.4 Define Transition Requirements maps to 6.4 and 2.3 Requirements Classification Schema."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_D_7_b1",
+          "node_title": "Appendix D: Summary of Changes from BABOK® Guide v2.0 – Bài 7: Underlying Competencies",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Analytical Thinking",
+              "body": "MỚI: Conceptual Thinking, Visual Thinking."
+            },
+            {
+              "type": "text",
+              "title": "Behavioural Characteristics",
+              "body": "Ethics bị bỏ. Personal Organization đổi tên, mở rộng thành Organization and Time Management. MỚI: Personal Accountability, Adaptability."
+            },
+            {
+              "type": "text",
+              "title": "Business Knowledge",
+              "body": "Business Principles and Practices đổi tên Business Acumen. MỚI: Methodology Knowledge."
+            },
+            {
+              "type": "text",
+              "title": "Communication Skills",
+              "body": "Oral Communications → Verbal Communication. Teaching chuyển sang Interaction Skills. MỚI: Non-verbal Communication, Listening."
+            },
+            {
+              "type": "text",
+              "title": "Interaction Skills",
+              "body": "Facilitation and Negotiation được tách: Facilitation; MỚI Negotiation and Conflict Resolution."
+            },
+            {
+              "type": "text",
+              "title": "Software Applications → Tools and Technology",
+              "body": "General-Purpose → Office Productivity Tools and Technology. Specialized → BA Tools and Technology. MỚI: Communication Tools and Technology."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Behavioural characteristic nào bị BỎ trong v3?",
+              "options": [
+                "Adaptability",
+                "Ethics",
+                "Personal Accountability",
+                "Trustworthiness"
+              ],
+              "correct_answer": "Ethics",
+              "prompt_en": "Which behavioural characteristic was removed in v3?",
+              "options_en": [
+                "Adaptability",
+                "Ethics",
+                "Personal Accountability",
+                "Trustworthiness"
+              ],
+              "explanation_en": "Ethics.",
+              "explanation": "Ethics was removed from behavioural characteristics in v3."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Business Principles and Practices (v2.0) đổi tên thành gì?",
+              "options": [
+                "Methodology Knowledge",
+                "Industry Knowledge",
+                "Organization Knowledge",
+                "Business Acumen"
+              ],
+              "correct_answer": "Business Acumen",
+              "prompt_en": "What was Business Principles and Practices renamed?",
+              "options_en": [
+                "Methodology Knowledge",
+                "Industry Knowledge",
+                "Organization Knowledge",
+                "Business Acumen"
+              ],
+              "explanation_en": "Business Acumen.",
+              "explanation": "Business Principles and Practices was renamed Business Acumen."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Teaching được chuyển sang nhóm competency nào?",
+              "options": [
+                "Communication Skills",
+                "Business Knowledge",
+                "Behavioural Characteristics",
+                "Interaction Skills"
+              ],
+              "correct_answer": "Interaction Skills",
+              "prompt_en": "To which competency group did Teaching move?",
+              "options_en": [
+                "Communication Skills",
+                "Business Knowledge",
+                "Behavioural Characteristics",
+                "Interaction Skills"
+              ],
+              "explanation_en": "Interaction Skills.",
+              "explanation": "Teaching moved from Communication Skills to Interaction Skills."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Competency nào là MỚI trong Analytical Thinking and Problem Solving?",
+              "options": [
+                "Decision Making",
+                "Problem Solving",
+                "Visual Thinking",
+                "Systems Thinking"
+              ],
+              "correct_answer": "Visual Thinking",
+              "prompt_en": "Which competency is NEW in Analytical Thinking and Problem Solving?",
+              "options_en": [
+                "Decision Making",
+                "Problem Solving",
+                "Visual Thinking",
+                "Systems Thinking"
+              ],
+              "explanation_en": "Visual Thinking.",
+              "explanation": "Conceptual Thinking and Visual Thinking are new."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Tên v3 của nhóm Software Applications là gì?",
+              "options": [
+                "Office Applications",
+                "Business Analysis Tools",
+                "Tools and Technology",
+                "Technical Skills"
+              ],
+              "correct_answer": "Tools and Technology",
+              "prompt_en": "What is Software Applications called in v3?",
+              "options_en": [
+                "Office Applications",
+                "BA Tools",
+                "Tools and Technology",
+                "Technical Skills"
+              ],
+              "explanation_en": "Tools and Technology.",
+              "explanation": "Software Applications (v2.0) is now Tools and Technology (v3)."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Facilitation and Negotiation (v2.0) thay đổi thế nào?",
+              "options": [
+                "Tách thành Facilitation và Negotiation and Conflict Resolution (mới)",
+                "Gộp vào Teaching",
+                "Bị bỏ hẳn",
+                "Đổi thành Leadership"
+              ],
+              "correct_answer": "Tách thành Facilitation và Negotiation and Conflict Resolution (mới)",
+              "prompt_en": "How did Facilitation and Negotiation change?",
+              "options_en": [
+                "Split into Facilitation and new Negotiation and Conflict Resolution",
+                "Merged into Teaching",
+                "Removed",
+                "Renamed Leadership"
+              ],
+              "explanation_en": "Split.",
+              "explanation": "Facilitation and Negotiation was split: Facilitation, and new Negotiation and Conflict Resolution."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_D_8_b1",
+          "node_title": "Appendix D: Summary of Changes from BABOK® Guide v2.0 – Bài 8: Techniques và Perspectives",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Đổi tên hoặc trọng tâm (1)",
+              "body": "Gồm:",
+              "bullets": [
+                "Benchmarking and Market Analysis (v2: Benchmarking)",
+                "Data Dictionary và Glossary (v2: Data Dictionary and Glossary, nay tách đôi)",
+                "Reviews (v2: Structured Walkthrough)"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Đổi tên hoặc trọng tâm (2)",
+              "body": "Gồm:",
+              "bullets": [
+                "Risk Analysis and Management (v2: Risk Analysis)",
+                "Use Cases and Scenarios (v2: Scenarios and Use Cases)",
+                "User Stories",
+                "Workshops (v2: Requirements Workshop)"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Kỹ thuật MỚI (1)",
+              "body": "Gồm:",
+              "bullets": [
+                "Backlog Management",
+                "Balanced Scorecard",
+                "Business Capability Analysis",
+                "Business Case",
+                "Business Model Canvas",
+                "Collaborative Games",
+                "Concept Modelling"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Kỹ thuật MỚI (2)",
+              "body": "Gồm:",
+              "bullets": [
+                "Data Mining",
+                "Decision Modelling",
+                "Financial Analysis",
+                "Mind Mapping",
+                "Prioritization",
+                "Process Analysis",
+                "Roles and Permissions Matrix",
+                "Stakeholder List, Map, or Personas"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Perspectives (MỚI)",
+              "body": "Tạo trọng tâm cho task và kỹ thuật theo bối cảnh initiative. Gồm: Agile, Business Intelligence, Information Technology, Business Architecture, Business Process Management."
+            },
+            {
+              "type": "tip",
+              "title": "Lưu ý về Perspectives",
+              "body": "Không đại diện mọi góc nhìn có thể; chỉ là các góc nhìn phổ biến lúc viết. Không loại trừ nhau: một initiative có thể dùng nhiều perspective."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Reviews của v3 có tên gì ở v2.0?",
+              "options": [
+                "Requirements Workshop",
+                "Structured Walkthrough",
+                "Inspection",
+                "Peer Review"
+              ],
+              "correct_answer": "Structured Walkthrough",
+              "prompt_en": "What was the Reviews technique called in v2.0?",
+              "options_en": [
+                "Requirements Workshop",
+                "Structured Walkthrough",
+                "Inspection",
+                "Peer Review"
+              ],
+              "explanation_en": "Structured Walkthrough.",
+              "explanation": "Reviews was called Structured Walkthrough in v2.0."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào là MỚI trong v3?",
+              "options": [
+                "Interviews",
+                "Brainstorming",
+                "Business Model Canvas",
+                "Observation"
+              ],
+              "correct_answer": "Business Model Canvas",
+              "prompt_en": "Which technique is NEW in v3?",
+              "options_en": [
+                "Interviews",
+                "Brainstorming",
+                "Business Model Canvas",
+                "Observation"
+              ],
+              "explanation_en": "Business Model Canvas.",
+              "explanation": "Business Model Canvas is among the new techniques in v3."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Data Dictionary and Glossary (v2.0) thay đổi thế nào trong v3?",
+              "options": [
+                "Gộp vào Data Modelling",
+                "Bị bỏ",
+                "Đổi tên thành Concept Modelling",
+                "Tách thành hai kỹ thuật riêng: Data Dictionary và Glossary"
+              ],
+              "correct_answer": "Tách thành hai kỹ thuật riêng: Data Dictionary và Glossary",
+              "prompt_en": "How did Data Dictionary and Glossary change in v3?",
+              "options_en": [
+                "Merged into Data Modelling",
+                "Removed",
+                "Renamed Concept Modelling",
+                "Split into Data Dictionary and Glossary"
+              ],
+              "explanation_en": "Split in two.",
+              "explanation": "It became two separate techniques: Data Dictionary and Glossary."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Nhận định nào đúng về Perspectives trong v3?",
+              "options": [
+                "Đã có từ v2.0",
+                "Không loại trừ nhau; một initiative có thể dùng nhiều perspective",
+                "Mỗi initiative chỉ dùng một perspective",
+                "Bao phủ mọi góc nhìn có thể"
+              ],
+              "correct_answer": "Không loại trừ nhau; một initiative có thể dùng nhiều perspective",
+              "prompt_en": "Which is true about Perspectives in v3?",
+              "options_en": [
+                "Existed in v2.0",
+                "Not mutually exclusive; several may apply",
+                "Only one per initiative",
+                "Cover all possible views"
+              ],
+              "explanation_en": "Not mutually exclusive.",
+              "explanation": "Perspectives are new and not mutually exclusive; they represent common views, not all possible ones."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG nằm trong danh sách kỹ thuật mới của v3?",
+              "options": [
+                "Data Mining",
+                "Collaborative Games",
+                "Mind Mapping",
+                "Use Cases and Scenarios"
+              ],
+              "correct_answer": "Use Cases and Scenarios",
+              "prompt_en": "Which technique is NOT among v3's new techniques?",
+              "options_en": [
+                "Data Mining",
+                "Collaborative Games",
+                "Mind Mapping",
+                "Use Cases and Scenarios"
+              ],
+              "explanation_en": "Use Cases and Scenarios (renamed).",
+              "explanation": "Use Cases and Scenarios was renamed from v2.0 Scenarios and Use Cases, not new."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "BACCM",
+      "def": "Business Analysis Core Concept Model: 6 khái niệm (Change, Need, Solution, Stakeholder, Value, Context), MỚI trong v3.",
+      "cmd": "Appendix D",
+      "tag": "BABOK AppD"
+    },
+    {
+      "term": "Elicitation and Collaboration",
+      "def": "Tên v3 của KA Elicitation (v2.0), mở rộng thêm communication và collaboration.",
+      "cmd": "Appendix D",
+      "tag": "BABOK AppD"
+    },
+    {
+      "term": "Requirements Life Cycle Management",
+      "def": "Tên v3 của Requirements Management and Communication (v2.0).",
+      "cmd": "Appendix D",
+      "tag": "BABOK AppD"
+    },
+    {
+      "term": "Strategy Analysis",
+      "def": "Tên v3 của Enterprise Analysis (v2.0), phạm vi rộng hơn.",
+      "cmd": "Appendix D",
+      "tag": "BABOK AppD"
+    },
+    {
+      "term": "Requirements Analysis and Design Definition",
+      "def": "Tên v3 của Requirements Analysis (v2.0), thêm design.",
+      "cmd": "Appendix D",
+      "tag": "BABOK AppD"
+    },
+    {
+      "term": "Solution Evaluation",
+      "def": "Tên v3 của Solution Assessment and Validation (v2.0).",
+      "cmd": "Appendix D",
+      "tag": "BABOK AppD"
+    },
+    {
+      "term": "Perspectives",
+      "def": "Phần MỚI của v3: Agile, BI, IT, Business Architecture, BPM; không loại trừ nhau.",
+      "cmd": "Appendix D",
+      "tag": "BABOK AppD"
+    },
+    {
+      "term": "Reviews",
+      "def": "Tên v3 của Structured Walkthrough (v2.0).",
+      "cmd": "Appendix D",
+      "tag": "BABOK AppD"
+    },
+    {
+      "term": "Business Acumen",
+      "def": "Tên v3 của Business Principles and Practices (v2.0).",
+      "cmd": "Appendix D",
+      "tag": "BABOK AppD"
+    }
+  ]
+}

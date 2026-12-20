@@ -21,6 +21,9 @@ const kCcbaNames = {
   'SE': 'Solution Evaluation',
 };
 
+/// BABOK v3: chương 3..8 là 6 knowledge area (nhận diện theo chapter_id dạng "babok_ch03").
+const kBabokKa = {3: 'BAPM', 4: 'EC', 5: 'RLCM', 6: 'SA', 7: 'RADD', 8: 'SE'};
+
 const kDomainNames = {
   1: 'Architecture',
   2: 'Virtualization',
@@ -215,10 +218,15 @@ List<DomainStat> domainStats(Course c) {
   final groups = <String, DomainStat>{};
   final re = RegExp(r'\b([1-6])\.0\b');
   final reCode = RegExp(r'^\s*(RADD|EC|RLCM|BAPM|SA|SE)\b');
+  final reBabok = RegExp(r'babok_ch0*(\d+)', caseSensitive: false);
   for (final ch in c.chapters) {
     final m = re.firstMatch(ch.title);
     final mc = m == null ? reCode.firstMatch(ch.title) : null;
-    final code = mc?.group(1) ?? '';
+    var code = mc?.group(1) ?? '';
+    if (m == null && code.isEmpty) {
+      final b = reBabok.firstMatch(ch.id);
+      if (b != null) code = kBabokKa[int.parse(b.group(1)!)] ?? '';
+    }
     final order = m != null ? int.parse(m.group(1)!) : (code.isNotEmpty ? kCcbaCodes.indexOf(code) + 1 : 99);
     final key = m != null ? 'd$order' : (code.isNotEmpty ? 'k:$code' : 'c:${ch.title}');
     final label = m != null ? (kDomainNames[order] ?? ch.title) : (code.isNotEmpty ? (kCcbaNames[code] ?? ch.title) : ch.title);

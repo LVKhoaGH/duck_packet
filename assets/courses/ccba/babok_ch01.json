@@ -1,0 +1,3639 @@
+{
+  "course_id": "babok_v3_ch01",
+  "course_title": "BABOK® Guide v3 - Chương 1: Introduction",
+  "chapters": [
+    {
+      "chapter_id": "babok_ch01",
+      "chapter_title": "Chương 1: Introduction (Giới thiệu)",
+      "nodes": [
+        {
+          "node_id": "babok_1_0",
+          "node_title": "1. Introduction – Tổng quan chương",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "BABOK® Guide là gì?",
+              "body": "Tên đầy đủ: A Guide to the Business Analysis Body of Knowledge. Đây là chuẩn mực được công nhận toàn cầu cho nghề phân tích nghiệp vụ (business analysis)."
+            },
+            {
+              "type": "text",
+              "title": "Sách mô tả 5 nhóm nội dung",
+              "body": "Toàn bộ BABOK® Guide xoay quanh:",
+              "bullets": [
+                "Knowledge areas (lĩnh vực kiến thức)",
+                "Tasks (nhiệm vụ)",
+                "Underlying competencies (năng lực nền tảng)",
+                "Techniques (kỹ thuật)",
+                "Perspectives (góc nhìn)"
+              ]
+            },
+            {
+              "type": "tip",
+              "title": "Chương 1 gồm",
+              "body": "4 mục:",
+              "bullets": [
+                "1.1 Purpose of the BABOK® Guide",
+                "1.2 What is Business Analysis?",
+                "1.3 Who is a Business Analyst?",
+                "1.4 Structure of the BABOK® Guide"
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Nhóm nội dung nào KHÔNG nằm trong 5 nhóm mà BABOK® Guide mô tả?",
+              "options": [
+                "Quy trình quản lý ngân sách dự án",
+                "Perspectives",
+                "Underlying competencies",
+                "Knowledge areas"
+              ],
+              "correct_answer": "Quy trình quản lý ngân sách dự án",
+              "prompt_en": "Which of the following is NOT one of the content groups described by the BABOK® Guide?",
+              "options_en": [
+                "Project budget management process",
+                "Perspectives",
+                "Underlying competencies",
+                "Knowledge areas"
+              ],
+              "explanation_en": "The guide describes knowledge areas, tasks, underlying competencies, techniques and perspectives. Project budget management is not one of them.",
+              "explanation": "BABOK® Guide mô tả knowledge areas, tasks, underlying competencies, techniques và perspectives. Quản lý ngân sách dự án không thuộc nội dung này."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "BABOK® Guide được mô tả là gì đối với nghề business analysis?",
+              "options": [
+                "Tiêu chuẩn pháp lý bắt buộc ở mọi quốc gia",
+                "Phương pháp phát triển phần mềm",
+                "Chuẩn mực được công nhận toàn cầu",
+                "Bộ công cụ phần mềm cho BA"
+              ],
+              "correct_answer": "Chuẩn mực được công nhận toàn cầu",
+              "prompt_en": "How is the BABOK® Guide described in relation to the business analysis profession?",
+              "options_en": [
+                "A mandatory legal standard in every country",
+                "A software development methodology",
+                "The globally recognized standard for its practice",
+                "A software toolkit for BAs"
+              ],
+              "explanation_en": "The BABOK® Guide is the globally recognized standard for the practice of business analysis, not a law or a development method.",
+              "explanation": "BABOK® Guide là chuẩn mực được công nhận toàn cầu cho thực hành business analysis, không phải luật hay phương pháp phát triển phần mềm."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_1_1_b1",
+          "node_title": "1.1 Purpose of the BABOK® Guide – Bài 1: Mục đích của BABOK® Guide",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Mục đích chính",
+              "body": "Định nghĩa nghề business analysis và đưa ra một bộ thực hành được chấp nhận chung."
+            },
+            {
+              "type": "text",
+              "title": "Giúp người làm BA",
+              "body": "Giúp người hành nghề trao đổi và xác định các kỹ năng cần có để làm tốt công việc business analysis."
+            },
+            {
+              "type": "text",
+              "title": "Giúp người làm việc cùng BA",
+              "body": "Giúp người làm việc cùng hoặc tuyển dụng business analyst hiểu họ nên kỳ vọng kỹ năng và kiến thức gì ở một BA giỏi."
+            },
+            {
+              "type": "warn",
+              "title": "Đừng nhầm",
+              "body": "BABOK® Guide không phải quy trình bắt buộc, không phải phương pháp quản lý dự án và không phải chứng chỉ. Nó là bộ thực hành chung của nghề."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Mục đích CHÍNH của BABOK® Guide là gì?",
+              "options": [
+                "Định nghĩa nghề business analysis và đưa ra bộ thực hành được chấp nhận chung",
+                "Thay thế phương pháp quản lý dự án của tổ chức",
+                "Cấp chứng chỉ hành nghề cho business analyst",
+                "Quy định một quy trình BA bắt buộc cho mọi dự án"
+              ],
+              "correct_answer": "Định nghĩa nghề business analysis và đưa ra bộ thực hành được chấp nhận chung",
+              "prompt_en": "What is the PRIMARY purpose of the BABOK® Guide?",
+              "options_en": [
+                "Define the business analysis profession and provide a set of commonly accepted practices",
+                "Replace the organization's project management method",
+                "Certify business analysts to practise",
+                "Prescribe a mandatory BA process for every project"
+              ],
+              "explanation_en": "The primary purpose is to define the profession and provide commonly accepted practices. It does not prescribe a process and is not a certification.",
+              "explanation": "Mục đích chính của BABOK® Guide là định nghĩa nghề BA và cung cấp các thực hành được chấp nhận chung. Sách không quy định quy trình và không phải là chứng chỉ."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Một trưởng phòng nhân sự muốn biết nên kỳ vọng kỹ năng gì khi tuyển một business analyst. BABOK® Guide giúp người này như thế nào?",
+              "options": [
+                "Giúp hiểu kỹ năng và kiến thức nên kỳ vọng ở một BA giỏi",
+                "Đưa ra bộ câu hỏi phỏng vấn bắt buộc",
+                "Quy định chức danh duy nhất cho người làm BA",
+                "Cung cấp bảng lương chuẩn cho vị trí BA"
+              ],
+              "correct_answer": "Giúp hiểu kỹ năng và kiến thức nên kỳ vọng ở một BA giỏi",
+              "prompt_en": "An HR manager wants to know what skills to expect when hiring a business analyst. How does the BABOK® Guide help?",
+              "options_en": [
+                "It helps them understand the skills and knowledge to expect from a skilled practitioner",
+                "It sets a mandatory list of interview questions",
+                "It defines a single job title for people who do BA",
+                "It provides a standard salary scale for BA roles"
+              ],
+              "explanation_en": "The BABOK® Guide helps people who work with and employ business analysts understand the skills and knowledge they should expect from a skilled practitioner.",
+              "explanation": "BABOK® Guide giúp cả người làm việc cùng và người tuyển dụng BA hiểu kỹ năng, kiến thức nên kỳ vọng ở một người hành nghề giỏi."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Hai BA trong cùng công ty tranh luận về kỹ năng cần có để làm tốt công việc. Họ có thể dùng BABOK® Guide để làm gì?",
+              "options": [
+                "Xác định ai có chức danh cao hơn",
+                "Tìm quy trình bắt buộc mà cả hai phải theo",
+                "Chọn người thắng dựa trên số năm kinh nghiệm",
+                "Làm ngôn ngữ chung để trao đổi và xác định các kỹ năng cần thiết"
+              ],
+              "correct_answer": "Làm ngôn ngữ chung để trao đổi và xác định các kỹ năng cần thiết",
+              "prompt_en": "Two BAs in the same company disagree about the skills needed to do the job well. What can they use the BABOK® Guide for?",
+              "options_en": [
+                "To decide who has the higher job title",
+                "To find a mandatory process both must follow",
+                "To pick a winner based on years of experience",
+                "As a common basis to discuss and define the skills needed"
+              ],
+              "explanation_en": "The guide helps practitioners discuss and define the skills necessary to effectively perform business analysis work.",
+              "explanation": "BABOK® Guide giúp người hành nghề trao đổi và xác định các kỹ năng cần thiết để thực hiện business analysis hiệu quả."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_1_1_b2",
+          "node_title": "1.1 Purpose of the BABOK® Guide – Bài 2: Khung chung và 6 knowledge area",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "BA là một nghề rộng",
+              "body": "BA có thể làm cho nhiều loại sáng kiến (initiative) khác nhau trong toàn doanh nghiệp."
+            },
+            {
+              "type": "text",
+              "title": "Mỗi người làm một kiểu",
+              "body": "Người hành nghề có thể dùng năng lực, kiến thức, kỹ năng, thuật ngữ và thái độ khác nhau khi làm task BA."
+            },
+            {
+              "type": "text",
+              "title": "Khung chung cho mọi góc nhìn",
+              "body": "BABOK® Guide là khung chung cho tất cả các perspective. Nó mô tả các task để phân tích đúng một thay đổi hoặc đánh giá xem có cần thay đổi hay không."
+            },
+            {
+              "type": "tip",
+              "title": "Task có thể khác nhau",
+              "body": "Với từng BA hoặc từng initiative, task có thể khác về:",
+              "bullets": [
+                "Hình thức (form)",
+                "Thứ tự (order)",
+                "Mức độ quan trọng (importance)"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "6 knowledge area",
+              "body": "BABOK® Guide có 6 knowledge area (KA):",
+              "bullets": [
+                "Business Analysis Planning and Monitoring",
+                "Elicitation and Collaboration",
+                "Requirements Life Cycle Management",
+                "Strategy Analysis",
+                "Requirements Analysis and Design Definition (RADD)",
+                "Solution Evaluation"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Phạm vi áp dụng",
+              "body": "6 KA mô tả BA khi áp dụng trong phạm vi một dự án, hoặc xuyên suốt quá trình phát triển và cải tiến liên tục của doanh nghiệp."
+            },
+            {
+              "type": "warn",
+              "title": "Đừng nhầm",
+              "body": "BA không chỉ diễn ra trong dự án. Nó còn diễn ra trong enterprise evolution và continuous improvement."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK® Guide, các task BA có thể khác nhau giữa các initiative ở những khía cạnh nào?",
+              "options": [
+                "Chỉ thứ tự thực hiện",
+                "Không khác nhau vì task là chuẩn cố định",
+                "Hình thức, thứ tự và mức độ quan trọng",
+                "Tên gọi, mục đích và đầu ra bắt buộc"
+              ],
+              "correct_answer": "Hình thức, thứ tự và mức độ quan trọng",
+              "prompt_en": "According to the BABOK® Guide, in what ways may business analysis tasks vary between initiatives?",
+              "options_en": [
+                "Only the order of execution",
+                "They do not vary because tasks are fixed",
+                "Form, order and importance",
+                "Name, purpose and mandatory outputs"
+              ],
+              "explanation_en": "Tasks may vary in form, order, or importance for individual business analysts or for various initiatives.",
+              "explanation": "Task có thể khác nhau về hình thức (form), thứ tự (order) hoặc mức độ quan trọng (importance) với từng BA hoặc từng initiative."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Knowledge area nào sau đây KHÔNG thuộc 6 KA của BABOK® Guide?",
+              "options": [
+                "Elicitation and Collaboration",
+                "Strategy Analysis",
+                "Project Risk Management",
+                "Solution Evaluation"
+              ],
+              "correct_answer": "Project Risk Management",
+              "prompt_en": "Which of the following is NOT one of the six BABOK® Guide knowledge areas?",
+              "options_en": [
+                "Elicitation and Collaboration",
+                "Strategy Analysis",
+                "Project Risk Management",
+                "Solution Evaluation"
+              ],
+              "explanation_en": "The six KAs are BA Planning and Monitoring, Elicitation and Collaboration, Requirements Life Cycle Management, Strategy Analysis, RADD and Solution Evaluation. Project Risk Management is not a BABOK KA.",
+              "explanation": "6 KA gồm BA Planning and Monitoring, Elicitation and Collaboration, Requirements Life Cycle Management, Strategy Analysis, RADD và Solution Evaluation. Project Risk Management không phải KA của BABOK."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "RADD là viết tắt của knowledge area nào?",
+              "options": [
+                "Requirements Approval and Design Development",
+                "Requirements Analysis and Delivery Documentation",
+                "Requirements Analysis and Design Definition",
+                "Risk Assessment and Design Decisions"
+              ],
+              "correct_answer": "Requirements Analysis and Design Definition",
+              "prompt_en": "What does RADD stand for?",
+              "options_en": [
+                "Requirements Approval and Design Development",
+                "Requirements Analysis and Delivery Documentation",
+                "Requirements Analysis and Design Definition",
+                "Risk Assessment and Design Decisions"
+              ],
+              "explanation_en": "RADD stands for Requirements Analysis and Design Definition, one of the six knowledge areas.",
+              "explanation": "RADD = Requirements Analysis and Design Definition, một trong 6 KA của BABOK® Guide."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Một công ty không có dự án nào đang chạy nhưng muốn cải tiến liên tục quy trình bán hàng. Business analysis có áp dụng được không?",
+              "options": [
+                "Không, vì BA chỉ thực hiện trong phạm vi dự án",
+                "Chỉ áp dụng được nếu có project manager",
+                "Có, vì các KA mô tả BA cả trong dự án lẫn trong enterprise evolution và continuous improvement",
+                "Chỉ áp dụng được Strategy Analysis"
+              ],
+              "correct_answer": "Có, vì các KA mô tả BA cả trong dự án lẫn trong enterprise evolution và continuous improvement",
+              "prompt_en": "A company has no active projects but wants to continuously improve its sales process. Does business analysis apply?",
+              "options_en": [
+                "No, BA is only performed within a project",
+                "Only if there is a project manager",
+                "Yes, the KAs describe BA both within projects and throughout enterprise evolution and continuous improvement",
+                "Only Strategy Analysis applies"
+              ],
+              "explanation_en": "The six KAs describe BA as applied within a project or throughout enterprise evolution and continuous improvement.",
+              "explanation": "6 KA mô tả BA khi áp dụng trong phạm vi dự án hoặc xuyên suốt quá trình phát triển và cải tiến liên tục của doanh nghiệp."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "BABOK® Guide mô tả các task nhằm mục đích gì?",
+              "options": [
+                "Phân tích đúng một thay đổi hoặc đánh giá sự cần thiết của thay đổi",
+                "Kiểm thử phần mềm trước khi phát hành",
+                "Quản lý tiến độ và chi phí dự án",
+                "Đánh giá hiệu suất nhân viên"
+              ],
+              "correct_answer": "Phân tích đúng một thay đổi hoặc đánh giá sự cần thiết của thay đổi",
+              "prompt_en": "For what purpose does the BABOK® Guide describe business analysis tasks?",
+              "options_en": [
+                "To properly analyze a change or evaluate the necessity for a change",
+                "To test software before release",
+                "To manage project schedule and cost",
+                "To appraise employee performance"
+              ],
+              "explanation_en": "The guide describes tasks performed to properly analyze a change or evaluate the necessity for a change.",
+              "explanation": "BABOK® Guide mô tả các task được thực hiện để phân tích đúng một thay đổi hoặc đánh giá xem thay đổi có cần thiết hay không."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_1_1_b3",
+          "node_title": "1.1 Purpose of the BABOK® Guide – Bài 3: Business Analysis Beyond Projects",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Hình 1.1.1",
+              "body": "Hình Business Analysis Beyond Projects cho thấy 3 KA hỗ trợ tạo giá trị trước, trong và sau vòng đời dự án.",
+              "image": "fig_1_1_1.png"
+            },
+            {
+              "type": "text",
+              "title": "Ba giai đoạn",
+              "body": "Hình chia thành 3 cột:",
+              "bullets": [
+                "Pre-Project (trước dự án) → tạo ra Rationale (lý do)",
+                "Project (dự án) → tạo ra Delivery (bàn giao)",
+                "Post-Project (sau dự án) → tạo ra Benefits (lợi ích)"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Strategy Analysis",
+              "body": "Nằm ở giai đoạn trước dự án và kéo dài vào đầu dự án. Tạo ra lý do cho thay đổi."
+            },
+            {
+              "type": "text",
+              "title": "RADD",
+              "body": "Nằm trong dự án, gắn với việc bàn giao giải pháp."
+            },
+            {
+              "type": "text",
+              "title": "Solution Evaluation",
+              "body": "Bắt đầu từ cuối dự án và kéo dài sang sau dự án, gắn với lợi ích thực tế."
+            },
+            {
+              "type": "tip",
+              "title": "Mẹo nhớ",
+              "body": "Lý do → Bàn giao → Lợi ích. Strategy Analysis → RADD → Solution Evaluation."
+            },
+            {
+              "type": "warn",
+              "title": "Đừng nhầm",
+              "body": "Các KA trong hình chồng lấn nhau, không tách rời từng giai đoạn. BA tạo giá trị cả trước và sau dự án."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo hình Business Analysis Beyond Projects, KA nào chủ yếu tạo ra lý do (rationale) cho thay đổi trước khi dự án bắt đầu?",
+              "options": [
+                "Requirements Life Cycle Management",
+                "Elicitation and Collaboration",
+                "Strategy Analysis",
+                "Solution Evaluation"
+              ],
+              "correct_answer": "Strategy Analysis",
+              "prompt_en": "In the Business Analysis Beyond Projects figure, which KA mainly produces the rationale for change before the project starts?",
+              "options_en": [
+                "Requirements Life Cycle Management",
+                "Elicitation and Collaboration",
+                "Strategy Analysis",
+                "Solution Evaluation"
+              ],
+              "explanation_en": "Strategy Analysis sits in the pre-project stage, aligned with the Rationale.",
+              "explanation": "Strategy Analysis nằm ở giai đoạn trước dự án, tương ứng với Rationale."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Sau khi giải pháp đã đưa vào sử dụng, tổ chức muốn biết lợi ích (benefits) thực tế. Theo hình 1.1.1, KA nào phù hợp nhất?",
+              "options": [
+                "Solution Evaluation",
+                "Business Analysis Planning and Monitoring",
+                "Strategy Analysis",
+                "RADD"
+              ],
+              "correct_answer": "Solution Evaluation",
+              "prompt_en": "After the solution is in use, the organization wants to know the actual benefits. According to Figure 1.1.1, which KA fits best?",
+              "options_en": [
+                "Solution Evaluation",
+                "Business Analysis Planning and Monitoring",
+                "Strategy Analysis",
+                "RADD"
+              ],
+              "explanation_en": "Solution Evaluation extends into the post-project stage, aligned with Benefits.",
+              "explanation": "Solution Evaluation kéo dài sang giai đoạn sau dự án, gắn với Benefits."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Trong hình 1.1.1, giai đoạn Project tương ứng với kết quả nào?",
+              "options": [
+                "Benefits",
+                "Delivery",
+                "Strategy",
+                "Rationale"
+              ],
+              "correct_answer": "Delivery",
+              "prompt_en": "In Figure 1.1.1, which result corresponds to the Project stage?",
+              "options_en": [
+                "Benefits",
+                "Delivery",
+                "Strategy",
+                "Rationale"
+              ],
+              "explanation_en": "Pre-Project → Rationale, Project → Delivery, Post-Project → Benefits.",
+              "explanation": "Pre-Project → Rationale, Project → Delivery, Post-Project → Benefits."
+            },
+            {
+              "type": "multiple_choice",
+              "image": "fig_1_1_1.png",
+              "prompt": "Thông điệp chính của hình Business Analysis Beyond Projects là gì?",
+              "options": [
+                "BA hỗ trợ tạo giá trị trước, trong và sau vòng đời dự án",
+                "BA chỉ bắt đầu khi dự án đã được phê duyệt",
+                "BA kết thúc khi giải pháp được bàn giao",
+                "Mỗi KA chỉ thuộc đúng một giai đoạn"
+              ],
+              "correct_answer": "BA hỗ trợ tạo giá trị trước, trong và sau vòng đời dự án",
+              "prompt_en": "What is the key message of the Business Analysis Beyond Projects figure?",
+              "options_en": [
+                "BA supports delivering value before, during and after the project life cycle",
+                "BA only starts once the project is approved",
+                "BA ends when the solution is delivered",
+                "Each KA belongs to exactly one stage"
+              ],
+              "explanation_en": "The figure shows three KAs supporting business value before, during and after the project life cycle, with the KAs overlapping.",
+              "explanation": "Hình cho thấy 3 KA hỗ trợ tạo giá trị kinh doanh trước, trong và sau vòng đời dự án, và các KA chồng lấn nhau."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo hình 1.1.1, ba KA nào được dùng để minh họa giá trị vượt ra ngoài dự án?",
+              "options": [
+                "Strategy Analysis, Elicitation and Collaboration, RADD",
+                "Requirements Life Cycle Management, RADD, Solution Evaluation",
+                "BA Planning and Monitoring, RADD, Solution Evaluation",
+                "Strategy Analysis, RADD, Solution Evaluation"
+              ],
+              "correct_answer": "Strategy Analysis, RADD, Solution Evaluation",
+              "prompt_en": "According to Figure 1.1.1, which three KAs illustrate value beyond projects?",
+              "options_en": [
+                "Strategy Analysis, Elicitation and Collaboration, RADD",
+                "Requirements Life Cycle Management, RADD, Solution Evaluation",
+                "BA Planning and Monitoring, RADD, Solution Evaluation",
+                "Strategy Analysis, RADD, Solution Evaluation"
+              ],
+              "explanation_en": "The figure uses Strategy Analysis (before), RADD (during) and Solution Evaluation (after).",
+              "explanation": "Hình dùng Strategy Analysis (trước), RADD (trong) và Solution Evaluation (sau)."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_1_2_b1",
+          "node_title": "1.2 What is Business Analysis? – Bài 1: Định nghĩa",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Định nghĩa",
+              "body": "Business analysis là thực hành tạo điều kiện cho thay đổi (enabling change) trong doanh nghiệp bằng cách xác định nhu cầu và đề xuất giải pháp mang lại giá trị cho stakeholder."
+            },
+            {
+              "type": "text",
+              "title": "3 ý chính của định nghĩa",
+              "body": "Nhớ 3 vế:",
+              "bullets": [
+                "Enabling change: tạo điều kiện cho thay đổi",
+                "Defining needs: xác định nhu cầu",
+                "Recommending solutions that deliver value: đề xuất giải pháp tạo giá trị"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "BA giúp doanh nghiệp",
+              "body": "BA giúp doanh nghiệp:",
+              "bullets": [
+                "Nói rõ nhu cầu và lý do cần thay đổi",
+                "Thiết kế và mô tả giải pháp có thể tạo ra giá trị"
+              ]
+            },
+            {
+              "type": "tip",
+              "title": "Mẹo thi",
+              "body": "Đáp án nào nhắc tới “enabling change”, “defining needs” và “value to stakeholders” thường là định nghĩa đúng của BA."
+            },
+            {
+              "type": "warn",
+              "title": "Đừng nhầm",
+              "body": "BA không chỉ là viết tài liệu yêu cầu hay quản lý dự án. Trọng tâm là thay đổi, nhu cầu và giá trị."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Định nghĩa nào đúng nhất về business analysis theo BABOK® Guide?",
+              "options": [
+                "Quá trình quản lý phạm vi, tiến độ và chi phí của dự án",
+                "Hoạt động phân tích dữ liệu để báo cáo cho lãnh đạo",
+                "Hoạt động viết tài liệu đặc tả phần mềm cho đội phát triển",
+                "Thực hành tạo điều kiện cho thay đổi bằng cách xác định nhu cầu và đề xuất giải pháp mang lại giá trị cho stakeholder"
+              ],
+              "correct_answer": "Thực hành tạo điều kiện cho thay đổi bằng cách xác định nhu cầu và đề xuất giải pháp mang lại giá trị cho stakeholder",
+              "prompt_en": "Which definition of business analysis best matches the BABOK® Guide?",
+              "options_en": [
+                "Managing project scope, schedule and cost",
+                "Analyzing data to report to management",
+                "Writing software specifications for the development team",
+                "The practice of enabling change by defining needs and recommending solutions that deliver value to stakeholders"
+              ],
+              "explanation_en": "BABOK defines BA as enabling change in an enterprise by defining needs and recommending solutions that deliver value to stakeholders.",
+              "explanation": "BABOK định nghĩa BA là thực hành enabling change bằng cách defining needs và recommending solutions that deliver value to stakeholders."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo định nghĩa của BABOK, giải pháp mà BA đề xuất phải mang lại điều gì?",
+              "options": [
+                "Giá trị cho stakeholder",
+                "Chi phí thấp nhất cho dự án",
+                "Sự hài lòng của project manager",
+                "Công nghệ mới nhất"
+              ],
+              "correct_answer": "Giá trị cho stakeholder",
+              "prompt_en": "According to the BABOK definition, what must the solutions recommended by a BA deliver?",
+              "options_en": [
+                "Value to stakeholders",
+                "The lowest project cost",
+                "Project manager satisfaction",
+                "The latest technology"
+              ],
+              "explanation_en": "The definition stresses solutions that deliver value to stakeholders.",
+              "explanation": "Định nghĩa nhấn mạnh giải pháp phải deliver value to stakeholders."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Ban giám đốc muốn thay hệ thống CRM nhưng chưa nói rõ vì sao. Theo BABOK, BA giúp doanh nghiệp điều gì trước hết?",
+              "options": [
+                "Lập kế hoạch đào tạo người dùng",
+                "Viết test case cho hệ thống mới",
+                "Chọn nhà cung cấp CRM rẻ nhất",
+                "Nói rõ nhu cầu và lý do (rationale) cần thay đổi"
+              ],
+              "correct_answer": "Nói rõ nhu cầu và lý do (rationale) cần thay đổi",
+              "prompt_en": "Leadership wants to replace the CRM system but has not said why. According to BABOK, what does BA help the enterprise do first?",
+              "options_en": [
+                "Plan user training",
+                "Write test cases for the new system",
+                "Choose the cheapest CRM vendor",
+                "Articulate the needs and the rationale for change"
+              ],
+              "explanation_en": "Business analysis enables an enterprise to articulate needs and the rationale for change, and to design and describe solutions that deliver value.",
+              "explanation": "BA giúp doanh nghiệp articulate needs and the rationale for change, rồi thiết kế và mô tả giải pháp tạo giá trị."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Cụm từ nào là trọng tâm của định nghĩa business analysis?",
+              "options": [
+                "Managing resources",
+                "Testing solutions",
+                "Controlling budget",
+                "Enabling change"
+              ],
+              "correct_answer": "Enabling change",
+              "prompt_en": "Which phrase is at the core of the definition of business analysis?",
+              "options_en": [
+                "Managing resources",
+                "Testing solutions",
+                "Controlling budget",
+                "Enabling change"
+              ],
+              "explanation_en": "Business analysis is the practice of enabling change in an enterprise.",
+              "explanation": "Business analysis là thực hành enabling change in an enterprise."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_1_2_b2",
+          "node_title": "1.2 What is Business Analysis? – Bài 2: Initiative và current/future state",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "BA làm trên nhiều loại initiative",
+              "body": "Initiative trong doanh nghiệp có thể ở 3 cấp:",
+              "bullets": [
+                "Strategic (chiến lược)",
+                "Tactical (chiến thuật)",
+                "Operational (vận hành)"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Hai bối cảnh",
+              "body": "BA có thể thực hiện trong phạm vi một dự án, hoặc xuyên suốt quá trình phát triển và cải tiến liên tục của doanh nghiệp."
+            },
+            {
+              "type": "text",
+              "title": "BA dùng để làm gì?",
+              "body": "BA giúp:",
+              "bullets": [
+                "Hiểu trạng thái hiện tại (current state)",
+                "Xác định trạng thái tương lai (future state)",
+                "Xác định các hoạt động cần làm để đi từ hiện tại đến tương lai"
+              ]
+            },
+            {
+              "type": "tip",
+              "title": "Mẹo nhớ",
+              "body": "Hiện tại → Tương lai → Lộ trình chuyển đổi."
+            },
+            {
+              "type": "warn",
+              "title": "Đừng nhầm",
+              "body": "Initiative không chỉ là dự án chiến lược. Cả việc vận hành hằng ngày cũng có thể cần BA."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK® Guide, initiative có thể ở những cấp nào?",
+              "options": [
+                "Chỉ strategic",
+                "Internal hoặc external",
+                "Strategic, tactical hoặc operational",
+                "Small, medium hoặc large"
+              ],
+              "correct_answer": "Strategic, tactical hoặc operational",
+              "prompt_en": "According to the BABOK® Guide, at what levels can initiatives be?",
+              "options_en": [
+                "Strategic only",
+                "Internal or external",
+                "Strategic, tactical, or operational",
+                "Small, medium, or large"
+              ],
+              "explanation_en": "Initiatives may be strategic, tactical, or operational.",
+              "explanation": "Initiative có thể là strategic, tactical hoặc operational."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Một BA được giao mô tả quy trình xử lý đơn hàng đang chạy hiện nay trước khi đề xuất cải tiến. BA đang dùng business analysis để làm gì?",
+              "options": [
+                "Hiểu current state",
+                "Xác định future state",
+                "Xác định hoạt động chuyển đổi",
+                "Đánh giá lợi ích sau dự án"
+              ],
+              "correct_answer": "Hiểu current state",
+              "prompt_en": "A BA is asked to describe the order-handling process as it runs today before proposing improvements. What is BA being used for?",
+              "options_en": [
+                "Understanding the current state",
+                "Defining the future state",
+                "Determining transition activities",
+                "Assessing post-project benefits"
+              ],
+              "explanation_en": "Describing the process as it runs today is understanding the current state.",
+              "explanation": "Mô tả quy trình đang chạy là hiểu trạng thái hiện tại (current state)."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Ba việc mà business analysis có thể dùng để làm, theo BABOK, là gì?",
+              "options": [
+                "Viết code, kiểm thử và triển khai",
+                "Lập ngân sách, tuyển nhân sự và quản lý rủi ro",
+                "Hiểu current state, xác định future state và xác định hoạt động để chuyển từ hiện tại sang tương lai",
+                "Thu thập, lưu trữ và xóa dữ liệu"
+              ],
+              "correct_answer": "Hiểu current state, xác định future state và xác định hoạt động để chuyển từ hiện tại sang tương lai",
+              "prompt_en": "According to BABOK, what three things can business analysis be used for?",
+              "options_en": [
+                "Write code, test, and deploy",
+                "Budget, hire staff, and manage risks",
+                "Understand the current state, define the future state, and determine the activities to move from current to future",
+                "Collect, store, and delete data"
+              ],
+              "explanation_en": "BA can be used to understand the current state, define the future state, and determine the activities required to move between them.",
+              "explanation": "BA dùng để hiểu current state, xác định future state và xác định các hoạt động cần thiết để đi từ current sang future."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Một nhóm cải tiến vận hành tối ưu hóa ca làm việc hằng tuần, không có dự án chính thức. Phát biểu nào đúng?",
+              "options": [
+                "Không phải business analysis vì không có dự án",
+                "Chỉ là business analysis nếu có phần mềm mới",
+                "Đây vẫn là bối cảnh hợp lệ của business analysis vì initiative có thể là operational",
+                "Chỉ là business analysis nếu initiative là strategic"
+              ],
+              "correct_answer": "Đây vẫn là bối cảnh hợp lệ của business analysis vì initiative có thể là operational",
+              "prompt_en": "An operations team optimizes weekly shift planning with no formal project. Which statement is correct?",
+              "options_en": [
+                "It is not business analysis because there is no project",
+                "It is BA only if new software is involved",
+                "This is still a valid business analysis context because initiatives can be operational",
+                "It is BA only if the initiative is strategic"
+              ],
+              "explanation_en": "BA is performed on strategic, tactical, or operational initiatives, within projects or through continuous improvement.",
+              "explanation": "BA thực hiện trên initiative strategic, tactical hoặc operational, trong dự án hoặc trong cải tiến liên tục."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_1_2_b3",
+          "node_title": "1.2 What is Business Analysis? – Bài 3: Perspective là lăng kính",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "BA từ nhiều góc nhìn",
+              "body": "Business analysis có thể thực hiện từ nhiều perspective khác nhau."
+            },
+            {
+              "type": "text",
+              "title": "5 perspective trong BABOK",
+              "body": "Sách mô tả 5 perspective:",
+              "bullets": [
+                "Agile",
+                "Business Intelligence",
+                "Information Technology",
+                "Business Architecture",
+                "Business Process Management"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Perspective là gì?",
+              "body": "Là một lăng kính (lens) mà BA dùng để nhìn công việc của mình, dựa trên bối cảnh hiện tại."
+            },
+            {
+              "type": "text",
+              "title": "Một hay nhiều",
+              "body": "Một initiative có thể áp dụng một hoặc nhiều perspective."
+            },
+            {
+              "type": "warn",
+              "title": "Đừng nhầm",
+              "body": "5 perspective trong BABOK không phải toàn bộ bối cảnh BA, cũng không phải tất cả các chuyên ngành BA."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Perspective trong BABOK® Guide được ví như điều gì?",
+              "options": [
+                "Một quy trình bắt buộc cho từng ngành",
+                "Một chức danh công việc của BA",
+                "Một knowledge area bổ sung",
+                "Một lăng kính để BA nhìn công việc dựa trên bối cảnh hiện tại"
+              ],
+              "correct_answer": "Một lăng kính để BA nhìn công việc dựa trên bối cảnh hiện tại",
+              "prompt_en": "In the BABOK® Guide, a perspective can be thought of as what?",
+              "options_en": [
+                "A mandatory process for each industry",
+                "A BA job title",
+                "An additional knowledge area",
+                "A lens through which the BA views their work based on the current context"
+              ],
+              "explanation_en": "A perspective can be thought of as a lens through which the practitioner views their work activities based on the current context.",
+              "explanation": "Perspective có thể xem như lens mà BA dùng để nhìn hoạt động công việc dựa trên bối cảnh hiện tại."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Perspective nào KHÔNG nằm trong 5 perspective được BABOK® Guide mô tả?",
+              "options": [
+                "Data Science",
+                "Agile",
+                "Business Process Management",
+                "Business Intelligence"
+              ],
+              "correct_answer": "Data Science",
+              "prompt_en": "Which perspective is NOT one of the five described in the BABOK® Guide?",
+              "options_en": [
+                "Data Science",
+                "Agile",
+                "Business Process Management",
+                "Business Intelligence"
+              ],
+              "explanation_en": "The five are Agile, Business Intelligence, Information Technology, Business Architecture and Business Process Management.",
+              "explanation": "5 perspective gồm Agile, Business Intelligence, Information Technology, Business Architecture và Business Process Management."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Một initiative vừa xây kho dữ liệu báo cáo vừa làm theo Scrum. BA nên áp dụng perspective thế nào?",
+              "options": [
+                "Phải dùng cả 5 perspective",
+                "Chỉ được chọn một perspective duy nhất",
+                "Không cần perspective vì đã có quy trình Scrum",
+                "Có thể áp dụng nhiều perspective cùng lúc, ví dụ Business Intelligence và Agile"
+              ],
+              "correct_answer": "Có thể áp dụng nhiều perspective cùng lúc, ví dụ Business Intelligence và Agile",
+              "prompt_en": "An initiative builds a reporting data warehouse and works in Scrum. How should the BA apply perspectives?",
+              "options_en": [
+                "All five perspectives must be used",
+                "Only one perspective may be chosen",
+                "No perspective is needed because Scrum is used",
+                "Several perspectives can apply at once, for example Business Intelligence and Agile"
+              ],
+              "explanation_en": "One or many perspectives may apply to an initiative.",
+              "explanation": "Một hoặc nhiều perspective có thể áp dụng cho một initiative."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phát biểu nào đúng về các perspective trong BABOK® Guide?",
+              "options": [
+                "Chúng thay thế cho các knowledge area",
+                "Chúng không đại diện cho mọi bối cảnh BA hay toàn bộ chuyên ngành BA",
+                "Mỗi initiative chỉ được dùng một perspective",
+                "Chúng bao phủ tất cả bối cảnh có thể có của BA"
+              ],
+              "correct_answer": "Chúng không đại diện cho mọi bối cảnh BA hay toàn bộ chuyên ngành BA",
+              "prompt_en": "Which statement about the perspectives in the BABOK® Guide is correct?",
+              "options_en": [
+                "They replace the knowledge areas",
+                "They do not represent all contexts or the complete set of BA disciplines",
+                "Each initiative may use only one perspective",
+                "They cover every possible BA context"
+              ],
+              "explanation_en": "The perspectives outlined do not represent all contexts for business analysis or the complete set of disciplines.",
+              "explanation": "Các perspective trong BABOK không đại diện cho tất cả bối cảnh hay toàn bộ chuyên ngành BA."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_1_3_b1",
+          "node_title": "1.3 Who is a Business Analyst? – Bài 1: Ai là BA và trách nhiệm",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Ai là business analyst?",
+              "body": "Bất kỳ ai thực hiện các task BA mô tả trong BABOK® Guide, bất kể chức danh hay vai trò trong tổ chức."
+            },
+            {
+              "type": "text",
+              "title": "Khám phá thông tin",
+              "body": "BA chịu trách nhiệm khám phá, tổng hợp và phân tích thông tin từ nhiều nguồn trong doanh nghiệp:",
+              "bullets": [
+                "Công cụ (tools)",
+                "Quy trình (processes)",
+                "Tài liệu (documentation)",
+                "Stakeholder"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Nhu cầu thực sự",
+              "body": "BA khơi gợi (elicit) nhu cầu thực sự của stakeholder, thường bằng cách tìm hiểu và làm rõ mong muốn họ nói ra."
+            },
+            {
+              "type": "text",
+              "title": "Vì sao phải làm rõ?",
+              "body": "Để xác định vấn đề và nguyên nhân gốc rễ phía sau."
+            },
+            {
+              "type": "warn",
+              "title": "Đừng nhầm",
+              "body": "Điều stakeholder nói ra (expressed desires) chưa chắc là nhu cầu thực sự (actual needs)."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK® Guide, ai được xem là business analyst?",
+              "options": [
+                "Bất kỳ ai thực hiện các task BA, bất kể chức danh",
+                "Chỉ người làm trong phòng CNTT",
+                "Chỉ người có chứng chỉ IIBA",
+                "Chỉ người có chức danh Business Analyst"
+              ],
+              "correct_answer": "Bất kỳ ai thực hiện các task BA, bất kể chức danh",
+              "prompt_en": "According to the BABOK® Guide, who is a business analyst?",
+              "options_en": [
+                "Anyone who performs BA tasks, regardless of job title",
+                "Only people in the IT department",
+                "Only IIBA-certified people",
+                "Only people with the title Business Analyst"
+              ],
+              "explanation_en": "A business analyst is any person who performs the BA tasks described in the guide, no matter their job title or role.",
+              "explanation": "Business analyst là bất kỳ ai thực hiện task BA mô tả trong BABOK, không phụ thuộc chức danh hay vai trò."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Một khách hàng nói: “Tôi cần thêm nút xuất Excel”. BA nên làm gì trước tiên theo tinh thần BABOK?",
+              "options": [
+                "Chuyển thẳng cho developer ước lượng",
+                "Từ chối vì yêu cầu không có trong phạm vi",
+                "Tìm hiểu và làm rõ để xác định nhu cầu thực sự và nguyên nhân gốc",
+                "Ghi ngay vào backlog đúng như khách hàng nói"
+              ],
+              "correct_answer": "Tìm hiểu và làm rõ để xác định nhu cầu thực sự và nguyên nhân gốc",
+              "prompt_en": "A customer says, \"I need an Export to Excel button.\" What should the BA do first in the spirit of BABOK?",
+              "options_en": [
+                "Pass it straight to a developer to estimate",
+                "Reject it as out of scope",
+                "Investigate and clarify to find the actual need and underlying cause",
+                "Add it to the backlog exactly as stated"
+              ],
+              "explanation_en": "The BA elicits the actual needs of stakeholders, often by investigating and clarifying their expressed desires to find underlying issues and causes.",
+              "explanation": "BA khơi gợi nhu cầu thực sự, thường bằng cách tìm hiểu và làm rõ mong muốn stakeholder nói ra để xác định vấn đề và nguyên nhân."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Nguồn thông tin nào được BABOK liệt kê là nơi BA khám phá thông tin trong doanh nghiệp?",
+              "options": [
+                "Công cụ, quy trình, tài liệu và stakeholder",
+                "Chỉ đối thủ cạnh tranh",
+                "Chỉ stakeholder",
+                "Chỉ tài liệu yêu cầu"
+              ],
+              "correct_answer": "Công cụ, quy trình, tài liệu và stakeholder",
+              "prompt_en": "Which sources does BABOK list for the BA to discover information within an enterprise?",
+              "options_en": [
+                "Tools, processes, documentation, and stakeholders",
+                "Competitors only",
+                "Stakeholders only",
+                "Requirements documents only"
+              ],
+              "explanation_en": "BAs discover, synthesize and analyze information from tools, processes, documentation and stakeholders.",
+              "explanation": "BA khám phá, tổng hợp, phân tích thông tin từ tools, processes, documentation và stakeholders."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Mục đích của việc làm rõ mong muốn mà stakeholder nói ra là gì?",
+              "options": [
+                "Giảm số lượng yêu cầu",
+                "Rút ngắn thời gian dự án",
+                "Làm hài lòng stakeholder nhanh hơn",
+                "Xác định vấn đề và nguyên nhân gốc rễ"
+              ],
+              "correct_answer": "Xác định vấn đề và nguyên nhân gốc rễ",
+              "prompt_en": "What is the purpose of clarifying the desires that stakeholders express?",
+              "options_en": [
+                "To reduce the number of requirements",
+                "To shorten the project timeline",
+                "To please stakeholders faster",
+                "To determine underlying issues and causes"
+              ],
+              "explanation_en": "BAs investigate and clarify expressed desires in order to determine underlying issues and causes.",
+              "explanation": "BA làm rõ expressed desires để xác định underlying issues and causes."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Ba động từ nào mô tả cách BA xử lý thông tin theo BABOK?",
+              "options": [
+                "Collecting, approving và archiving",
+                "Writing, testing và deploying",
+                "Discovering, synthesizing và analyzing",
+                "Planning, executing và closing"
+              ],
+              "correct_answer": "Discovering, synthesizing và analyzing",
+              "prompt_en": "Which three verbs describe how a BA handles information according to BABOK?",
+              "options_en": [
+                "Collecting, approving, and archiving",
+                "Writing, testing, and deploying",
+                "Discovering, synthesizing, and analyzing",
+                "Planning, executing, and closing"
+              ],
+              "explanation_en": "Business analysts are responsible for discovering, synthesizing, and analyzing information.",
+              "explanation": "BA chịu trách nhiệm discovering, synthesizing, and analyzing information."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_1_3_b2",
+          "node_title": "1.3 Who is a Business Analyst? – Bài 2: Hoạt động và chức danh",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Vai trò cốt lõi",
+              "body": "BA giúp gắn kết (align) giải pháp được thiết kế và bàn giao với nhu cầu của stakeholder."
+            },
+            {
+              "type": "text",
+              "title": "5 hoạt động của BA",
+              "body": "BA thường:",
+              "bullets": [
+                "Hiểu vấn đề và mục tiêu của doanh nghiệp",
+                "Phân tích nhu cầu và giải pháp",
+                "Xây dựng chiến lược",
+                "Thúc đẩy thay đổi",
+                "Tạo điều kiện cho stakeholder cộng tác"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Chức danh khác (phần 1)",
+              "body": "Người làm BA có thể mang chức danh:",
+              "bullets": [
+                "Business architect",
+                "Business systems analyst",
+                "Data analyst",
+                "Enterprise analyst",
+                "Management consultant"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Chức danh khác (phần 2)",
+              "body": "Hoặc:",
+              "bullets": [
+                "Process analyst",
+                "Product manager",
+                "Product owner",
+                "Requirements engineer",
+                "Systems analyst"
+              ]
+            },
+            {
+              "type": "tip",
+              "title": "Mẹo thi",
+              "body": "Câu hỏi về chức danh: nhớ rằng chức danh không quyết định ai là BA. Việc thực hiện task BA mới quyết định."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Một product owner trong nhóm Scrum thường xuyên làm rõ nhu cầu khách hàng và ưu tiên giải pháp. Theo BABOK, người này có phải business analyst không?",
+              "options": [
+                "Có, vì họ thực hiện các task business analysis",
+                "Không, vì chức danh không phải Business Analyst",
+                "Chỉ khi làm việc trong dự án waterfall",
+                "Chỉ khi có chứng chỉ CBAP"
+              ],
+              "correct_answer": "Có, vì họ thực hiện các task business analysis",
+              "prompt_en": "A product owner on a Scrum team regularly clarifies customer needs and prioritizes solutions. According to BABOK, are they a business analyst?",
+              "options_en": [
+                "Yes, because they perform business analysis tasks",
+                "No, because their title is not Business Analyst",
+                "Only on waterfall projects",
+                "Only if they hold the CBAP certification"
+              ],
+              "explanation_en": "BABOK treats anyone performing BA tasks as a business analyst, and product owner is listed as a common job title.",
+              "explanation": "BABOK xem bất kỳ ai làm task BA là business analyst, và product owner được liệt kê là một chức danh phổ biến."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Hoạt động nào KHÔNG nằm trong danh sách hoạt động BA thực hiện theo BABOK mục 1.3?",
+              "options": [
+                "Thúc đẩy thay đổi",
+                "Tạo điều kiện cho stakeholder cộng tác",
+                "Phân tích nhu cầu và giải pháp",
+                "Phê duyệt ngân sách dự án"
+              ],
+              "correct_answer": "Phê duyệt ngân sách dự án",
+              "prompt_en": "Which activity is NOT in the list of BA activities in BABOK section 1.3?",
+              "options_en": [
+                "Driving change",
+                "Facilitating stakeholder collaboration",
+                "Analyzing needs and solutions",
+                "Approving the project budget"
+              ],
+              "explanation_en": "The five are understanding problems and goals, analyzing needs and solutions, devising strategies, driving change, and facilitating collaboration. Budget approval is not listed.",
+              "explanation": "5 hoạt động gồm: hiểu vấn đề và mục tiêu, phân tích nhu cầu và giải pháp, xây dựng chiến lược, thúc đẩy thay đổi, tạo điều kiện cộng tác. Phê duyệt ngân sách không có trong danh sách."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Chức danh nào KHÔNG được BABOK liệt kê là chức danh phổ biến của người làm BA?",
+              "options": [
+                "Management consultant",
+                "Project sponsor",
+                "Requirements engineer",
+                "Process analyst"
+              ],
+              "correct_answer": "Project sponsor",
+              "prompt_en": "Which job title is NOT listed by BABOK as a common title for people who perform BA?",
+              "options_en": [
+                "Management consultant",
+                "Project sponsor",
+                "Requirements engineer",
+                "Process analyst"
+              ],
+              "explanation_en": "The list is business architect, business systems analyst, data analyst, enterprise analyst, management consultant, process analyst, product manager, product owner, requirements engineer and systems analyst.",
+              "explanation": "Danh sách gồm business architect, business systems analyst, data analyst, enterprise analyst, management consultant, process analyst, product manager, product owner, requirements engineer, systems analyst."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, BA đóng vai trò gì giữa giải pháp và stakeholder?",
+              "options": [
+                "Người phê duyệt cuối cùng của giải pháp",
+                "Đại diện pháp lý của stakeholder",
+                "Gắn kết giải pháp được thiết kế và bàn giao với nhu cầu của stakeholder",
+                "Người vận hành giải pháp sau bàn giao"
+              ],
+              "correct_answer": "Gắn kết giải pháp được thiết kế và bàn giao với nhu cầu của stakeholder",
+              "prompt_en": "According to BABOK, what role does the BA play between solutions and stakeholders?",
+              "options_en": [
+                "Giving final approval of the solution",
+                "Acting as the stakeholders' legal representative",
+                "Aligning designed and delivered solutions with stakeholder needs",
+                "Operating the solution after delivery"
+              ],
+              "explanation_en": "Business analysts play a role in aligning the designed and delivered solutions with the needs of stakeholders.",
+              "explanation": "BA đóng vai trò gắn kết giải pháp được thiết kế và bàn giao với nhu cầu của stakeholder."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Một BA tổ chức workshop để phòng Kinh doanh và phòng Kho cùng thống nhất quy trình mới. Hoạt động này thuộc nhóm nào trong 5 hoạt động của BA?",
+              "options": [
+                "Phân tích nhu cầu và giải pháp",
+                "Hiểu vấn đề và mục tiêu doanh nghiệp",
+                "Tạo điều kiện cho stakeholder cộng tác",
+                "Xây dựng chiến lược"
+              ],
+              "correct_answer": "Tạo điều kiện cho stakeholder cộng tác",
+              "prompt_en": "A BA runs a workshop so Sales and Warehouse can agree on a new process. Which of the five BA activities is this?",
+              "options_en": [
+                "Analyzing needs and solutions",
+                "Understanding enterprise problems and goals",
+                "Facilitating stakeholder collaboration",
+                "Devising strategies"
+              ],
+              "explanation_en": "Bringing parties together to agree is facilitating stakeholder collaboration.",
+              "explanation": "Đưa các bên cùng làm việc và thống nhất là facilitating stakeholder collaboration."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_1_4_b1",
+          "node_title": "1.4 Structure of the BABOK® Guide – Bài 1: Nội dung cốt lõi",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Nội dung cốt lõi",
+              "body": "Lõi của BABOK® Guide là các task BA được tổ chức thành knowledge area."
+            },
+            {
+              "type": "text",
+              "title": "Knowledge area là gì?",
+              "body": "Một tập hợp các task có liên quan về logic."
+            },
+            {
+              "type": "warn",
+              "title": "Đừng nhầm",
+              "body": "Các task trong một KA liên quan về logic nhưng KHÔNG theo trình tự (not sequentially)."
+            },
+            {
+              "type": "text",
+              "title": "Task làm gì?",
+              "body": "Mỗi task mô tả hoạt động cụ thể giúp đạt mục đích của KA chứa nó."
+            },
+            {
+              "type": "tip",
+              "title": "Mẹo nhớ",
+              "body": "Core = Tasks nằm trong Knowledge Areas. Mọi phần khác là phần mở rộng."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Nội dung CỐT LÕI của BABOK® Guide gồm những gì?",
+              "options": [
+                "Các key concept và thuật ngữ",
+                "Các underlying competency",
+                "Các task BA được tổ chức thành knowledge area",
+                "Các technique và perspective"
+              ],
+              "correct_answer": "Các task BA được tổ chức thành knowledge area",
+              "prompt_en": "What makes up the CORE content of the BABOK® Guide?",
+              "options_en": [
+                "Key concepts and terms",
+                "Underlying competencies",
+                "Business analysis tasks organized into knowledge areas",
+                "Techniques and perspectives"
+              ],
+              "explanation_en": "The core content is BA tasks organized into knowledge areas. The rest is extended content.",
+              "explanation": "Core content là business analysis tasks organized into knowledge areas. Các phần còn lại là extended content."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phát biểu nào đúng về các task trong một knowledge area?",
+              "options": [
+                "Liên quan về logic nhưng không theo trình tự",
+                "Phải thực hiện theo đúng thứ tự trong sách",
+                "Không có liên hệ gì với nhau",
+                "Mỗi KA chỉ có một task"
+              ],
+              "correct_answer": "Liên quan về logic nhưng không theo trình tự",
+              "prompt_en": "Which statement about tasks within a knowledge area is correct?",
+              "options_en": [
+                "They are logically but not sequentially related",
+                "They must be done in the order shown in the guide",
+                "They are unrelated to each other",
+                "Each KA has only one task"
+              ],
+              "explanation_en": "A knowledge area is a collection of logically (but not sequentially) related tasks.",
+              "explanation": "Knowledge area là tập hợp task liên quan về logic (logically) nhưng không theo trình tự (not sequentially)."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task trong BABOK mô tả điều gì?",
+              "options": [
+                "Cách nhìn BA theo bối cảnh",
+                "Định nghĩa thuật ngữ cơ bản",
+                "Kỹ năng cá nhân cần có của BA",
+                "Hoạt động cụ thể giúp đạt mục đích của knowledge area chứa nó"
+              ],
+              "correct_answer": "Hoạt động cụ thể giúp đạt mục đích của knowledge area chứa nó",
+              "prompt_en": "What do tasks in BABOK describe?",
+              "options_en": [
+                "Context-based views of BA",
+                "Definitions of basic terms",
+                "Personal skills a BA needs",
+                "Specific activities that accomplish the purpose of their knowledge area"
+              ],
+              "explanation_en": "Tasks describe specific activities that accomplish the purpose of their associated knowledge area.",
+              "explanation": "Task mô tả các hoạt động cụ thể nhằm đạt mục đích của KA tương ứng."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Một BA mới đọc BABOK và định làm tuần tự từ task đầu tiên đến task cuối của mỗi KA. Nhận xét nào đúng?",
+              "options": [
+                "Không được, vì phải bắt đầu từ Solution Evaluation",
+                "Không cần, vì task trong KA liên quan về logic chứ không theo trình tự",
+                "Đúng, vì BABOK quy định thứ tự bắt buộc",
+                "Đúng, nhưng chỉ với KA Strategy Analysis"
+              ],
+              "correct_answer": "Không cần, vì task trong KA liên quan về logic chứ không theo trình tự",
+              "prompt_en": "A new BA plans to perform each KA's tasks strictly from first to last. Which comment is correct?",
+              "options_en": [
+                "Not allowed, they must start with Solution Evaluation",
+                "Not needed, because tasks in a KA are logically, not sequentially, related",
+                "Correct, BABOK mandates that order",
+                "Correct, but only for Strategy Analysis"
+              ],
+              "explanation_en": "Tasks in a KA are logically but not sequentially related, so a strict order is not required.",
+              "explanation": "Task trong KA liên quan về logic, không theo trình tự, nên BA không bắt buộc làm tuần tự."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_1_4_b2",
+          "node_title": "1.4 Structure of the BABOK® Guide – Bài 2: Nội dung mở rộng",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Nội dung mở rộng",
+              "body": "4 phần sau tạo thành extended content, giúp BA làm task tốt hơn:",
+              "bullets": [
+                "Business Analysis Key Concepts",
+                "Underlying Competencies",
+                "Techniques",
+                "Perspectives"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Key Concepts",
+              "body": "Định nghĩa các thuật ngữ chủ chốt cần để hiểu mọi nội dung, khái niệm và ý tưởng khác trong sách."
+            },
+            {
+              "type": "text",
+              "title": "Underlying Competencies",
+              "body": "Mô tả hành vi, đặc điểm, kiến thức và phẩm chất cá nhân hỗ trợ thực hành BA hiệu quả."
+            },
+            {
+              "type": "text",
+              "title": "Techniques",
+              "body": "Cung cấp cách thức để thực hiện task BA. Bao gồm các kỹ thuật phổ biến, rộng rãi nhất trong cộng đồng BA."
+            },
+            {
+              "type": "text",
+              "title": "Perspectives",
+              "body": "Mô tả các góc nhìn khác nhau về BA. Giúp BA làm task tốt hơn theo bối cảnh của initiative."
+            },
+            {
+              "type": "tip",
+              "title": "Mẹo nhớ",
+              "body": "Key Concepts = hiểu từ ngữ. Competencies = con người. Techniques = cách làm. Perspectives = bối cảnh."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Phần nào sau đây thuộc nội dung CỐT LÕI chứ không phải nội dung mở rộng của BABOK® Guide?",
+              "options": [
+                "Underlying Competencies",
+                "Knowledge areas và tasks",
+                "Techniques",
+                "Perspectives"
+              ],
+              "correct_answer": "Knowledge areas và tasks",
+              "prompt_en": "Which of the following is CORE content rather than extended content in the BABOK® Guide?",
+              "options_en": [
+                "Underlying Competencies",
+                "Knowledge areas and tasks",
+                "Techniques",
+                "Perspectives"
+              ],
+              "explanation_en": "Extended content is Key Concepts, Underlying Competencies, Techniques and Perspectives. Tasks in KAs are the core.",
+              "explanation": "Extended content gồm Key Concepts, Underlying Competencies, Techniques, Perspectives. Task trong KA là core content."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phần nào của BABOK mô tả hành vi, đặc điểm, kiến thức và phẩm chất cá nhân hỗ trợ BA hiệu quả?",
+              "options": [
+                "Underlying Competencies",
+                "Perspectives",
+                "Key Concepts",
+                "Techniques"
+              ],
+              "correct_answer": "Underlying Competencies",
+              "prompt_en": "Which part of BABOK describes the behaviours, characteristics, knowledge and personal qualities that support effective BA?",
+              "options_en": [
+                "Underlying Competencies",
+                "Perspectives",
+                "Key Concepts",
+                "Techniques"
+              ],
+              "explanation_en": "Underlying Competencies describe behaviours, characteristics, knowledge and personal qualities.",
+              "explanation": "Underlying Competencies mô tả behaviours, characteristics, knowledge, and personal qualities."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Một BA cần một cách thức cụ thể để thực hiện task “phân tích quy trình”. Phần nào của BABOK cung cấp điều này?",
+              "options": [
+                "Techniques",
+                "Underlying Competencies",
+                "Perspectives",
+                "Key Concepts"
+              ],
+              "correct_answer": "Techniques",
+              "prompt_en": "A BA needs a concrete way to carry out a process analysis task. Which part of BABOK provides this?",
+              "options_en": [
+                "Techniques",
+                "Underlying Competencies",
+                "Perspectives",
+                "Key Concepts"
+              ],
+              "explanation_en": "Techniques provide a means to perform business analysis tasks.",
+              "explanation": "Techniques cung cấp phương tiện (means) để thực hiện các task BA."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Vì sao nên đọc phần Business Analysis Key Concepts trước?",
+              "options": [
+                "Vì nó liệt kê mọi technique bắt buộc",
+                "Vì nó mô tả các chức danh BA",
+                "Vì nó quy định thứ tự thực hiện task",
+                "Vì nó định nghĩa các thuật ngữ cần để hiểu mọi nội dung khác trong sách"
+              ],
+              "correct_answer": "Vì nó định nghĩa các thuật ngữ cần để hiểu mọi nội dung khác trong sách",
+              "prompt_en": "Why is it useful to read Business Analysis Key Concepts first?",
+              "options_en": [
+                "It lists every mandatory technique",
+                "It describes BA job titles",
+                "It sets the order in which tasks are performed",
+                "It defines the key terms needed to understand all other content in the guide"
+              ],
+              "explanation_en": "Key Concepts define the key terms needed to understand all other content, concepts and ideas in the guide.",
+              "explanation": "Key Concepts định nghĩa các thuật ngữ chủ chốt cần để hiểu tất cả nội dung, khái niệm và ý tưởng khác."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Các technique được mô tả trong BABOK® Guide nhằm bao phủ điều gì?",
+              "options": [
+                "Mọi kỹ thuật BA tồn tại",
+                "Chỉ các kỹ thuật dùng cho phần mềm",
+                "Chỉ các kỹ thuật được IIBA cấp bằng sáng chế",
+                "Các kỹ thuật phổ biến và rộng rãi nhất trong cộng đồng BA"
+              ],
+              "correct_answer": "Các kỹ thuật phổ biến và rộng rãi nhất trong cộng đồng BA",
+              "prompt_en": "What are the techniques described in the BABOK® Guide intended to cover?",
+              "options_en": [
+                "Every BA technique that exists",
+                "Only software techniques",
+                "Only techniques patented by IIBA",
+                "The most common and widespread techniques in the BA community"
+              ],
+              "explanation_en": "The techniques are intended to cover the most common and widespread techniques, not all of them.",
+              "explanation": "Techniques trong BABOK nhằm bao phủ các kỹ thuật phổ biến và rộng rãi nhất, không phải tất cả."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_1_4_1",
+          "node_title": "1.4.1 Key Concepts",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Chương Key Concepts",
+              "body": "Cung cấp hiểu biết cơ bản về các ý tưởng trung tâm cần để hiểu BABOK® Guide."
+            },
+            {
+              "type": "text",
+              "title": "Chương này gồm 5 phần",
+              "body": "Nội dung:",
+              "bullets": [
+                "Business Analysis Core Concept Model™ (BACCM™)",
+                "Key Terms",
+                "Requirements Classification Schema",
+                "Stakeholders",
+                "Requirements and Design"
+              ]
+            },
+            {
+              "type": "tip",
+              "title": "Mẹo nhớ",
+              "body": "BACCM → Terms → Schema → Stakeholders → Requirements & Design."
+            },
+            {
+              "type": "warn",
+              "title": "Đừng nhầm",
+              "body": "Techniques và Perspectives không nằm trong chương Key Concepts. Chúng là các chương riêng."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Phần nào KHÔNG nằm trong chương Business Analysis Key Concepts?",
+              "options": [
+                "Requirements Classification Schema",
+                "Business Analysis Core Concept Model™",
+                "Stakeholders",
+                "Perspectives"
+              ],
+              "correct_answer": "Perspectives",
+              "prompt_en": "Which section is NOT part of the Business Analysis Key Concepts chapter?",
+              "options_en": [
+                "Requirements Classification Schema",
+                "Business Analysis Core Concept Model™",
+                "Stakeholders",
+                "Perspectives"
+              ],
+              "explanation_en": "Key Concepts include BACCM, Key Terms, Requirements Classification Schema, Stakeholders and Requirements and Design. Perspectives is a separate chapter.",
+              "explanation": "Key Concepts gồm BACCM, Key Terms, Requirements Classification Schema, Stakeholders và Requirements and Design. Perspectives là chương riêng."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "BACCM™ là viết tắt của gì?",
+              "options": [
+                "Business Architecture Core Capability Map",
+                "Business Analysis Competency and Certification Model",
+                "Business Analysis Change Control Method",
+                "Business Analysis Core Concept Model"
+              ],
+              "correct_answer": "Business Analysis Core Concept Model",
+              "prompt_en": "What does BACCM™ stand for?",
+              "options_en": [
+                "Business Architecture Core Capability Map",
+                "Business Analysis Competency and Certification Model",
+                "Business Analysis Change Control Method",
+                "Business Analysis Core Concept Model"
+              ],
+              "explanation_en": "BACCM™ stands for Business Analysis Core Concept Model, part of the Key Concepts chapter.",
+              "explanation": "BACCM™ = Business Analysis Core Concept Model, một phần của chương Key Concepts."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Mục đích của chương Business Analysis Key Concepts là gì?",
+              "options": [
+                "Mô tả chi tiết cách thực hiện từng task",
+                "Cung cấp hiểu biết cơ bản về các ý tưởng trung tâm cần để hiểu BABOK® Guide",
+                "Liệt kê các kỹ thuật BA phổ biến",
+                "Mô tả các góc nhìn theo ngành"
+              ],
+              "correct_answer": "Cung cấp hiểu biết cơ bản về các ý tưởng trung tâm cần để hiểu BABOK® Guide",
+              "prompt_en": "What is the purpose of the Business Analysis Key Concepts chapter?",
+              "options_en": [
+                "To detail how to perform each task",
+                "To provide a basic understanding of the central ideas needed to understand the guide",
+                "To list common BA techniques",
+                "To describe industry views"
+              ],
+              "explanation_en": "It provides a basic understanding of the central ideas necessary for understanding the BABOK® Guide.",
+              "explanation": "Chương này cung cấp hiểu biết cơ bản về các ý tưởng trung tâm cần để hiểu BABOK® Guide."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Một BA muốn tìm cách BABOK phân loại các loại requirement. Họ nên xem phần nào trong chương Key Concepts?",
+              "options": [
+                "Stakeholders",
+                "Requirements Classification Schema",
+                "BACCM™",
+                "Key Terms"
+              ],
+              "correct_answer": "Requirements Classification Schema",
+              "prompt_en": "A BA wants to see how BABOK classifies types of requirements. Which Key Concepts section should they read?",
+              "options_en": [
+                "Stakeholders",
+                "Requirements Classification Schema",
+                "BACCM™",
+                "Key Terms"
+              ],
+              "explanation_en": "The Requirements Classification Schema is the Key Concepts section about classifying requirements.",
+              "explanation": "Requirements Classification Schema là phần trong Key Concepts dành cho việc phân loại requirement."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_1_4_2_b1",
+          "node_title": "1.4.2 Knowledge Areas – Bài 1: Khái niệm, Planning and Monitoring, Elicitation and Collaboration",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Knowledge area là gì?",
+              "body": "Là lĩnh vực chuyên môn BA cụ thể, bao gồm nhiều task."
+            },
+            {
+              "type": "tip",
+              "title": "Có sơ đồ",
+              "body": "Mỗi KA có hình minh họa đầu vào (inputs) và đầu ra (outputs) của nó."
+            },
+            {
+              "type": "text",
+              "title": "Business Analysis Planning and Monitoring",
+              "body": "Các task để tổ chức và điều phối nỗ lực của BA và stakeholder."
+            },
+            {
+              "type": "text",
+              "title": "Đầu ra của Planning and Monitoring",
+              "body": "Tạo ra output làm input chính và hướng dẫn cho các task khác trong toàn bộ sách."
+            },
+            {
+              "type": "text",
+              "title": "Elicitation and Collaboration (1)",
+              "body": "Các task để chuẩn bị, thực hiện hoạt động elicitation và xác nhận kết quả thu được."
+            },
+            {
+              "type": "text",
+              "title": "Elicitation and Collaboration (2)",
+              "body": "Còn mô tả việc trao đổi với stakeholder khi thông tin đã tập hợp, và cộng tác liên tục với họ suốt quá trình BA."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Knowledge area nào tạo ra output được dùng làm input chính và hướng dẫn cho các task khác trong BABOK?",
+              "options": [
+                "Business Analysis Planning and Monitoring",
+                "Solution Evaluation",
+                "Strategy Analysis",
+                "Elicitation and Collaboration"
+              ],
+              "correct_answer": "Business Analysis Planning and Monitoring",
+              "prompt_en": "Which knowledge area produces outputs used as key inputs and guidelines for other tasks in BABOK?",
+              "options_en": [
+                "Business Analysis Planning and Monitoring",
+                "Solution Evaluation",
+                "Strategy Analysis",
+                "Elicitation and Collaboration"
+              ],
+              "explanation_en": "BA Planning and Monitoring organizes and coordinates BA effort and produces outputs used as key inputs and guidelines for other tasks.",
+              "explanation": "BA Planning and Monitoring tổ chức, điều phối nỗ lực BA và tạo output làm input và guideline cho các task khác."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "BA đang chuẩn bị buổi phỏng vấn người dùng, thực hiện phỏng vấn, rồi xác nhận lại kết quả với họ. Các việc này thuộc KA nào?",
+              "options": [
+                "Elicitation and Collaboration",
+                "Requirements Life Cycle Management",
+                "Business Analysis Planning and Monitoring",
+                "Strategy Analysis"
+              ],
+              "correct_answer": "Elicitation and Collaboration",
+              "prompt_en": "A BA prepares a user interview, conducts it, then confirms the results with users. Which KA does this belong to?",
+              "options_en": [
+                "Elicitation and Collaboration",
+                "Requirements Life Cycle Management",
+                "Business Analysis Planning and Monitoring",
+                "Strategy Analysis"
+              ],
+              "explanation_en": "Elicitation and Collaboration covers preparing for, conducting and confirming elicitation results.",
+              "explanation": "Elicitation and Collaboration gồm chuẩn bị, thực hiện elicitation và xác nhận kết quả."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, knowledge area được hiểu là gì?",
+              "options": [
+                "Một chức danh trong nhóm BA",
+                "Một kỹ thuật dùng để thực hiện task",
+                "Lĩnh vực chuyên môn BA cụ thể, bao gồm nhiều task",
+                "Một góc nhìn theo bối cảnh initiative"
+              ],
+              "correct_answer": "Lĩnh vực chuyên môn BA cụ thể, bao gồm nhiều task",
+              "prompt_en": "According to BABOK, what is a knowledge area?",
+              "options_en": [
+                "A job title on the BA team",
+                "A technique used to perform a task",
+                "An area of specific BA expertise that encompasses several tasks",
+                "A view based on the initiative's context"
+              ],
+              "explanation_en": "Knowledge areas represent areas of specific business analysis expertise that encompass several tasks.",
+              "explanation": "Knowledge areas represent areas of specific business analysis expertise that encompass several tasks."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Việc cộng tác liên tục với stakeholder trong suốt các hoạt động BA được mô tả trong KA nào?",
+              "options": [
+                "Elicitation and Collaboration",
+                "Requirements Analysis and Design Definition",
+                "Solution Evaluation",
+                "Business Analysis Planning and Monitoring"
+              ],
+              "correct_answer": "Elicitation and Collaboration",
+              "prompt_en": "Ongoing collaboration with stakeholders throughout BA activities is described in which KA?",
+              "options_en": [
+                "Elicitation and Collaboration",
+                "Requirements Analysis and Design Definition",
+                "Solution Evaluation",
+                "Business Analysis Planning and Monitoring"
+              ],
+              "explanation_en": "Elicitation and Collaboration also describes communication and ongoing collaboration with stakeholders.",
+              "explanation": "Elicitation and Collaboration mô tả cả việc trao đổi và cộng tác liên tục với stakeholder."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Một BA xác định cách điều phối công việc giữa các BA và stakeholder cho cả initiative. Việc này thuộc KA nào?",
+              "options": [
+                "Elicitation and Collaboration",
+                "Strategy Analysis",
+                "Requirements Life Cycle Management",
+                "Business Analysis Planning and Monitoring"
+              ],
+              "correct_answer": "Business Analysis Planning and Monitoring",
+              "prompt_en": "A BA decides how BA and stakeholder work will be coordinated across the initiative. Which KA is this?",
+              "options_en": [
+                "Elicitation and Collaboration",
+                "Strategy Analysis",
+                "Requirements Life Cycle Management",
+                "Business Analysis Planning and Monitoring"
+              ],
+              "explanation_en": "Organizing and coordinating the efforts of BAs and stakeholders is the focus of BA Planning and Monitoring.",
+              "explanation": "Tổ chức và điều phối nỗ lực của BA và stakeholder là trọng tâm của BA Planning and Monitoring."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_1_4_2_b2",
+          "node_title": "1.4.2 Knowledge Areas – Bài 2: Requirements Life Cycle Management và Strategy Analysis",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Requirements Life Cycle Management",
+              "body": "Các task để quản lý và duy trì thông tin requirement và design từ khi hình thành đến khi loại bỏ (inception to retirement)."
+            },
+            {
+              "type": "text",
+              "title": "RLCM còn làm gì?",
+              "body": "Bao gồm:",
+              "bullets": [
+                "Thiết lập quan hệ có ý nghĩa giữa các requirement và design liên quan",
+                "Đánh giá, phân tích các thay đổi đề xuất",
+                "Đạt đồng thuận về các thay đổi đó"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Strategy Analysis",
+              "body": "Công việc BA để cộng tác với stakeholder nhằm xác định nhu cầu có tầm quan trọng chiến lược hoặc chiến thuật, gọi là business need."
+            },
+            {
+              "type": "text",
+              "title": "Strategy Analysis còn làm gì?",
+              "body": "Bao gồm:",
+              "bullets": [
+                "Giúp doanh nghiệp giải quyết business need",
+                "Gắn chiến lược thay đổi với chiến lược cấp cao hơn và cấp thấp hơn"
+              ]
+            },
+            {
+              "type": "warn",
+              "title": "Đừng nhầm",
+              "body": "Quản lý thay đổi requirement đã có là RLCM. Xác định business need ban đầu là Strategy Analysis."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Stakeholder đề xuất sửa một requirement đã được duyệt. BA đánh giá tác động và tìm đồng thuận. KA nào mô tả công việc này?",
+              "options": [
+                "Requirements Life Cycle Management",
+                "Strategy Analysis",
+                "Solution Evaluation",
+                "Elicitation and Collaboration"
+              ],
+              "correct_answer": "Requirements Life Cycle Management",
+              "prompt_en": "A stakeholder proposes changing an approved requirement. The BA assesses impact and seeks consensus. Which KA describes this?",
+              "options_en": [
+                "Requirements Life Cycle Management",
+                "Strategy Analysis",
+                "Solution Evaluation",
+                "Elicitation and Collaboration"
+              ],
+              "explanation_en": "RLCM includes assessing, analyzing and gaining consensus on proposed changes to requirements and designs.",
+              "explanation": "RLCM gồm đánh giá, phân tích và đạt đồng thuận về các thay đổi đề xuất cho requirement và design."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, RLCM quản lý thông tin requirement và design trong phạm vi nào?",
+              "options": [
+                "Chỉ trong giai đoạn phát triển",
+                "Từ khi hình thành đến khi loại bỏ",
+                "Chỉ đến khi requirement được duyệt",
+                "Chỉ sau khi giải pháp triển khai"
+              ],
+              "correct_answer": "Từ khi hình thành đến khi loại bỏ",
+              "prompt_en": "According to BABOK, over what span does RLCM manage requirements and design information?",
+              "options_en": [
+                "Only during development",
+                "From inception to retirement",
+                "Only until requirements are approved",
+                "Only after the solution is deployed"
+              ],
+              "explanation_en": "RLCM manages and maintains requirements and design information from inception to retirement.",
+              "explanation": "RLCM quản lý và duy trì requirement và design từ inception to retirement."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Nhu cầu có tầm quan trọng chiến lược hoặc chiến thuật mà Strategy Analysis xác định được gọi là gì?",
+              "options": [
+                "Business rule",
+                "Business need",
+                "Solution option",
+                "Stakeholder requirement"
+              ],
+              "correct_answer": "Business need",
+              "prompt_en": "What is the need of strategic or tactical importance identified in Strategy Analysis called?",
+              "options_en": [
+                "A business rule",
+                "The business need",
+                "A solution option",
+                "A stakeholder requirement"
+              ],
+              "explanation_en": "Strategy Analysis identifies a need of strategic or tactical importance, the business need.",
+              "explanation": "Strategy Analysis xác định nhu cầu có tầm quan trọng chiến lược hoặc chiến thuật, gọi là business need."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "BA đảm bảo chiến lược thay đổi của phòng Marketing phù hợp với chiến lược công ty và kế hoạch các nhóm bên dưới. Việc này thuộc KA nào?",
+              "options": [
+                "Business Analysis Planning and Monitoring",
+                "Requirements Analysis and Design Definition",
+                "Requirements Life Cycle Management",
+                "Strategy Analysis"
+              ],
+              "correct_answer": "Strategy Analysis",
+              "prompt_en": "A BA ensures Marketing's change strategy aligns with company strategy and with team-level plans. Which KA is this?",
+              "options_en": [
+                "Business Analysis Planning and Monitoring",
+                "Requirements Analysis and Design Definition",
+                "Requirements Life Cycle Management",
+                "Strategy Analysis"
+              ],
+              "explanation_en": "Strategy Analysis aligns the resulting change strategy with higher- and lower-level strategies.",
+              "explanation": "Strategy Analysis gắn chiến lược cho thay đổi với chiến lược cấp cao hơn và cấp thấp hơn."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "BA liên kết (trace) một business requirement với các solution requirement và design tương ứng. KA nào mô tả việc thiết lập các quan hệ này?",
+              "options": [
+                "Elicitation and Collaboration",
+                "Solution Evaluation",
+                "Strategy Analysis",
+                "Requirements Life Cycle Management"
+              ],
+              "correct_answer": "Requirements Life Cycle Management",
+              "prompt_en": "A BA links a business requirement to its related solution requirements and designs. Which KA describes establishing these relationships?",
+              "options_en": [
+                "Elicitation and Collaboration",
+                "Solution Evaluation",
+                "Strategy Analysis",
+                "Requirements Life Cycle Management"
+              ],
+              "explanation_en": "RLCM describes establishing meaningful relationships between related requirements and designs.",
+              "explanation": "RLCM mô tả việc thiết lập quan hệ có ý nghĩa giữa các requirement và design liên quan."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_1_4_2_b3",
+          "node_title": "1.4.2 Knowledge Areas – Bài 3: RADD và Solution Evaluation",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Requirements Analysis and Design Definition (RADD)",
+              "body": "Các task để cấu trúc và tổ chức requirement phát hiện trong elicitation."
+            },
+            {
+              "type": "text",
+              "title": "RADD làm những gì?",
+              "body": "Bao gồm:",
+              "bullets": [
+                "Đặc tả và mô hình hóa requirement và design",
+                "Validate và verify thông tin",
+                "Xác định các phương án giải pháp đáp ứng business need",
+                "Ước tính giá trị tiềm năng của mỗi phương án"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "RADD lặp và tăng dần",
+              "body": "Bao phủ hoạt động incremental và iterative, từ ý tưởng ban đầu và khám phá nhu cầu đến khi chuyển nhu cầu thành một giải pháp được đề xuất."
+            },
+            {
+              "type": "text",
+              "title": "Solution Evaluation",
+              "body": "Các task để đánh giá hiệu suất và giá trị của một giải pháp đang được doanh nghiệp sử dụng."
+            },
+            {
+              "type": "text",
+              "title": "Solution Evaluation còn làm gì?",
+              "body": "Đề xuất loại bỏ rào cản hoặc ràng buộc đang ngăn giải pháp đạt hết giá trị."
+            },
+            {
+              "type": "warn",
+              "title": "Đừng nhầm",
+              "body": "Ước tính giá trị của các phương án giải pháp là RADD. Đánh giá giá trị của giải pháp đang dùng là Solution Evaluation."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "BA so sánh ba phương án giải pháp và ước tính giá trị tiềm năng của từng phương án. KA nào mô tả việc này?",
+              "options": [
+                "Solution Evaluation",
+                "Requirements Analysis and Design Definition",
+                "Requirements Life Cycle Management",
+                "Strategy Analysis"
+              ],
+              "correct_answer": "Requirements Analysis and Design Definition",
+              "prompt_en": "A BA compares three solution options and estimates the potential value of each. Which KA describes this?",
+              "options_en": [
+                "Solution Evaluation",
+                "Requirements Analysis and Design Definition",
+                "Requirements Life Cycle Management",
+                "Strategy Analysis"
+              ],
+              "explanation_en": "RADD includes identifying solution options and estimating the potential value of each.",
+              "explanation": "RADD gồm xác định các phương án giải pháp và ước tính giá trị tiềm năng của mỗi phương án."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Hệ thống mới đã chạy 6 tháng nhưng chưa đạt lợi ích kỳ vọng. BA tìm rào cản và đề xuất gỡ bỏ. KA nào phù hợp?",
+              "options": [
+                "Requirements Analysis and Design Definition",
+                "Solution Evaluation",
+                "Elicitation and Collaboration",
+                "Business Analysis Planning and Monitoring"
+              ],
+              "correct_answer": "Solution Evaluation",
+              "prompt_en": "A new system has run for 6 months but has not reached its expected benefits. The BA finds barriers and recommends removing them. Which KA fits?",
+              "options_en": [
+                "Requirements Analysis and Design Definition",
+                "Solution Evaluation",
+                "Elicitation and Collaboration",
+                "Business Analysis Planning and Monitoring"
+              ],
+              "explanation_en": "Solution Evaluation assesses a solution in use and recommends removing barriers that prevent full value.",
+              "explanation": "Solution Evaluation đánh giá giải pháp đang sử dụng và đề xuất loại bỏ rào cản ngăn đạt hết giá trị."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Việc mô hình hóa requirement và verify, validate thông tin thuộc KA nào?",
+              "options": [
+                "Elicitation and Collaboration",
+                "Requirements Life Cycle Management",
+                "Solution Evaluation",
+                "Requirements Analysis and Design Definition"
+              ],
+              "correct_answer": "Requirements Analysis and Design Definition",
+              "prompt_en": "Modelling requirements and verifying and validating information belong to which KA?",
+              "options_en": [
+                "Elicitation and Collaboration",
+                "Requirements Life Cycle Management",
+                "Solution Evaluation",
+                "Requirements Analysis and Design Definition"
+              ],
+              "explanation_en": "RADD covers specifying and modelling requirements and designs and validating and verifying information.",
+              "explanation": "RADD gồm đặc tả, mô hình hóa requirement và design, validate và verify thông tin."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phát biểu nào mô tả đúng tính chất các hoạt động trong RADD?",
+              "options": [
+                "Chỉ thực hiện một lần ở cuối dự án",
+                "Chỉ tập trung vào chiến lược doanh nghiệp",
+                "Chỉ thực hiện sau khi giải pháp được triển khai",
+                "Lặp và tăng dần, từ ý tưởng ban đầu đến giải pháp được đề xuất"
+              ],
+              "correct_answer": "Lặp và tăng dần, từ ý tưởng ban đầu đến giải pháp được đề xuất",
+              "prompt_en": "Which statement correctly describes the nature of RADD activities?",
+              "options_en": [
+                "Performed once at the end of the project",
+                "Focused only on enterprise strategy",
+                "Performed only after deployment",
+                "Incremental and iterative, from initial concept to recommended solution"
+              ],
+              "explanation_en": "RADD covers incremental and iterative activities from the initial concept through a recommended solution.",
+              "explanation": "RADD bao phủ hoạt động incremental và iterative từ ý tưởng ban đầu đến giải pháp được đề xuất."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "RADD cấu trúc và tổ chức các requirement được phát hiện từ đâu?",
+              "options": [
+                "Từ kết quả kiểm thử",
+                "Từ các hoạt động elicitation",
+                "Từ báo cáo tài chính",
+                "Từ hợp đồng nhà cung cấp"
+              ],
+              "correct_answer": "Từ các hoạt động elicitation",
+              "prompt_en": "RADD structures and organizes requirements discovered where?",
+              "options_en": [
+                "In test results",
+                "During elicitation activities",
+                "In financial reports",
+                "In vendor contracts"
+              ],
+              "explanation_en": "RADD structures and organizes requirements discovered during elicitation activities.",
+              "explanation": "RADD cấu trúc và tổ chức requirement discovered during elicitation activities."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_1_4_2_b4",
+          "node_title": "1.4.2 Knowledge Areas – Bài 4: Quan hệ giữa các knowledge area",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Hình 1.4.1",
+              "body": "Hình Relationships Between Knowledge Areas cho thấy quan hệ chung giữa 6 KA.",
+              "image": "fig_1_4_1.png"
+            },
+            {
+              "type": "text",
+              "title": "Vị trí trong hình",
+              "body": "Bố cục:",
+              "bullets": [
+                "Trên cùng: BA Planning and Monitoring",
+                "Giữa: Strategy Analysis và RADD",
+                "Dưới: Solution Evaluation",
+                "Hai bên: Elicitation and Collaboration (trái), RLCM (phải)"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Mũi tên hai chiều",
+              "body": "Các KA nối với nhau bằng mũi tên hai chiều. Thông tin chảy qua lại, không theo một đường thẳng."
+            },
+            {
+              "type": "text",
+              "title": "Planning and Monitoring ở trên",
+              "body": "Nối với Elicitation and Collaboration, RLCM, và cả Strategy Analysis và RADD."
+            },
+            {
+              "type": "tip",
+              "title": "Ý chính",
+              "body": "Các KA phụ thuộc lẫn nhau và có thể diễn ra đồng thời. Không có KA nào là “bước 1”."
+            },
+            {
+              "type": "warn",
+              "title": "Đừng nhầm",
+              "body": "Hình không phải sơ đồ quy trình tuần tự. Nó chỉ mô tả quan hệ chung."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "image": "fig_1_4_1.png",
+              "prompt": "Hình Relationships Between Knowledge Areas cho thấy điều gì?",
+              "options": [
+                "Quan hệ chung, hai chiều giữa các KA",
+                "Sơ đồ tổ chức của nhóm BA",
+                "Tiến độ dự án theo từng giai đoạn",
+                "Thứ tự bắt buộc thực hiện các KA"
+              ],
+              "correct_answer": "Quan hệ chung, hai chiều giữa các KA",
+              "prompt_en": "What does the Relationships Between Knowledge Areas figure show?",
+              "options_en": [
+                "A general, two-way relationship between the KAs",
+                "The BA team org chart",
+                "A project schedule by phase",
+                "A mandatory order for the KAs"
+              ],
+              "explanation_en": "Figure 1.4.1 shows a general relationship between KAs with two-way arrows, not a sequence.",
+              "explanation": "Hình 1.4.1 mô tả quan hệ chung giữa các KA với mũi tên hai chiều, không phải thứ tự."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Trong hình 1.4.1, KA nào nằm ở vị trí trên cùng và nối với các KA còn lại?",
+              "options": [
+                "Strategy Analysis",
+                "Requirements Life Cycle Management",
+                "Solution Evaluation",
+                "Business Analysis Planning and Monitoring"
+              ],
+              "correct_answer": "Business Analysis Planning and Monitoring",
+              "prompt_en": "In Figure 1.4.1, which KA sits at the top and connects to the others?",
+              "options_en": [
+                "Strategy Analysis",
+                "Requirements Life Cycle Management",
+                "Solution Evaluation",
+                "Business Analysis Planning and Monitoring"
+              ],
+              "explanation_en": "BA Planning and Monitoring is at the top, linked to Elicitation and Collaboration, RLCM, Strategy Analysis and RADD.",
+              "explanation": "BA Planning and Monitoring nằm trên cùng, nối với Elicitation and Collaboration, RLCM, Strategy Analysis và RADD."
+            },
+            {
+              "type": "multiple_choice",
+              "image": "fig_1_4_1.png",
+              "prompt": "Một BA mới cho rằng phải xong Strategy Analysis mới được bắt đầu Elicitation and Collaboration. Dựa vào hình 1.4.1, nhận xét nào đúng?",
+              "options": [
+                "Đúng, Strategy Analysis luôn là bước đầu",
+                "Sai, các KA liên hệ hai chiều và không theo trình tự cố định",
+                "Sai, phải bắt đầu bằng Solution Evaluation",
+                "Đúng, hình quy định thứ tự từ trên xuống dưới"
+              ],
+              "correct_answer": "Sai, các KA liên hệ hai chiều và không theo trình tự cố định",
+              "prompt_en": "A new BA believes Strategy Analysis must finish before Elicitation and Collaboration can start. Based on Figure 1.4.1, which comment is correct?",
+              "options_en": [
+                "Correct, Strategy Analysis is always first",
+                "Incorrect, KAs relate in both directions with no fixed order",
+                "Incorrect, they must start with Solution Evaluation",
+                "Correct, the figure sets a top-down order"
+              ],
+              "explanation_en": "The two-way arrows show KAs interacting back and forth. BABOK does not set an order between KAs.",
+              "explanation": "Mũi tên hai chiều cho thấy các KA tương tác qua lại. BABOK không quy định thứ tự giữa các KA."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Trong hình 1.4.1, KA nào nằm ở vị trí dưới cùng, giữa Strategy Analysis và RADD?",
+              "options": [
+                "Elicitation and Collaboration",
+                "Requirements Life Cycle Management",
+                "Business Analysis Planning and Monitoring",
+                "Solution Evaluation"
+              ],
+              "correct_answer": "Solution Evaluation",
+              "prompt_en": "In Figure 1.4.1, which KA sits at the bottom, between Strategy Analysis and RADD?",
+              "options_en": [
+                "Elicitation and Collaboration",
+                "Requirements Life Cycle Management",
+                "Business Analysis Planning and Monitoring",
+                "Solution Evaluation"
+              ],
+              "explanation_en": "Solution Evaluation is at the bottom, connected to Strategy Analysis and RADD.",
+              "explanation": "Solution Evaluation ở dưới cùng, nối với Strategy Analysis và RADD."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_1_4_3_b1",
+          "node_title": "1.4.3 Tasks – Bài 1: Task là gì và thứ tự thực hiện",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Task là gì?",
+              "body": "Một phần việc riêng biệt (discrete piece of work) trong BA, có thể làm chính thức hoặc không chính thức."
+            },
+            {
+              "type": "text",
+              "title": "Áp dụng phổ quát",
+              "body": "Định nghĩa của mỗi task áp dụng cho mọi nỗ lực BA, không phụ thuộc loại initiative."
+            },
+            {
+              "type": "warn",
+              "title": "Việc ngoài BABOK",
+              "body": "BA có thể làm thêm việc tổ chức giao, nhưng những việc đó không được xem là một phần của nghề BA."
+            },
+            {
+              "type": "text",
+              "title": "Cách thực hiện",
+              "body": "Task được nhóm vào KA. BA làm task từ mọi KA theo cách:",
+              "bullets": [
+                "Tuần tự (sequentially)",
+                "Lặp lại (iteratively)",
+                "Đồng thời (simultaneously)"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Không có thứ tự bắt buộc",
+              "body": "BABOK không quy định quy trình hay thứ tự. Task có thể làm theo bất kỳ thứ tự nào, miễn là đã có input cần thiết."
+            },
+            {
+              "type": "tip",
+              "title": "Bắt đầu từ đâu?",
+              "body": "Initiative có thể bắt đầu từ bất kỳ task nào. Hai ứng viên thường gặp:",
+              "bullets": [
+                "Analyze Current State",
+                "Measure Solution Performance"
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, điều kiện để bắt đầu một task là gì?",
+              "options": [
+                "Tất cả output trước đó đã ở trạng thái cuối",
+                "Sponsor đã phê duyệt kế hoạch BA",
+                "Đã có các input cần thiết cho task đó",
+                "Task trước đó trong cùng KA đã hoàn thành"
+              ],
+              "correct_answer": "Đã có các input cần thiết cho task đó",
+              "prompt_en": "According to BABOK, what is needed to start a task?",
+              "options_en": [
+                "All earlier outputs are in their final state",
+                "The sponsor has approved the BA plan",
+                "The necessary inputs to the task are present",
+                "The previous task in the same KA is complete"
+              ],
+              "explanation_en": "Tasks may be performed in any order, as long as the necessary inputs are present.",
+              "explanation": "Task có thể làm theo bất kỳ thứ tự nào, miễn là các input cần thiết đã có."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Một initiative cải tiến hệ thống đang chạy. Task nào được BABOK gợi ý là ứng viên có khả năng để BẮT ĐẦU?",
+              "options": [
+                "Approve Requirements",
+                "Define Change Strategy",
+                "Measure Solution Performance",
+                "Specify and Model Requirements"
+              ],
+              "correct_answer": "Measure Solution Performance",
+              "prompt_en": "An initiative is improving a system already in use. Which task does BABOK suggest as a likely candidate to START with?",
+              "options_en": [
+                "Approve Requirements",
+                "Define Change Strategy",
+                "Measure Solution Performance",
+                "Specify and Model Requirements"
+              ],
+              "explanation_en": "BABOK names two likely starting candidates: Analyze Current State or Measure Solution Performance.",
+              "explanation": "BABOK nêu hai ứng viên khả dĩ để bắt đầu: Analyze Current State hoặc Measure Solution Performance."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phát biểu nào đúng về thứ tự thực hiện task trong BABOK® Guide?",
+              "options": [
+                "Chỉ được làm đồng thời các task cùng KA",
+                "BABOK không quy định quy trình hay thứ tự thực hiện task",
+                "Phải hoàn thành từng KA trước khi sang KA khác",
+                "Task phải làm tuần tự theo số thứ tự trong sách"
+              ],
+              "correct_answer": "BABOK không quy định quy trình hay thứ tự thực hiện task",
+              "prompt_en": "Which statement about the order of tasks in the BABOK® Guide is correct?",
+              "options_en": [
+                "Only tasks in the same KA may run simultaneously",
+                "The guide does not prescribe a process or an order for tasks",
+                "Each KA must be completed before the next",
+                "Tasks must follow the numbering in the guide"
+              ],
+              "explanation_en": "The guide does not prescribe a process or order. Tasks may be done sequentially, iteratively or simultaneously.",
+              "explanation": "BABOK không quy định process hay order. Task có thể làm tuần tự, lặp lại hoặc đồng thời."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Quản lý giao cho BA việc đặt phòng họp và tổ chức tiệc cuối năm. Theo BABOK, những việc này là gì?",
+              "options": [
+                "Task thuộc KA Business Analysis Planning and Monitoring",
+                "Technique hỗ trợ cộng tác",
+                "Task thuộc KA Elicitation and Collaboration",
+                "Hoạt động bổ sung, không được xem là một phần của nghề BA"
+              ],
+              "correct_answer": "Hoạt động bổ sung, không được xem là một phần của nghề BA",
+              "prompt_en": "A manager asks the BA to book meeting rooms and organize the year-end party. According to BABOK, what are these?",
+              "options_en": [
+                "Tasks in BA Planning and Monitoring",
+                "Collaboration techniques",
+                "Tasks in Elicitation and Collaboration",
+                "Additional activities not considered part of the BA profession"
+              ],
+              "explanation_en": "A BA may perform other activities assigned by the organization, but these are not part of the BA profession.",
+              "explanation": "BA có thể làm thêm việc do tổ chức giao, nhưng những việc đó không thuộc nghề business analysis."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Định nghĩa của một task trong BABOK áp dụng như thế nào?",
+              "options": [
+                "Chỉ áp dụng cho dự án phần mềm",
+                "Áp dụng phổ quát, không phụ thuộc loại initiative",
+                "Tùy từng ngành mà định nghĩa khác nhau",
+                "Chỉ áp dụng cho initiative chiến lược"
+              ],
+              "correct_answer": "Áp dụng phổ quát, không phụ thuộc loại initiative",
+              "prompt_en": "How does the definition of a task in BABOK apply?",
+              "options_en": [
+                "Only to software projects",
+                "Universally, independent of the initiative type",
+                "Differently for each industry",
+                "Only to strategic initiatives"
+              ],
+              "explanation_en": "The definition of a task is universally applicable, independent of the initiative type.",
+              "explanation": "Định nghĩa task là universally applicable, independent of the initiative type."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_1_4_3_b2",
+          "node_title": "1.4.3 Tasks – Bài 2: Cấu trúc 8 phần, Purpose và Description",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Mỗi task có 8 phần",
+              "body": "Theo thứ tự:",
+              "bullets": [
+                "Purpose",
+                "Description",
+                "Inputs",
+                "Elements",
+                "Guidelines/Tools",
+                "Techniques",
+                "Stakeholders",
+                "Outputs"
+              ]
+            },
+            {
+              "type": "tip",
+              "title": "Mẹo nhớ thứ tự",
+              "body": "P-D-I-E-G-T-S-O. Mục đích, mô tả, đầu vào, yếu tố, hướng dẫn/công cụ, kỹ thuật, stakeholder, đầu ra."
+            },
+            {
+              "type": "text",
+              "title": ".1 Purpose",
+              "body": "Mô tả ngắn lý do BA làm task này và giá trị tạo ra khi làm task."
+            },
+            {
+              "type": "text",
+              "title": ".2 Description",
+              "body": "Giải thích chi tiết hơn: task là gì, vì sao làm và cần đạt được gì."
+            },
+            {
+              "type": "warn",
+              "title": "Đừng nhầm",
+              "body": "Purpose ngắn gọn: lý do và giá trị. Description chi tiết: là gì, vì sao, đạt gì."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Phần nào của một task mô tả ngắn lý do thực hiện task và giá trị tạo ra?",
+              "options": [
+                "Description",
+                "Elements",
+                "Purpose",
+                "Outputs"
+              ],
+              "correct_answer": "Purpose",
+              "prompt_en": "Which part of a task gives a short description of why it is performed and the value created?",
+              "options_en": [
+                "Description",
+                "Elements",
+                "Purpose",
+                "Outputs"
+              ],
+              "explanation_en": "The Purpose section briefly describes the reason for performing the task and the value created.",
+              "explanation": "Purpose mô tả ngắn lý do BA thực hiện task và giá trị tạo ra."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Thứ tự đúng của 8 phần trong cấu trúc task là gì?",
+              "options": [
+                "Description, Purpose, Inputs, Outputs, Elements, Techniques, Stakeholders, Guidelines/Tools",
+                "Purpose, Inputs, Description, Elements, Techniques, Guidelines/Tools, Outputs, Stakeholders",
+                "Purpose, Description, Elements, Inputs, Stakeholders, Techniques, Guidelines/Tools, Outputs",
+                "Purpose, Description, Inputs, Elements, Guidelines/Tools, Techniques, Stakeholders, Outputs"
+              ],
+              "correct_answer": "Purpose, Description, Inputs, Elements, Guidelines/Tools, Techniques, Stakeholders, Outputs",
+              "prompt_en": "What is the correct order of the eight parts of a task?",
+              "options_en": [
+                "Description, Purpose, Inputs, Outputs, Elements, Techniques, Stakeholders, Guidelines/Tools",
+                "Purpose, Inputs, Description, Elements, Techniques, Guidelines/Tools, Outputs, Stakeholders",
+                "Purpose, Description, Elements, Inputs, Stakeholders, Techniques, Guidelines/Tools, Outputs",
+                "Purpose, Description, Inputs, Elements, Guidelines/Tools, Techniques, Stakeholders, Outputs"
+              ],
+              "explanation_en": "The order is Purpose, Description, Inputs, Elements, Guidelines/Tools, Techniques, Stakeholders, Outputs.",
+              "explanation": "Thứ tự: Purpose, Description, Inputs, Elements, Guidelines/Tools, Techniques, Stakeholders, Outputs."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phần nào của task giải thích chi tiết task là gì, vì sao làm và cần đạt được gì?",
+              "options": [
+                "Elements",
+                "Guidelines/Tools",
+                "Purpose",
+                "Description"
+              ],
+              "correct_answer": "Description",
+              "prompt_en": "Which part of a task explains in detail what it is, why it is performed and what it should accomplish?",
+              "options_en": [
+                "Elements",
+                "Guidelines/Tools",
+                "Purpose",
+                "Description"
+              ],
+              "explanation_en": "The Description section explains in greater detail what the task is, why it is performed and what it should accomplish.",
+              "explanation": "Description giải thích chi tiết hơn: task là gì, vì sao thực hiện và cần đạt được gì."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phần nào KHÔNG thuộc cấu trúc chuẩn của một task trong BABOK?",
+              "options": [
+                "Guidelines/Tools",
+                "Effectiveness Measures",
+                "Stakeholders",
+                "Elements"
+              ],
+              "correct_answer": "Effectiveness Measures",
+              "prompt_en": "Which part is NOT in the standard structure of a BABOK task?",
+              "options_en": [
+                "Guidelines/Tools",
+                "Effectiveness Measures",
+                "Stakeholders",
+                "Elements"
+              ],
+              "explanation_en": "Effectiveness Measures belong to the Underlying Competency structure, not the task structure.",
+              "explanation": "Effectiveness Measures thuộc cấu trúc của Underlying Competency, không thuộc cấu trúc task."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_1_4_3_b3",
+          "node_title": "1.4.3 Tasks – Bài 3: Inputs",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": ".3 Inputs là gì?",
+              "body": "Thông tin được tiêu thụ hoặc biến đổi để tạo ra output. Là thông tin cần có để task bắt đầu."
+            },
+            {
+              "type": "text",
+              "title": "Input đến từ đâu?",
+              "body": "Có hai nguồn:",
+              "bullets": [
+                "Tạo ra ngoài phạm vi BA",
+                "Tạo ra bởi một task BA"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Nhãn (external)",
+              "body": "Input tạo ra ngoài nỗ lực BA được đánh dấu “(external)” trong danh sách input."
+            },
+            {
+              "type": "warn",
+              "title": "Input không cần hoàn chỉnh",
+              "body": "Có input không có nghĩa là sản phẩm đó đã xong hoặc ở trạng thái cuối. Chỉ cần đủ hoàn chỉnh để công việc tiếp theo bắt đầu."
+            },
+            {
+              "type": "text",
+              "title": "Nhiều phiên bản",
+              "body": "Một input có thể có bất kỳ số lượng instance nào trong vòng đời initiative."
+            },
+            {
+              "type": "text",
+              "title": "Sơ đồ input/output",
+              "body": "Phần Inputs có hình minh họa:",
+              "bullets": [
+                "Input và output của task",
+                "Các task khác dùng output đó",
+                "Guidelines và tools của task"
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Trong danh sách input của một task, nhãn “(external)” có nghĩa là gì?",
+              "options": [
+                "Input chưa được phê duyệt",
+                "Input chỉ dùng cho dự án thuê ngoài",
+                "Input do khách hàng bên ngoài cung cấp",
+                "Input được tạo ra ngoài nỗ lực business analysis"
+              ],
+              "correct_answer": "Input được tạo ra ngoài nỗ lực business analysis",
+              "prompt_en": "In a task's input list, what does the qualifier \"(external)\" mean?",
+              "options_en": [
+                "The input is not yet approved",
+                "The input is used only for outsourced projects",
+                "The input is supplied by an outside customer",
+                "The input is generated outside the business analysis efforts"
+              ],
+              "explanation_en": "Inputs generated outside the BA efforts are marked with the qualifier \"(external)\".",
+              "explanation": "Input tạo ra ngoài nỗ lực BA được đánh dấu bằng qualifier “(external)”."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Một BA chờ tài liệu business objectives được duyệt hoàn chỉnh rồi mới bắt đầu task tiếp theo dùng tài liệu đó. Theo BABOK, nhận xét nào đúng?",
+              "options": [
+                "Không cần input nào để bắt đầu task",
+                "Đúng, nếu không task sẽ không hợp lệ",
+                "Đúng, input phải ở trạng thái cuối",
+                "Không cần chờ, input chỉ cần đủ hoàn chỉnh để công việc tiếp theo bắt đầu"
+              ],
+              "correct_answer": "Không cần chờ, input chỉ cần đủ hoàn chỉnh để công việc tiếp theo bắt đầu",
+              "prompt_en": "A BA waits for the business objectives document to be fully approved before starting the next task that uses it. According to BABOK, which comment is correct?",
+              "options_en": [
+                "No inputs are needed to start a task",
+                "Correct, otherwise the task is invalid",
+                "Correct, inputs must be in their final state",
+                "No need to wait, the input only needs to be complete enough for work to begin"
+              ],
+              "explanation_en": "The presence of an input does not mean the deliverable is complete. It only needs to be sufficiently complete to allow successive work to begin.",
+              "explanation": "Có input không có nghĩa là sản phẩm đã hoàn chỉnh. Input chỉ cần sufficiently complete để công việc tiếp theo bắt đầu."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, input của task được định nghĩa là gì?",
+              "options": [
+                "Hướng dẫn về cách thực hiện task",
+                "Danh sách người tham gia task",
+                "Thông tin được tiêu thụ hoặc biến đổi để tạo ra output",
+                "Kết quả được tạo ra khi task hoàn thành"
+              ],
+              "correct_answer": "Thông tin được tiêu thụ hoặc biến đổi để tạo ra output",
+              "prompt_en": "According to BABOK, what is a task input?",
+              "options_en": [
+                "Guidance on how to perform the task",
+                "The list of people involved in the task",
+                "Information consumed or transformed to produce an output",
+                "The result produced when the task completes"
+              ],
+              "explanation_en": "Inputs are information consumed or transformed to produce an output.",
+              "explanation": "Inputs are information consumed or transformed to produce an output."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Trong vòng đời một initiative, một input có thể tồn tại bao nhiêu instance?",
+              "options": [
+                "Tối đa hai: bản nháp và bản cuối",
+                "Chỉ một",
+                "Bất kỳ số lượng nào",
+                "Bằng số knowledge area"
+              ],
+              "correct_answer": "Bất kỳ số lượng nào",
+              "prompt_en": "How many instances of an input may exist during an initiative's life cycle?",
+              "options_en": [
+                "At most two: draft and final",
+                "Only one",
+                "Any number",
+                "As many as there are knowledge areas"
+              ],
+              "explanation_en": "Any number of instances of an input may exist during the life cycle of an initiative.",
+              "explanation": "Any number of instances of an input may exist during the life cycle of an initiative."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Hình minh họa trong phần Inputs của một task KHÔNG thể hiện điều gì?",
+              "options": [
+                "Các task khác dùng output đó",
+                "Input và output của task",
+                "Guidelines và tools của task",
+                "Danh sách stakeholder phải phê duyệt task"
+              ],
+              "correct_answer": "Danh sách stakeholder phải phê duyệt task",
+              "prompt_en": "What does the visual in a task's Inputs section NOT show?",
+              "options_en": [
+                "Other tasks that use the outputs",
+                "The task's inputs and outputs",
+                "The task's guidelines and tools",
+                "The stakeholders who must approve the task"
+              ],
+              "explanation_en": "The visual shows inputs, outputs, other tasks using the outputs, and guidelines and tools. It does not list approving stakeholders.",
+              "explanation": "Hình gồm input, output, các task khác dùng output, và guidelines/tools. Không có danh sách stakeholder phê duyệt."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_1_4_3_b4",
+          "node_title": "1.4.3 Tasks – Bài 4: Elements, Guidelines and Tools, Techniques, Stakeholders",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": ".4 Elements",
+              "body": "Mô tả các khái niệm chính cần để hiểu cách thực hiện task."
+            },
+            {
+              "type": "warn",
+              "title": "Elements không bắt buộc",
+              "body": "Elements không bắt buộc khi làm task. Việc dùng chúng có thể tùy vào business analysis approach."
+            },
+            {
+              "type": "text",
+              "title": ".5 Guidelines and Tools",
+              "body": "Liệt kê nguồn lực cần để biến input thành output."
+            },
+            {
+              "type": "text",
+              "title": "Guideline vs Tool",
+              "body": "Phân biệt:",
+              "bullets": [
+                "Guideline: chỉ dẫn hoặc mô tả vì sao hay cách làm task",
+                "Tool: thứ được dùng để làm task"
+              ]
+            },
+            {
+              "type": "tip",
+              "title": "Ghi nhớ",
+              "body": "Guidelines và tools có thể là output của task khác."
+            },
+            {
+              "type": "text",
+              "title": ".6 Techniques",
+              "body": "Liệt kê các technique có thể dùng để thực hiện task."
+            },
+            {
+              "type": "text",
+              "title": ".7 Stakeholders",
+              "body": "Danh sách chung các stakeholder có khả năng tham gia hoặc bị ảnh hưởng bởi task."
+            },
+            {
+              "type": "warn",
+              "title": "Stakeholder không bắt buộc",
+              "body": "BABOK không bắt buộc phải có đủ các vai trò này trong mọi initiative."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Phát biểu nào đúng về phần Elements của một task?",
+              "options": [
+                "Elements là danh sách output của task",
+                "Phải thực hiện đủ mọi element thì task mới hoàn thành",
+                "Elements không bắt buộc và việc dùng có thể tùy vào business analysis approach",
+                "Elements chỉ áp dụng cho dự án agile"
+              ],
+              "correct_answer": "Elements không bắt buộc và việc dùng có thể tùy vào business analysis approach",
+              "prompt_en": "Which statement about a task's Elements is correct?",
+              "options_en": [
+                "They are the task's outputs",
+                "Every element must be performed to complete the task",
+                "They are not mandatory and their use may depend on the BA approach",
+                "They apply only to agile projects"
+              ],
+              "explanation_en": "Elements describe key concepts for performing the task. They are not mandatory and their use may depend on the approach.",
+              "explanation": "Elements mô tả khái niệm chính để hiểu cách làm task. Chúng không bắt buộc và tùy vào approach."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phần nào của task liệt kê nguồn lực cần để biến input thành output?",
+              "options": [
+                "Elements",
+                "Stakeholders",
+                "Guidelines and Tools",
+                "Techniques"
+              ],
+              "correct_answer": "Guidelines and Tools",
+              "prompt_en": "Which part of a task lists the resources required to transform inputs into outputs?",
+              "options_en": [
+                "Elements",
+                "Stakeholders",
+                "Guidelines and Tools",
+                "Techniques"
+              ],
+              "explanation_en": "Guidelines and Tools lists resources required to transform the input into an output.",
+              "explanation": "Guidelines and Tools liệt kê resources required to transform the input into an output."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, guideline khác tool ở điểm nào?",
+              "options": [
+                "Guideline do sponsor cung cấp; tool do BA tạo",
+                "Guideline chỉ dẫn vì sao hoặc cách làm task; tool là thứ được dùng để làm task",
+                "Guideline bắt buộc; tool không bắt buộc",
+                "Guideline là phần mềm; tool là tài liệu"
+              ],
+              "correct_answer": "Guideline chỉ dẫn vì sao hoặc cách làm task; tool là thứ được dùng để làm task",
+              "prompt_en": "According to BABOK, how does a guideline differ from a tool?",
+              "options_en": [
+                "A guideline comes from the sponsor; a tool is made by the BA",
+                "A guideline instructs on why or how to do a task; a tool is something used to do the task",
+                "A guideline is mandatory; a tool is optional",
+                "A guideline is software; a tool is a document"
+              ],
+              "explanation_en": "A guideline provides instructions or descriptions on why or how to undertake a task. A tool is something used to undertake a task.",
+              "explanation": "Guideline cung cấp chỉ dẫn hoặc mô tả về why hoặc how. Tool là something used to undertake a task."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Một initiative nhỏ không có vai trò Regulator dù task liệt kê vai trò này trong phần Stakeholders. BA nên hiểu thế nào?",
+              "options": [
+                "Chấp nhận được, vì BABOK không bắt buộc các vai trò đó phải có trong mọi initiative",
+                "Task không hợp lệ cho initiative này",
+                "Phải dừng task đến khi có Regulator",
+                "Phải tự đảm nhận vai trò Regulator"
+              ],
+              "correct_answer": "Chấp nhận được, vì BABOK không bắt buộc các vai trò đó phải có trong mọi initiative",
+              "prompt_en": "A small initiative has no Regulator, although the task's Stakeholders section lists that role. How should the BA view this?",
+              "options_en": [
+                "Acceptable, because BABOK does not mandate that these roles be filled",
+                "The task is invalid for this initiative",
+                "The task must stop until a Regulator is found",
+                "The BA must take the Regulator role"
+              ],
+              "explanation_en": "The Stakeholders section is a generic list. BABOK does not mandate that these roles be filled for any initiative.",
+              "explanation": "Stakeholders là danh sách chung. BABOK không mandate các vai trò này cho mọi initiative."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Output của task “Plan Business Analysis Approach” được task khác dùng làm hướng dẫn thực hiện. Điều này phù hợp với phát biểu nào?",
+              "options": [
+                "Chỉ input external mới làm guideline được",
+                "Guidelines và tools có thể bao gồm output của task khác",
+                "Guidelines chỉ đến từ bên ngoài tổ chức",
+                "Output không bao giờ được dùng lại"
+              ],
+              "correct_answer": "Guidelines và tools có thể bao gồm output của task khác",
+              "prompt_en": "The output of the task Plan Business Analysis Approach is used by another task as guidance. Which statement does this match?",
+              "options_en": [
+                "Only external inputs can be guidelines",
+                "Guidelines and tools can include outputs of other tasks",
+                "Guidelines only come from outside the organization",
+                "Outputs are never reused"
+              ],
+              "explanation_en": "Guidelines and tools can include outputs of other tasks.",
+              "explanation": "Guidelines and tools can include outputs of other tasks."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phần Techniques của một task chứa gì?",
+              "options": [
+                "Các bước thực hiện theo thứ tự",
+                "Danh sách technique có thể dùng để thực hiện task",
+                "Danh sách công cụ phần mềm khuyến nghị",
+                "Danh sách technique bắt buộc phải dùng"
+              ],
+              "correct_answer": "Danh sách technique có thể dùng để thực hiện task",
+              "prompt_en": "What does a task's Techniques section contain?",
+              "options_en": [
+                "Ordered steps to follow",
+                "The techniques that can be used to perform the task",
+                "Recommended software tools",
+                "The techniques that must be used"
+              ],
+              "explanation_en": "The Techniques section lists the techniques that can be used to perform the task.",
+              "explanation": "Techniques section lists the techniques that can be used to perform the task. Không bắt buộc dùng hết."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_1_4_3_b5",
+          "node_title": "1.4.3 Tasks – Bài 5: Outputs",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": ".8 Outputs là gì?",
+              "body": "Kết quả tạo ra khi thực hiện task."
+            },
+            {
+              "type": "text",
+              "title": "Output thay đổi thế nào?",
+              "body": "Output được tạo mới, biến đổi hoặc thay đổi trạng thái khi task hoàn thành thành công."
+            },
+            {
+              "type": "text",
+              "title": "Quy mô output",
+              "body": "Output có thể là một deliverable, hoặc một phần của deliverable lớn hơn."
+            },
+            {
+              "type": "text",
+              "title": "Hình thức output phụ thuộc",
+              "body": "Vào:",
+              "bullets": [
+                "Loại initiative đang làm",
+                "Tiêu chuẩn tổ chức áp dụng",
+                "Đánh giá của BA về cách đáp ứng nhu cầu thông tin của stakeholder chính"
+              ]
+            },
+            {
+              "type": "warn",
+              "title": "Output không cần ở trạng thái cuối",
+              "body": "Một lần thực hiện task có thể xong khi output chưa ở trạng thái cuối."
+            },
+            {
+              "type": "tip",
+              "title": "Không phải chờ",
+              "body": "Task dùng một output không cần chờ output đó hoàn chỉnh mới bắt đầu."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Phát biểu nào đúng về output của task trong BABOK?",
+              "options": [
+                "Output có thể là một deliverable hoặc một phần của deliverable lớn hơn",
+                "Output chỉ được tạo khi kết thúc dự án",
+                "Output luôn có cùng một mẫu cố định",
+                "Output luôn là một tài liệu hoàn chỉnh"
+              ],
+              "correct_answer": "Output có thể là một deliverable hoặc một phần của deliverable lớn hơn",
+              "prompt_en": "Which statement about task outputs in BABOK is correct?",
+              "options_en": [
+                "An output may be a deliverable or part of a larger deliverable",
+                "Outputs are only created at project end",
+                "Outputs always follow one fixed template",
+                "An output is always a complete document"
+              ],
+              "explanation_en": "An output may be a deliverable or part of a larger deliverable. Its form is flexible.",
+              "explanation": "Output có thể là deliverable hoặc một phần của deliverable lớn hơn. Hình thức của nó linh hoạt."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Yếu tố nào KHÔNG được BABOK nêu là yếu tố quyết định hình thức của output?",
+              "options": [
+                "Tiêu chuẩn tổ chức áp dụng",
+                "Đánh giá của BA về nhu cầu thông tin của stakeholder chính",
+                "Loại initiative đang thực hiện",
+                "Sở thích của đội phát triển phần mềm"
+              ],
+              "correct_answer": "Sở thích của đội phát triển phần mềm",
+              "prompt_en": "Which factor is NOT named by BABOK as determining the form of an output?",
+              "options_en": [
+                "Standards adopted by the organization",
+                "The BA's judgment of key stakeholders' information needs",
+                "The type of initiative underway",
+                "The development team's preferences"
+              ],
+              "explanation_en": "The form depends on the type of initiative, organizational standards, and the BA's best judgment. Developer preferences are not named.",
+              "explanation": "Hình thức output phụ thuộc loại initiative, tiêu chuẩn tổ chức và đánh giá tốt nhất của BA. Sở thích đội phát triển không được nêu."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task B dùng output của task A. Output đó mới ở dạng nháp. Theo BABOK, task B có thể bắt đầu không?",
+              "options": [
+                "Có, task dùng output không cần chờ output hoàn chỉnh",
+                "Không, phải chờ output ở trạng thái cuối",
+                "Chỉ khi hai task cùng một KA",
+                "Chỉ khi sponsor đồng ý bằng văn bản"
+              ],
+              "correct_answer": "Có, task dùng output không cần chờ output hoàn chỉnh",
+              "prompt_en": "Task B uses an output of task A. That output is still a draft. According to BABOK, can task B begin?",
+              "options_en": [
+                "Yes, tasks that use an output need not wait for its completion",
+                "No, the output must be in its final state",
+                "Only if both tasks are in the same KA",
+                "Only with the sponsor's written approval"
+              ],
+              "explanation_en": "Tasks that use a specific output do not necessarily have to wait for its completion to begin.",
+              "explanation": "Task dùng một output không nhất thiết phải chờ output đó hoàn chỉnh mới bắt đầu."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, output thay đổi như thế nào khi task hoàn thành thành công?",
+              "options": [
+                "Được tạo mới, biến đổi hoặc thay đổi trạng thái",
+                "Luôn bị xóa và thay bằng output mới",
+                "Luôn được chuyển sang trạng thái phê duyệt",
+                "Không thay đổi gì"
+              ],
+              "correct_answer": "Được tạo mới, biến đổi hoặc thay đổi trạng thái",
+              "prompt_en": "According to BABOK, what happens to outputs when a task is completed successfully?",
+              "options_en": [
+                "They are created, transformed, or changed in state",
+                "They are always deleted and replaced",
+                "They always move to an approved state",
+                "Nothing changes"
+              ],
+              "explanation_en": "Outputs are created, transformed, or changed in state as a result of the successful completion of a task.",
+              "explanation": "Outputs are created, transformed, or changed in state as a result of the successful completion of a task."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_1_4_4",
+          "node_title": "1.4.4 Underlying Competencies",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Underlying competencies là gì?",
+              "body": "Kiến thức, kỹ năng, hành vi, đặc điểm và phẩm chất cá nhân giúp thực hiện thành công vai trò BA."
+            },
+            {
+              "type": "warn",
+              "title": "Không riêng của BA",
+              "body": "Các năng lực này không phải chỉ có ở nghề BA."
+            },
+            {
+              "type": "text",
+              "title": "Vì sao quan trọng?",
+              "body": "Làm tốt task và technique thường phụ thuộc vào mức thành thạo một hoặc nhiều underlying competency."
+            },
+            {
+              "type": "text",
+              "title": "Cấu trúc 3 phần",
+              "body": "Mỗi competency gồm:",
+              "bullets": [
+                "Purpose",
+                "Definition",
+                "Effectiveness Measures"
+              ]
+            },
+            {
+              "type": "text",
+              "title": ".1 Purpose",
+              "body": "Mô tả vì sao BA có năng lực này là có lợi."
+            },
+            {
+              "type": "text",
+              "title": ".2 Definition",
+              "body": "Mô tả kỹ năng và chuyên môn liên quan khi áp dụng năng lực này."
+            },
+            {
+              "type": "text",
+              "title": ".3 Effectiveness Measures",
+              "body": "Mô tả cách xác định một người có đang thể hiện kỹ năng của năng lực này hay không."
+            },
+            {
+              "type": "tip",
+              "title": "Mẹo nhớ",
+              "body": "Vì sao có lợi → Gồm kỹ năng gì → Đo bằng cách nào."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Phần nào của một underlying competency mô tả cách xác định một người có đang thể hiện năng lực đó hay không?",
+              "options": [
+                "Usage Considerations",
+                "Purpose",
+                "Definition",
+                "Effectiveness Measures"
+              ],
+              "correct_answer": "Effectiveness Measures",
+              "prompt_en": "Which part of an underlying competency describes how to determine whether a person is demonstrating it?",
+              "options_en": [
+                "Usage Considerations",
+                "Purpose",
+                "Definition",
+                "Effectiveness Measures"
+              ],
+              "explanation_en": "Effectiveness Measures describe how to determine whether a person is demonstrating skills in the competency.",
+              "explanation": "Effectiveness Measures mô tả cách xác định một người có đang thể hiện kỹ năng của năng lực đó."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phát biểu nào đúng về underlying competencies?",
+              "options": [
+                "Chúng chỉ có ở nghề BA",
+                "Chúng là danh sách task bắt buộc",
+                "Chúng thay thế cho technique",
+                "Chúng không phải chỉ riêng nghề BA, nhưng làm tốt task thường phụ thuộc vào chúng"
+              ],
+              "correct_answer": "Chúng không phải chỉ riêng nghề BA, nhưng làm tốt task thường phụ thuộc vào chúng",
+              "prompt_en": "Which statement about underlying competencies is correct?",
+              "options_en": [
+                "They exist only in the BA profession",
+                "They are a list of mandatory tasks",
+                "They replace techniques",
+                "They are not unique to BA, yet successful task execution often depends on them"
+              ],
+              "explanation_en": "Underlying competencies are not unique to BA, but successful execution of tasks and techniques often depends on them.",
+              "explanation": "Underlying competencies không unique to BA. Tuy nhiên, làm tốt task và technique thường phụ thuộc vào chúng."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Cấu trúc chuẩn của một underlying competency gồm những phần nào?",
+              "options": [
+                "Change Scope, Business Analysis Scope, Impact on Knowledge Areas",
+                "Purpose, Definition, Effectiveness Measures",
+                "Purpose, Description, Elements, Usage Considerations",
+                "Purpose, Description, Inputs, Outputs"
+              ],
+              "correct_answer": "Purpose, Definition, Effectiveness Measures",
+              "prompt_en": "What is the standard structure of an underlying competency?",
+              "options_en": [
+                "Change Scope, Business Analysis Scope, Impact on Knowledge Areas",
+                "Purpose, Definition, Effectiveness Measures",
+                "Purpose, Description, Elements, Usage Considerations",
+                "Purpose, Description, Inputs, Outputs"
+              ],
+              "explanation_en": "An underlying competency has three parts: Purpose, Definition, Effectiveness Measures.",
+              "explanation": "Underlying competency có 3 phần: Purpose, Definition, Effectiveness Measures."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Một BA nắm vững mọi technique nhưng giao tiếp kém nên workshop thường thất bại. Điều này minh họa ý nào của BABOK?",
+              "options": [
+                "Workshop không phải technique của BABOK",
+                "Technique quan trọng hơn mọi kỹ năng khác",
+                "Làm tốt task và technique thường phụ thuộc vào underlying competencies",
+                "Giao tiếp chỉ là việc của project manager"
+              ],
+              "correct_answer": "Làm tốt task và technique thường phụ thuộc vào underlying competencies",
+              "prompt_en": "A BA knows every technique but communicates poorly, so workshops often fail. Which BABOK idea does this illustrate?",
+              "options_en": [
+                "Workshops are not a BABOK technique",
+                "Techniques matter more than any other skill",
+                "Successful tasks and techniques often depend on underlying competencies",
+                "Communication is only the project manager's job"
+              ],
+              "explanation_en": "BABOK states that successful execution of tasks and techniques is often dependent on proficiency in underlying competencies.",
+              "explanation": "BABOK nêu việc thực hiện thành công task và technique thường phụ thuộc vào thành thạo underlying competencies."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phần Definition của một underlying competency mô tả điều gì?",
+              "options": [
+                "Lý do năng lực đó có lợi cho BA",
+                "Cách đo mức thể hiện năng lực",
+                "Các task dùng năng lực đó",
+                "Kỹ năng và chuyên môn liên quan khi áp dụng năng lực đó"
+              ],
+              "correct_answer": "Kỹ năng và chuyên môn liên quan khi áp dụng năng lực đó",
+              "prompt_en": "What does the Definition section of an underlying competency describe?",
+              "options_en": [
+                "Why the competency benefits a BA",
+                "How to measure the competency",
+                "The tasks that use the competency",
+                "The skills and expertise involved in applying the competency"
+              ],
+              "explanation_en": "The Definition section describes the skills and expertise involved in applying the competency.",
+              "explanation": "Definition mô tả skills and expertise involved in the application of the competency."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_1_4_5",
+          "node_title": "1.4.5 Techniques",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Technique là gì?",
+              "body": "Cung cấp thêm thông tin về những cách có thể thực hiện một task."
+            },
+            {
+              "type": "warn",
+              "title": "Danh sách chưa đầy đủ",
+              "body": "Danh sách technique trong BABOK không đầy đủ (not exhaustive)."
+            },
+            {
+              "type": "text",
+              "title": "Dùng linh hoạt",
+              "body": "Nhiều technique có thể dùng thay thế nhau hoặc kết hợp với nhau để hoàn thành một task."
+            },
+            {
+              "type": "tip",
+              "title": "BA được khuyến khích sáng tạo",
+              "body": "BA được khuyến khích chỉnh sửa technique có sẵn hoặc tạo technique mới cho phù hợp tình huống và mục tiêu task."
+            },
+            {
+              "type": "text",
+              "title": "Cấu trúc 4 phần",
+              "body": "Mỗi technique gồm:",
+              "bullets": [
+                "Purpose",
+                "Description",
+                "Elements",
+                "Usage Considerations"
+              ]
+            },
+            {
+              "type": "text",
+              "title": ".1 Purpose",
+              "body": "Technique dùng để làm gì và trong hoàn cảnh nào thường phù hợp nhất."
+            },
+            {
+              "type": "text",
+              "title": ".2 Description",
+              "body": "Technique là gì và dùng như thế nào."
+            },
+            {
+              "type": "text",
+              "title": ".3 Elements",
+              "body": "Các khái niệm chính cần để hiểu cách dùng technique."
+            },
+            {
+              "type": "text",
+              "title": ".4 Usage Considerations",
+              "body": "Các điều kiện khiến technique hiệu quả hơn hoặc kém hiệu quả hơn."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "BA nhận thấy không technique nào trong BABOK phù hợp hoàn toàn với tình huống của mình. Theo BABOK, BA nên làm gì?",
+              "options": [
+                "Bỏ qua task đó",
+                "Chỉ được dùng đúng technique trong BABOK",
+                "Chỉnh sửa technique có sẵn hoặc tạo technique mới phù hợp",
+                "Chờ IIBA cập nhật phiên bản mới"
+              ],
+              "correct_answer": "Chỉnh sửa technique có sẵn hoặc tạo technique mới phù hợp",
+              "prompt_en": "A BA finds no BABOK technique fits their situation exactly. According to BABOK, what should they do?",
+              "options_en": [
+                "Skip the task",
+                "Use only the exact techniques in BABOK",
+                "Modify existing techniques or engineer new ones to suit the situation",
+                "Wait for IIBA to publish a new version"
+              ],
+              "explanation_en": "BAs are encouraged to modify existing techniques or engineer new ones to best suit their situation.",
+              "explanation": "BABOK khuyến khích BA chỉnh sửa technique có sẵn hoặc tạo technique mới cho phù hợp tình huống."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phần nào của technique mô tả các điều kiện khiến technique hiệu quả hơn hoặc kém hiệu quả hơn?",
+              "options": [
+                "Elements",
+                "Purpose",
+                "Usage Considerations",
+                "Effectiveness Measures"
+              ],
+              "correct_answer": "Usage Considerations",
+              "prompt_en": "Which part of a technique describes the conditions under which it may be more or less effective?",
+              "options_en": [
+                "Elements",
+                "Purpose",
+                "Usage Considerations",
+                "Effectiveness Measures"
+              ],
+              "explanation_en": "Usage Considerations describe the conditions under which the technique may be more or less effective.",
+              "explanation": "Usage Considerations mô tả các điều kiện mà technique có thể hiệu quả hơn hoặc kém hơn."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Cấu trúc chuẩn của một technique trong BABOK gồm những phần nào?",
+              "options": [
+                "Purpose, Description, Elements, Usage Considerations",
+                "Purpose, Definition, Effectiveness Measures",
+                "Purpose, Description, Inputs, Elements, Outputs",
+                "Change Scope, Methodologies, Underlying Competencies"
+              ],
+              "correct_answer": "Purpose, Description, Elements, Usage Considerations",
+              "prompt_en": "What is the standard structure of a technique in BABOK?",
+              "options_en": [
+                "Purpose, Description, Elements, Usage Considerations",
+                "Purpose, Definition, Effectiveness Measures",
+                "Purpose, Description, Inputs, Elements, Outputs",
+                "Change Scope, Methodologies, Underlying Competencies"
+              ],
+              "explanation_en": "A technique has four parts: Purpose, Description, Elements, Usage Considerations.",
+              "explanation": "Technique có 4 phần: Purpose, Description, Elements, Usage Considerations."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phát biểu nào đúng về danh sách technique trong BABOK® Guide?",
+              "options": [
+                "Technique phải dùng theo thứ tự trong sách",
+                "Danh sách không đầy đủ, và technique có thể dùng thay thế hoặc kết hợp",
+                "Danh sách đầy đủ, mọi technique BA đều có trong sách",
+                "Mỗi task chỉ được dùng một technique"
+              ],
+              "correct_answer": "Danh sách không đầy đủ, và technique có thể dùng thay thế hoặc kết hợp",
+              "prompt_en": "Which statement about the list of techniques in the BABOK® Guide is correct?",
+              "options_en": [
+                "Techniques must be used in the order listed",
+                "It is not exhaustive, and techniques may be used alternatively or together",
+                "It is complete and contains every BA technique",
+                "Each task may use only one technique"
+              ],
+              "explanation_en": "The list is not exhaustive. Techniques may be applied alternatively or in conjunction to accomplish a task.",
+              "explanation": "Danh sách technique not exhaustive. Có thể dùng thay thế hoặc kết hợp nhiều technique cho một task."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phần Purpose của một technique mô tả điều gì?",
+              "options": [
+                "Danh sách task bắt buộc dùng technique",
+                "Technique dùng để làm gì và hoàn cảnh nào phù hợp nhất",
+                "Cách đo mức thành thạo technique",
+                "Các khái niệm chính để dùng technique"
+              ],
+              "correct_answer": "Technique dùng để làm gì và hoàn cảnh nào phù hợp nhất",
+              "prompt_en": "What does the Purpose section of a technique describe?",
+              "options_en": [
+                "Tasks that must use it",
+                "What the technique is used for and when it is most likely applicable",
+                "How to measure proficiency in it",
+                "Key concepts needed to use it"
+              ],
+              "explanation_en": "The Purpose section describes what the technique is used for and the circumstances under which it is most likely applicable.",
+              "explanation": "Purpose mô tả technique dùng để làm gì và trong hoàn cảnh nào có khả năng phù hợp nhất."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_1_4_6_b1",
+          "node_title": "1.4.6 Perspectives – Bài 1: Perspective là gì",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Perspective dùng để làm gì?",
+              "body": "Tạo trọng tâm cho task và technique theo bối cảnh riêng của initiative."
+            },
+            {
+              "type": "text",
+              "title": "Phổ biến",
+              "body": "Hầu hết initiative có khả năng dùng một hoặc nhiều perspective."
+            },
+            {
+              "type": "text",
+              "title": "5 perspective trong BABOK",
+              "body": "Gồm:",
+              "bullets": [
+                "Agile",
+                "Business Intelligence",
+                "Information Technology",
+                "Business Architecture",
+                "Business Process Management"
+              ]
+            },
+            {
+              "type": "warn",
+              "title": "Không đầy đủ",
+              "body": "5 perspective này không đại diện cho mọi góc nhìn BA. Chúng là các góc nhìn phổ biến tại thời điểm viết sách."
+            },
+            {
+              "type": "text",
+              "title": "Không loại trừ nhau",
+              "body": "Perspective không mutually exclusive. Một initiative có thể dùng nhiều perspective."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Phát biểu nào đúng về các perspective trong BABOK® Guide?",
+              "options": [
+                "Chúng không loại trừ nhau; một initiative có thể dùng nhiều perspective",
+                "Chúng thay thế knowledge area trong initiative cụ thể",
+                "Chúng bao phủ mọi góc nhìn BA có thể có",
+                "Mỗi initiative chỉ được chọn đúng một perspective"
+              ],
+              "correct_answer": "Chúng không loại trừ nhau; một initiative có thể dùng nhiều perspective",
+              "prompt_en": "Which statement about perspectives in the BABOK® Guide is correct?",
+              "options_en": [
+                "They are not mutually exclusive; an initiative may use several",
+                "They replace knowledge areas in a given initiative",
+                "They cover every possible BA view",
+                "Each initiative must choose exactly one"
+              ],
+              "explanation_en": "Perspectives are not mutually exclusive; a given initiative might employ more than one.",
+              "explanation": "Perspectives are not mutually exclusive. Một initiative có thể dùng hơn một perspective."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Vai trò chính của perspective trong công việc BA là gì?",
+              "options": [
+                "Xác định chức danh của BA",
+                "Thay thế technique bằng phương pháp riêng",
+                "Tạo trọng tâm cho task và technique theo bối cảnh của initiative",
+                "Quy định thứ tự thực hiện task"
+              ],
+              "correct_answer": "Tạo trọng tâm cho task và technique theo bối cảnh của initiative",
+              "prompt_en": "What is the main role of a perspective in BA work?",
+              "options_en": [
+                "To define the BA's job title",
+                "To replace techniques with its own methods",
+                "To provide focus to tasks and techniques for the initiative's context",
+                "To set the order of tasks"
+              ],
+              "explanation_en": "Perspectives provide focus to tasks and techniques specific to the context of the initiative.",
+              "explanation": "Perspectives provide focus to tasks and techniques specific to the context of the initiative."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Vì sao BABOK chỉ mô tả 5 perspective?",
+              "options": [
+                "Vì chỉ có 5 cách làm BA",
+                "Vì IIBA chỉ công nhận 5 ngành",
+                "Vì mỗi knowledge area gắn với một perspective",
+                "Đó là các góc nhìn phổ biến tại thời điểm viết sách, không phải toàn bộ"
+              ],
+              "correct_answer": "Đó là các góc nhìn phổ biến tại thời điểm viết sách, không phải toàn bộ",
+              "prompt_en": "Why does BABOK describe only five perspectives?",
+              "options_en": [
+                "There are only five ways to do BA",
+                "IIBA recognizes only five industries",
+                "Each knowledge area maps to one perspective",
+                "They are some of the more common views at the time of writing, not all of them"
+              ],
+              "explanation_en": "The perspectives represent some of the more common views of business analysis at the time of writing.",
+              "explanation": "Các perspective là some of the more common views of BA at the time of writing, không đại diện mọi góc nhìn."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Một dự án chuyển đổi số tái thiết kế quy trình và thay hệ thống CNTT. Perspective nào có thể áp dụng?",
+              "options": [
+                "Không perspective nào vì dự án quá rộng",
+                "Chỉ Information Technology",
+                "Chỉ Business Process Management",
+                "Business Process Management và Information Technology cùng lúc"
+              ],
+              "correct_answer": "Business Process Management và Information Technology cùng lúc",
+              "prompt_en": "A digital transformation redesigns processes and replaces IT systems. Which perspectives may apply?",
+              "options_en": [
+                "None, because the scope is too broad",
+                "Information Technology only",
+                "Business Process Management only",
+                "Business Process Management and Information Technology together"
+              ],
+              "explanation_en": "Perspectives are not mutually exclusive. An initiative may use several that fit its context.",
+              "explanation": "Perspective không loại trừ nhau. Initiative có thể dùng nhiều perspective phù hợp với bối cảnh."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_1_4_6_b2",
+          "node_title": "1.4.6 Perspectives – Bài 2: Cấu trúc 5 phần",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Cấu trúc 5 phần",
+              "body": "Mỗi perspective gồm:",
+              "bullets": [
+                "Change Scope",
+                "Business Analysis Scope",
+                "Methodologies, Approaches, and Techniques",
+                "Underlying Competencies",
+                "Impact on Knowledge Areas"
+              ]
+            },
+            {
+              "type": "text",
+              "title": ".1 Change Scope (1)",
+              "body": "Thay đổi bao trùm những phần nào của doanh nghiệp, và ảnh hưởng tới mục tiêu và vận hành ở mức nào."
+            },
+            {
+              "type": "text",
+              "title": ".1 Change Scope (2)",
+              "body": "Còn xác định:",
+              "bullets": [
+                "Loại vấn đề được giải quyết",
+                "Bản chất giải pháp cần tìm",
+                "Cách bàn giao giải pháp và đo giá trị"
+              ]
+            },
+            {
+              "type": "text",
+              "title": ".2 Business Analysis Scope",
+              "body": "Mô tả:",
+              "bullets": [
+                "Stakeholder chính, gồm loại sponsor thường gặp",
+                "Stakeholder mục tiêu",
+                "Vai trò của BA trong initiative",
+                "Kết quả kỳ vọng từ công việc BA"
+              ]
+            },
+            {
+              "type": "text",
+              "title": ".3 Methodologies, Approaches, and Techniques",
+              "body": "Riêng cho từng perspective. Methodology và approach là cách chuyên biệt để làm BA."
+            },
+            {
+              "type": "warn",
+              "title": "Technique ở đây khác chương Techniques",
+              "body": "Chỉ gồm technique KHÔNG có trong chương Techniques nhưng đặc biệt liên quan tới perspective đó."
+            },
+            {
+              "type": "tip",
+              "title": "Hai ngoại lệ",
+              "body": "Tên mục thay đổi theo perspective:",
+              "bullets": [
+                "Business Architecture: liệt kê reference models thay cho methodologies/approaches",
+                "Business Process Management: liệt kê frameworks thay cho approaches"
+              ]
+            },
+            {
+              "type": "text",
+              "title": ".4 Underlying Competencies",
+              "body": "Các năng lực nổi bật nhất trong perspective."
+            },
+            {
+              "type": "text",
+              "title": ".5 Impact on Knowledge Areas",
+              "body": "Cách KA được áp dụng hoặc điều chỉnh, và cách hoạt động trong perspective ánh xạ tới task trong BABOK."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Phần nào của perspective mô tả stakeholder chính, loại sponsor thường gặp và vai trò của BA?",
+              "options": [
+                "Business Analysis Scope",
+                "Underlying Competencies",
+                "Change Scope",
+                "Impact on Knowledge Areas"
+              ],
+              "correct_answer": "Business Analysis Scope",
+              "prompt_en": "Which part of a perspective describes key stakeholders, likely sponsors and the BA's role?",
+              "options_en": [
+                "Business Analysis Scope",
+                "Underlying Competencies",
+                "Change Scope",
+                "Impact on Knowledge Areas"
+              ],
+              "explanation_en": "Business Analysis Scope describes key stakeholders, sponsor profiles, target stakeholders, the BA's role and expected outcomes.",
+              "explanation": "Business Analysis Scope mô tả stakeholder chính, profile sponsor, stakeholder mục tiêu, vai trò BA và kết quả kỳ vọng."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Trong perspective Business Architecture, mục Methodologies, Approaches, and Techniques liệt kê gì thay cho methodologies hay approaches?",
+              "options": [
+                "Knowledge areas",
+                "Frameworks",
+                "Reference models",
+                "Underlying competencies"
+              ],
+              "correct_answer": "Reference models",
+              "prompt_en": "In the Business Architecture perspective, what is listed instead of methodologies or approaches?",
+              "options_en": [
+                "Knowledge areas",
+                "Frameworks",
+                "Reference models",
+                "Underlying competencies"
+              ],
+              "explanation_en": "Business Architecture lists reference models. Business Process Management lists frameworks.",
+              "explanation": "Business Architecture liệt kê reference models. Business Process Management liệt kê frameworks."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Các technique trong mục Methodologies, Approaches, and Techniques của một perspective có đặc điểm gì?",
+              "options": [
+                "Là bản sao các technique trong chương Techniques",
+                "Bắt buộc dùng trong mọi initiative",
+                "Không có trong chương Techniques nhưng đặc biệt liên quan tới perspective",
+                "Chỉ dùng cho Agile"
+              ],
+              "correct_answer": "Không có trong chương Techniques nhưng đặc biệt liên quan tới perspective",
+              "prompt_en": "What is special about the techniques in a perspective's Methodologies, Approaches, and Techniques section?",
+              "options_en": [
+                "They duplicate the Techniques chapter",
+                "They are mandatory for every initiative",
+                "They are not in the Techniques chapter but are especially relevant to the perspective",
+                "They are only for Agile"
+              ],
+              "explanation_en": "This section includes techniques not in the Techniques chapter but especially relevant to the perspective.",
+              "explanation": "Mục này chỉ gồm technique không có trong chương Techniques nhưng đặc biệt phù hợp perspective."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "BA muốn biết trong perspective Agile, task của BABOK được điều chỉnh và ánh xạ như thế nào. Nên đọc phần nào?",
+              "options": [
+                "Change Scope",
+                "Impact on Knowledge Areas",
+                "Business Analysis Scope",
+                "Underlying Competencies"
+              ],
+              "correct_answer": "Impact on Knowledge Areas",
+              "prompt_en": "A BA wants to know how BABOK tasks are adjusted and mapped in the Agile perspective. Which section should they read?",
+              "options_en": [
+                "Change Scope",
+                "Impact on Knowledge Areas",
+                "Business Analysis Scope",
+                "Underlying Competencies"
+              ],
+              "explanation_en": "Impact on Knowledge Areas describes how KAs are applied or modified and maps perspective activities to BABOK tasks.",
+              "explanation": "Impact on Knowledge Areas mô tả KA được áp dụng hoặc điều chỉnh thế nào và ánh xạ hoạt động tới task BABOK."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phần Change Scope của perspective KHÔNG mô tả điều gì?",
+              "options": [
+                "Loại vấn đề được giải quyết",
+                "Phần nào của doanh nghiệp mà thay đổi bao trùm",
+                "Năng lực nổi bật của BA trong perspective",
+                "Cách bàn giao giải pháp và đo giá trị"
+              ],
+              "correct_answer": "Năng lực nổi bật của BA trong perspective",
+              "prompt_en": "What does a perspective's Change Scope section NOT describe?",
+              "options_en": [
+                "The type of problems solved",
+                "Which parts of the enterprise the change covers",
+                "The most prevalent BA competencies in the perspective",
+                "How solutions are delivered and their value measured"
+              ],
+              "explanation_en": "Change Scope covers the extent of change, impact, problem types, solution nature, delivery and value measurement. Prevalent competencies belong to Underlying Competencies.",
+              "explanation": "Change Scope mô tả phạm vi thay đổi, mức ảnh hưởng, loại vấn đề, bản chất giải pháp, cách bàn giao và đo giá trị. Năng lực nổi bật thuộc phần Underlying Competencies."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Trong perspective Business Process Management, mục thứ ba liệt kê gì thay cho approaches?",
+              "options": [
+                "Reference models",
+                "Usage considerations",
+                "Effectiveness measures",
+                "Frameworks"
+              ],
+              "correct_answer": "Frameworks",
+              "prompt_en": "In the Business Process Management perspective, what does the third section list instead of approaches?",
+              "options_en": [
+                "Reference models",
+                "Usage considerations",
+                "Effectiveness measures",
+                "Frameworks"
+              ],
+              "explanation_en": "In Business Process Management, frameworks are listed instead of approaches.",
+              "explanation": "Business Process Management liệt kê frameworks thay cho approaches."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "BABOK® Guide",
+      "def": "A Guide to the Business Analysis Body of Knowledge: chuẩn mực được công nhận toàn cầu cho thực hành business analysis.",
+      "cmd": "Mục 1",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Business Analysis",
+      "def": "Thực hành tạo điều kiện cho thay đổi trong doanh nghiệp bằng cách xác định nhu cầu và đề xuất giải pháp mang lại giá trị cho stakeholder.",
+      "cmd": "Mục 1.2",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Business Analyst",
+      "def": "Bất kỳ ai thực hiện các task BA mô tả trong BABOK® Guide, bất kể chức danh hay vai trò.",
+      "cmd": "Mục 1.3",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Initiative",
+      "def": "Một nỗ lực thay đổi trong doanh nghiệp, có thể ở cấp strategic, tactical hoặc operational.",
+      "cmd": "Mục 1.2",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Current State",
+      "def": "Trạng thái hiện tại của doanh nghiệp, cần hiểu trước khi đề xuất thay đổi.",
+      "cmd": "Mục 1.2",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Future State",
+      "def": "Trạng thái mong muốn trong tương lai sau khi thay đổi.",
+      "cmd": "Mục 1.2",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Stakeholder",
+      "def": "Người hoặc nhóm tham gia hoặc bị ảnh hưởng bởi thay đổi; giải pháp phải mang lại giá trị cho họ.",
+      "cmd": "Mục 1.2, 1.4.3",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Knowledge Area (KA)",
+      "def": "Lĩnh vực chuyên môn BA cụ thể, gồm nhiều task liên quan về logic nhưng không theo trình tự.",
+      "cmd": "Mục 1.4.2",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Business Analysis Planning and Monitoring",
+      "def": "KA tổ chức và điều phối nỗ lực của BA và stakeholder; output làm input và hướng dẫn cho task khác.",
+      "cmd": "Mục 1.4.2",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Elicitation and Collaboration",
+      "def": "KA chuẩn bị, thực hiện elicitation, xác nhận kết quả và cộng tác liên tục với stakeholder.",
+      "cmd": "Mục 1.4.2",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Requirements Life Cycle Management (RLCM)",
+      "def": "KA quản lý và duy trì requirement và design từ khi hình thành đến khi loại bỏ, gồm cả quản lý thay đổi.",
+      "cmd": "Mục 1.4.2",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Strategy Analysis",
+      "def": "KA xác định business need, giúp doanh nghiệp giải quyết nhu cầu đó và gắn chiến lược thay đổi với chiến lược các cấp.",
+      "cmd": "Mục 1.4.2",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Requirements Analysis and Design Definition (RADD)",
+      "def": "KA cấu trúc, đặc tả, mô hình hóa, verify, validate requirement; xác định phương án giải pháp và ước tính giá trị.",
+      "cmd": "Mục 1.4.2",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Solution Evaluation",
+      "def": "KA đánh giá hiệu suất và giá trị của giải pháp đang dùng, đề xuất gỡ rào cản để đạt hết giá trị.",
+      "cmd": "Mục 1.4.2",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Business Need",
+      "def": "Nhu cầu có tầm quan trọng chiến lược hoặc chiến thuật, được xác định trong Strategy Analysis.",
+      "cmd": "Mục 1.4.2",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Task",
+      "def": "Phần việc riêng biệt trong BA, làm chính thức hoặc không chính thức, áp dụng cho mọi loại initiative.",
+      "cmd": "Mục 1.4.3",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Input",
+      "def": "Thông tin được tiêu thụ hoặc biến đổi để tạo output; chỉ cần đủ hoàn chỉnh để bắt đầu công việc.",
+      "cmd": "Mục 1.4.3",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "(external)",
+      "def": "Nhãn đánh dấu input được tạo ra ngoài nỗ lực business analysis.",
+      "cmd": "Mục 1.4.3",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Element",
+      "def": "Khái niệm chính cần để hiểu cách làm task hoặc dùng technique; không bắt buộc.",
+      "cmd": "Mục 1.4.3, 1.4.5",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Guideline",
+      "def": "Chỉ dẫn hoặc mô tả vì sao hay cách thực hiện một task.",
+      "cmd": "Mục 1.4.3",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Tool",
+      "def": "Thứ được dùng để thực hiện một task.",
+      "cmd": "Mục 1.4.3",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Output",
+      "def": "Kết quả được tạo, biến đổi hoặc đổi trạng thái khi task hoàn thành; có thể là deliverable hoặc một phần của nó.",
+      "cmd": "Mục 1.4.3",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Deliverable",
+      "def": "Sản phẩm bàn giao; một output có thể là deliverable hoặc một phần của deliverable lớn hơn.",
+      "cmd": "Mục 1.4.3",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Underlying Competencies",
+      "def": "Kiến thức, kỹ năng, hành vi, đặc điểm, phẩm chất cá nhân giúp làm tốt vai trò BA. Cấu trúc: Purpose, Definition, Effectiveness Measures.",
+      "cmd": "Mục 1.4.4",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Effectiveness Measures",
+      "def": "Phần của underlying competency mô tả cách xác định một người có đang thể hiện năng lực đó.",
+      "cmd": "Mục 1.4.4",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Technique",
+      "def": "Cách thức để thực hiện task. Danh sách trong BABOK không đầy đủ. Cấu trúc: Purpose, Description, Elements, Usage Considerations.",
+      "cmd": "Mục 1.4.5",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Usage Considerations",
+      "def": "Phần của technique mô tả điều kiện khiến technique hiệu quả hơn hoặc kém hơn.",
+      "cmd": "Mục 1.4.5",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Perspective",
+      "def": "Lăng kính tạo trọng tâm cho task và technique theo bối cảnh initiative; không loại trừ nhau.",
+      "cmd": "Mục 1.2, 1.4.6",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Change Scope",
+      "def": "Phần của perspective: thay đổi bao trùm phần nào của doanh nghiệp, loại vấn đề, bản chất giải pháp, cách bàn giao và đo giá trị.",
+      "cmd": "Mục 1.4.6",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Business Analysis Scope",
+      "def": "Phần của perspective: stakeholder chính, sponsor, stakeholder mục tiêu, vai trò BA và kết quả kỳ vọng.",
+      "cmd": "Mục 1.4.6",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Impact on Knowledge Areas",
+      "def": "Phần của perspective: cách KA được áp dụng hoặc điều chỉnh, và ánh xạ hoạt động tới task BABOK.",
+      "cmd": "Mục 1.4.6",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Reference Model",
+      "def": "Được liệt kê thay cho methodologies/approaches trong perspective Business Architecture.",
+      "cmd": "Mục 1.4.6",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Framework",
+      "def": "Được liệt kê thay cho approaches trong perspective Business Process Management.",
+      "cmd": "Mục 1.4.6",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "BACCM™",
+      "def": "Business Analysis Core Concept Model: mô hình khái niệm cốt lõi, phần đầu của chương Key Concepts.",
+      "cmd": "Mục 1.4.1",
+      "tag": "BABOK Ch1"
+    },
+    {
+      "term": "Requirements Classification Schema",
+      "def": "Phần của chương Key Concepts về cách phân loại requirement.",
+      "cmd": "Mục 1.4.1",
+      "tag": "BABOK Ch1"
+    }
+  ]
+}

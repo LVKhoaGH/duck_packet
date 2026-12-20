@@ -43,9 +43,19 @@ class ImageStore {
     await b.put(_key(course, name), bytes);
   }
 
+  /// Tìm trong khóa [course]; không thấy thì tìm cùng tên ở khóa khác (tên ảnh thường đã duy nhất).
   static Future<Uint8List?> get(String course, String name) async {
     final b = await _open();
-    final v = await b.get(_key(course, name));
+    var v = await b.get(_key(course, name));
+    if (v == null) {
+      final tail = '|${imageBase(name).toLowerCase()}';
+      for (final k in b.keys) {
+        if ('$k'.endsWith(tail)) {
+          v = await b.get(k);
+          break;
+        }
+      }
+    }
     if (v is Uint8List) return v;
     if (v is List) return Uint8List.fromList(List<int>.from(v));
     return null;
@@ -176,7 +186,7 @@ class _CourseImageState extends ConsumerState<CourseImage> {
         final b = s.data;
         if (b != null) return _frame(() => _mem(b, src), src);
         if (id == 'encor' || id == 'ccba') return _frame(() => _asset(id, src), src);
-        return _missing('Image not found: $src\nImport it together with the course file (or inside the .zip).');
+        return _missing('Image not found: $src (course: $id)\nImport the .zip (JSON + images) again, or the image files together with the JSON.');
       },
     );
   }

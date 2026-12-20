@@ -1,0 +1,3738 @@
+{
+  "course_id": "babok_v3_ch02",
+  "course_title": "BABOK® Guide v3 - Chương 2: Business Analysis Key Concepts",
+  "chapters": [
+    {
+      "chapter_id": "babok_ch02",
+      "chapter_title": "Chương 2: Business Analysis Key Concepts (Khái niệm cốt lõi)",
+      "nodes": [
+        {
+          "node_id": "babok_2_0",
+          "node_title": "2. Business Analysis Key Concepts – Tổng quan chương",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Chương Key Concepts",
+              "body": "Là nền tảng cho mọi nội dung, khái niệm và ý tưởng khác trong BABOK. Giúp BA hiểu các ý tưởng trung tâm để dùng sách trong công việc hằng ngày."
+            },
+            {
+              "type": "text",
+              "title": "2.1 BACCM™",
+              "body": "Định nghĩa khung khái niệm cho nghề business analysis."
+            },
+            {
+              "type": "text",
+              "title": "2.2 Key Terms",
+              "body": "Định nghĩa các khái niệm thiết yếu, được nhấn mạnh vì quan trọng với BABOK."
+            },
+            {
+              "type": "text",
+              "title": "2.3 Requirements Classification Schema",
+              "body": "Xác định các cấp hoặc loại requirement, giúp BA và stakeholder phân loại requirement."
+            },
+            {
+              "type": "text",
+              "title": "2.4 Stakeholders",
+              "body": "Định nghĩa vai trò và đặc điểm của cá nhân, nhóm tham gia hoặc bị ảnh hưởng bởi hoạt động BA trong một change."
+            },
+            {
+              "type": "text",
+              "title": "2.5 Requirements and Designs",
+              "body": "Mô tả sự khác biệt và tầm quan trọng của requirement và design đối với business analysis."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Phần nào của chương Key Concepts giúp BA và stakeholder phân loại requirement theo cấp hoặc loại?",
+              "options": [
+                "Requirements Classification Schema",
+                "Key Terms",
+                "Stakeholders",
+                "BACCM™"
+              ],
+              "correct_answer": "Requirements Classification Schema",
+              "prompt_en": "Which part of the Key Concepts chapter helps BAs and stakeholders categorize requirements by level or type?",
+              "options_en": [
+                "Requirements Classification Schema",
+                "Key Terms",
+                "Stakeholders",
+                "BACCM™"
+              ],
+              "explanation_en": "The Requirements Classification Schema identifies levels or types of requirements to help categorize them.",
+              "explanation": "Requirements Classification Schema xác định các cấp hoặc loại requirement để hỗ trợ phân loại."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phần nào định nghĩa vai trò và đặc điểm của cá nhân, nhóm tham gia hoặc bị ảnh hưởng bởi hoạt động BA?",
+              "options": [
+                "Key Terms",
+                "Requirements and Designs",
+                "Stakeholders",
+                "BACCM™"
+              ],
+              "correct_answer": "Stakeholders",
+              "prompt_en": "Which part defines the roles and characteristics of individuals or groups participating in or affected by BA activities?",
+              "options_en": [
+                "Key Terms",
+                "Requirements and Designs",
+                "Stakeholders",
+                "BACCM™"
+              ],
+              "explanation_en": "The Stakeholders section defines roles and characteristics of those participating in or affected by BA activities.",
+              "explanation": "Phần Stakeholders định nghĩa vai trò và đặc điểm của người tham gia hoặc bị ảnh hưởng."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Vai trò của chương Business Analysis Key Concepts trong BABOK là gì?",
+              "options": [
+                "Liệt kê các kỹ thuật BA",
+                "Mô tả chi tiết từng task",
+                "Là nền tảng cho mọi nội dung, khái niệm và ý tưởng khác trong sách",
+                "Mô tả các perspective theo ngành"
+              ],
+              "correct_answer": "Là nền tảng cho mọi nội dung, khái niệm và ý tưởng khác trong sách",
+              "prompt_en": "What role does the Business Analysis Key Concepts chapter play in BABOK?",
+              "options_en": [
+                "It lists BA techniques",
+                "It details each task",
+                "It is the foundation for all other content, concepts and ideas in the guide",
+                "It describes industry perspectives"
+              ],
+              "explanation_en": "The Key Concepts chapter provides a foundation for all other content, concepts and ideas in the guide.",
+              "explanation": "Chương Key Concepts cung cấp nền tảng cho mọi nội dung, khái niệm và ý tưởng khác trong BABOK."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phần nào mô tả sự khác biệt và tầm quan trọng của requirement và design?",
+              "options": [
+                "Key Terms",
+                "Requirements and Designs",
+                "Requirements Classification Schema",
+                "Stakeholders"
+              ],
+              "correct_answer": "Requirements and Designs",
+              "prompt_en": "Which part describes the distinction between, and importance of, requirements and designs?",
+              "options_en": [
+                "Key Terms",
+                "Requirements and Designs",
+                "Requirements Classification Schema",
+                "Stakeholders"
+              ],
+              "explanation_en": "Requirements and Designs describes the distinction between and importance of requirements and designs.",
+              "explanation": "Requirements and Designs mô tả sự khác biệt giữa requirement và design và tầm quan trọng của chúng với BA."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_1_b1",
+          "node_title": "2.1 The Business Analysis Core Concept Model™ – Bài 1: BACCM là gì",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "BACCM™ là gì?",
+              "body": "Business Analysis Core Concept Model: khung khái niệm (conceptual framework) cho nghề business analysis."
+            },
+            {
+              "type": "text",
+              "title": "Áp dụng cho mọi BA",
+              "body": "BACCM mô tả BA là gì và có ý nghĩa gì, bất kể:",
+              "bullets": [
+                "Perspective",
+                "Ngành (industry)",
+                "Phương pháp (methodology)",
+                "Cấp bậc trong tổ chức"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "6 core concept",
+              "body": "BACCM gồm 6 khái niệm cốt lõi:",
+              "bullets": [
+                "Change",
+                "Need",
+                "Solution",
+                "Stakeholder",
+                "Value",
+                "Context"
+              ]
+            },
+            {
+              "type": "tip",
+              "title": "Mẹo nhớ",
+              "body": "C-N-S-S-V-C: Change, Need, Solution, Stakeholder, Value, Context."
+            },
+            {
+              "type": "text",
+              "title": "Ngôn ngữ chung",
+              "body": "6 thuật ngữ có cùng ý nghĩa với mọi BA, giúp họ trao đổi về BA bằng thuật ngữ chung."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "BACCM™ là gì?",
+              "options": [
+                "Quy trình từng bước để thực hiện business analysis",
+                "Mô hình đánh giá năng lực của BA",
+                "Khung khái niệm cho nghề business analysis",
+                "Mẫu tài liệu requirement chuẩn"
+              ],
+              "correct_answer": "Khung khái niệm cho nghề business analysis",
+              "prompt_en": "What is the BACCM™?",
+              "options_en": [
+                "A step-by-step process for doing business analysis",
+                "A model for assessing BA competency",
+                "A conceptual framework for the business analysis profession",
+                "A standard requirements document template"
+              ],
+              "explanation_en": "The BACCM is a conceptual framework for business analysis, not a process or template.",
+              "explanation": "BACCM là conceptual framework cho business analysis, không phải quy trình hay mẫu tài liệu."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Khái niệm nào KHÔNG thuộc 6 core concept của BACCM?",
+              "options": [
+                "Context",
+                "Requirement",
+                "Value",
+                "Stakeholder"
+              ],
+              "correct_answer": "Requirement",
+              "prompt_en": "Which is NOT one of the six BACCM core concepts?",
+              "options_en": [
+                "Context",
+                "Requirement",
+                "Value",
+                "Stakeholder"
+              ],
+              "explanation_en": "The six core concepts are Change, Need, Solution, Stakeholder, Value and Context. Requirement is not one of them.",
+              "explanation": "6 core concept: Change, Need, Solution, Stakeholder, Value, Context. Requirement không nằm trong danh sách này."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Một BA làm trong ngân hàng theo Agile và một BA làm trong bệnh viện theo waterfall. BACCM áp dụng cho ai?",
+              "options": [
+                "Cả hai, vì BACCM áp dụng bất kể perspective, ngành, phương pháp hay cấp bậc",
+                "Chỉ BA trong ngành tài chính",
+                "Chỉ BA theo Agile",
+                "Chỉ BA cấp cao"
+              ],
+              "correct_answer": "Cả hai, vì BACCM áp dụng bất kể perspective, ngành, phương pháp hay cấp bậc",
+              "prompt_en": "One BA works in a bank using Agile; another in a hospital using waterfall. Who does the BACCM apply to?",
+              "options_en": [
+                "Both, since it applies regardless of perspective, industry, methodology or level",
+                "Only BAs in finance",
+                "Only the Agile BA",
+                "Only senior BAs"
+              ],
+              "explanation_en": "The BACCM applies regardless of perspective, industry, methodology, or level in the organization.",
+              "explanation": "BACCM mô tả BA bất kể perspective, industry, methodology hay level in the organization."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Lợi ích chính của việc 6 core concept có cùng ý nghĩa với mọi BA là gì?",
+              "options": [
+                "Giúp BA trao đổi về business analysis bằng thuật ngữ chung",
+                "Giúp loại bỏ nhu cầu về stakeholder",
+                "Giúp BA không cần lập kế hoạch",
+                "Giúp BA bỏ qua bước elicitation"
+              ],
+              "correct_answer": "Giúp BA trao đổi về business analysis bằng thuật ngữ chung",
+              "prompt_en": "What is the main benefit of the six core concepts having a common meaning to all BAs?",
+              "options_en": [
+                "BAs can discuss business analysis using common terminology",
+                "It removes the need for stakeholders",
+                "BAs no longer need to plan",
+                "BAs can skip elicitation"
+              ],
+              "explanation_en": "The six terms with common meaning help BAs discuss business analysis and its relationships with common terminology.",
+              "explanation": "6 thuật ngữ có common meaning giúp BA thảo luận về BA và các mối quan hệ của nó bằng thuật ngữ chung."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_1_b2",
+          "node_title": "2.1 The Business Analysis Core Concept Model™ – Bài 2: Đặc điểm và cách dùng BACCM",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Các concept ngang nhau",
+              "body": "Mọi core concept đều bằng nhau và cần thiết. Không concept nào quan trọng hơn concept nào."
+            },
+            {
+              "type": "text",
+              "title": "Định nghĩa lẫn nhau",
+              "body": "Mỗi concept được định nghĩa bởi 5 concept còn lại. Chỉ hiểu đầy đủ một concept khi đã hiểu tất cả."
+            },
+            {
+              "type": "text",
+              "title": "Vì sao quan trọng?",
+              "body": "Các concept giúp hiểu loại thông tin được elicit, phân tích hoặc quản lý trong các task BA."
+            },
+            {
+              "type": "text",
+              "title": "BACCM dùng để (1)",
+              "body": "Dùng để:",
+              "bullets": [
+                "Mô tả nghề và lĩnh vực business analysis",
+                "Trao đổi về BA bằng thuật ngữ chung",
+                "Đánh giá quan hệ giữa các khái niệm chính"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "BACCM dùng để (2)",
+              "body": "Và:",
+              "bullets": [
+                "Làm BA tốt hơn bằng cách đánh giá tổng thể quan hệ giữa 6 concept",
+                "Đánh giá tác động của concept và quan hệ ở bất kỳ thời điểm nào, để tạo nền tảng và hướng đi tiếp"
+              ]
+            },
+            {
+              "type": "warn",
+              "title": "Đừng nhầm",
+              "body": "Value không quan trọng hơn các concept khác. Câu nào nói một concept “quan trọng nhất” là sai."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Phát biểu nào đúng về 6 core concept trong BACCM?",
+              "options": [
+                "Value là concept quan trọng nhất",
+                "Mỗi concept có thể hiểu đầy đủ một cách độc lập",
+                "Change luôn là concept khởi đầu",
+                "Chúng ngang nhau, cần thiết, và mỗi concept được định nghĩa bởi 5 concept còn lại"
+              ],
+              "correct_answer": "Chúng ngang nhau, cần thiết, và mỗi concept được định nghĩa bởi 5 concept còn lại",
+              "prompt_en": "Which statement about the six BACCM core concepts is correct?",
+              "options_en": [
+                "Value is the most important",
+                "Each can be fully understood on its own",
+                "Change is always the starting concept",
+                "They are equal, necessary, and each is defined by the other five"
+              ],
+              "explanation_en": "All concepts are equal and necessary. Each is defined by the other five; none holds greater importance.",
+              "explanation": "Tất cả concept equal and necessary. Mỗi concept được định nghĩa bởi 5 concept còn lại; không concept nào quan trọng hơn."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Một trưởng nhóm nói: “Chỉ cần tập trung vào Value, các concept khác là phụ.” Theo BABOK, nhận xét nào đúng?",
+              "options": [
+                "Sai, không concept nào quan trọng hơn concept nào",
+                "Sai, vì Need mới là concept quan trọng nhất",
+                "Đúng, vì Value là mục tiêu cuối cùng",
+                "Đúng, nếu initiative là strategic"
+              ],
+              "correct_answer": "Sai, không concept nào quan trọng hơn concept nào",
+              "prompt_en": "A team lead says, \"Just focus on Value; the other concepts are secondary.\" According to BABOK, which comment is correct?",
+              "options_en": [
+                "Incorrect, no concept is more important than any other",
+                "Incorrect, Need is the most important concept",
+                "Correct, because value is the end goal",
+                "Correct, if the initiative is strategic"
+              ],
+              "explanation_en": "No single concept holds greater importance or significance over any other concept.",
+              "explanation": "No single concept holds greater importance or significance over any other concept."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Cách dùng nào KHÔNG phải là cách dùng BACCM được BABOK nêu?",
+              "options": [
+                "Trao đổi về BA bằng thuật ngữ chung",
+                "Ước tính chi phí và tiến độ dự án",
+                "Mô tả nghề và lĩnh vực business analysis",
+                "Đánh giá tác động của các concept ở bất kỳ thời điểm nào"
+              ],
+              "correct_answer": "Ước tính chi phí và tiến độ dự án",
+              "prompt_en": "Which is NOT a use of the BACCM named by BABOK?",
+              "options_en": [
+                "Communicating about BA with common terminology",
+                "Estimating project cost and schedule",
+                "Describing the profession and domain of BA",
+                "Evaluating the impact of concepts at any point"
+              ],
+              "explanation_en": "The BACCM is used to describe the profession, communicate, evaluate relationships, perform better BA and evaluate impact. Cost estimation is not listed.",
+              "explanation": "BACCM dùng để mô tả nghề, trao đổi bằng thuật ngữ chung, đánh giá quan hệ, làm BA tốt hơn và đánh giá tác động. Ước tính chi phí không có trong danh sách."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, làm sao để BA làm business analysis tốt hơn với BACCM?",
+              "options": [
+                "Chỉ dùng BACCM ở cuối dự án",
+                "Đánh giá tổng thể quan hệ giữa 6 concept",
+                "Bỏ qua các concept không liên quan đến phần mềm",
+                "Tập trung sâu vào một concept tại một thời điểm"
+              ],
+              "correct_answer": "Đánh giá tổng thể quan hệ giữa 6 concept",
+              "prompt_en": "According to BABOK, how does the BACCM help a BA perform better business analysis?",
+              "options_en": [
+                "By using it only at project end",
+                "By holistically evaluating the relationships among the six concepts",
+                "By ignoring concepts unrelated to software",
+                "By focusing on one concept at a time"
+              ],
+              "explanation_en": "Perform better business analysis by holistically evaluating the relationships among the six concepts.",
+              "explanation": "Perform better business analysis by holistically evaluating the relationships among these six concepts."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Các core concept giúp BA hiểu điều gì trong các task?",
+              "options": [
+                "Cơ cấu tổ chức của doanh nghiệp",
+                "Danh sách technique bắt buộc",
+                "Thứ tự bắt buộc thực hiện task",
+                "Loại thông tin được elicit, phân tích hoặc quản lý"
+              ],
+              "correct_answer": "Loại thông tin được elicit, phân tích hoặc quản lý",
+              "prompt_en": "What do the core concepts help a BA understand within tasks?",
+              "options_en": [
+                "The enterprise's org structure",
+                "The list of mandatory techniques",
+                "The mandatory order of tasks",
+                "The type of information elicited, analyzed, or managed"
+              ],
+              "explanation_en": "The concepts are instrumental to understanding the type of information elicited, analyzed, or managed in BA tasks.",
+              "explanation": "Các concept instrumental to understanding the type of information elicited, analyzed, or managed in BA tasks."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_1_b3",
+          "node_title": "2.1 The Business Analysis Core Concept Model™ – Bài 3: Change, Need, Solution",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Change",
+              "body": "Hành động chuyển đổi để đáp ứng một need."
+            },
+            {
+              "type": "text",
+              "title": "Change nhằm cải thiện",
+              "body": "Change giúp cải thiện hiệu suất doanh nghiệp. Cải thiện này có chủ đích và được kiểm soát qua hoạt động BA."
+            },
+            {
+              "type": "text",
+              "title": "Need",
+              "body": "Một vấn đề (problem) hoặc cơ hội (opportunity) cần được giải quyết."
+            },
+            {
+              "type": "text",
+              "title": "Need và Change tác động hai chiều",
+              "body": "Quan hệ:",
+              "bullets": [
+                "Need gây ra change: thúc đẩy stakeholder hành động",
+                "Change cũng gây ra need: làm giảm hoặc tăng giá trị của giải pháp hiện có"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Solution",
+              "body": "Cách cụ thể để đáp ứng một hoặc nhiều need trong một context."
+            },
+            {
+              "type": "text",
+              "title": "Solution đáp ứng need bằng cách",
+              "body": "Hai cách:",
+              "bullets": [
+                "Giải quyết vấn đề stakeholder đang gặp",
+                "Giúp stakeholder tận dụng một cơ hội"
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BACCM, Change được định nghĩa là gì?",
+              "options": [
+                "Một vấn đề hoặc cơ hội cần giải quyết",
+                "Cách cụ thể để đáp ứng need",
+                "Giá trị của một thứ với stakeholder",
+                "Hành động chuyển đổi để đáp ứng một need"
+              ],
+              "correct_answer": "Hành động chuyển đổi để đáp ứng một need",
+              "prompt_en": "In the BACCM, how is Change defined?",
+              "options_en": [
+                "A problem or opportunity to be addressed",
+                "A specific way of satisfying a need",
+                "The worth of something to a stakeholder",
+                "The act of transformation in response to a need"
+              ],
+              "explanation_en": "Change is the act of transformation in response to a need.",
+              "explanation": "Change là the act of transformation in response to a need."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Đối thủ ra mắt app di động khiến website hiện tại của công ty kém hấp dẫn hơn. Theo BACCM, đây là ví dụ cho điều gì?",
+              "options": [
+                "Solution không liên quan đến context",
+                "Stakeholder không bị ảnh hưởng bởi change",
+                "Change có thể gây ra need do làm giảm giá trị của giải pháp hiện có",
+                "Need luôn xuất hiện trước change"
+              ],
+              "correct_answer": "Change có thể gây ra need do làm giảm giá trị của giải pháp hiện có",
+              "prompt_en": "A competitor launches a mobile app, making the company's website less attractive. In BACCM terms, what does this illustrate?",
+              "options_en": [
+                "Solutions are unrelated to context",
+                "Stakeholders are unaffected by change",
+                "A change can cause a need by eroding the value of an existing solution",
+                "Needs always come before changes"
+              ],
+              "explanation_en": "Changes can also cause needs by eroding or enhancing the value delivered by existing solutions.",
+              "explanation": "Changes can also cause needs by eroding or enhancing the value delivered by existing solutions."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BACCM, Need là gì?",
+              "options": [
+                "Một rủi ro của dự án",
+                "Một tính năng của phần mềm",
+                "Một vấn đề hoặc cơ hội cần được giải quyết",
+                "Một yêu cầu đã được duyệt"
+              ],
+              "correct_answer": "Một vấn đề hoặc cơ hội cần được giải quyết",
+              "prompt_en": "According to the BACCM, what is a Need?",
+              "options_en": [
+                "A project risk",
+                "A software feature",
+                "A problem or opportunity to be addressed",
+                "An approved requirement"
+              ],
+              "explanation_en": "A need is a problem or opportunity to be addressed.",
+              "explanation": "Need là a problem or opportunity to be addressed."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Solution trong BACCM đáp ứng need bằng những cách nào?",
+              "options": [
+                "Chỉ bằng cách giảm chi phí",
+                "Chỉ bằng cách cài đặt phần mềm mới",
+                "Giải quyết vấn đề của stakeholder hoặc giúp họ tận dụng cơ hội",
+                "Bằng cách thay thế stakeholder"
+              ],
+              "correct_answer": "Giải quyết vấn đề của stakeholder hoặc giúp họ tận dụng cơ hội",
+              "prompt_en": "How does a Solution satisfy a need in the BACCM?",
+              "options_en": [
+                "Only by reducing cost",
+                "Only by installing new software",
+                "By resolving a stakeholder problem or enabling them to take advantage of an opportunity",
+                "By replacing stakeholders"
+              ],
+              "explanation_en": "A solution satisfies a need by resolving a problem or enabling stakeholders to take advantage of an opportunity.",
+              "explanation": "Solution satisfies a need by resolving a problem or enabling stakeholders to take advantage of an opportunity."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phát biểu nào đúng về sự cải thiện do Change tạo ra?",
+              "options": [
+                "Chỉ xảy ra sau khi dự án kết thúc",
+                "Ngẫu nhiên và không thể kiểm soát",
+                "Có chủ đích và được kiểm soát qua hoạt động BA",
+                "Chỉ do project manager kiểm soát"
+              ],
+              "correct_answer": "Có chủ đích và được kiểm soát qua hoạt động BA",
+              "prompt_en": "Which statement about the improvements created by Change is correct?",
+              "options_en": [
+                "They only occur after project closure",
+                "They are random and uncontrollable",
+                "They are deliberate and controlled through BA activities",
+                "They are controlled only by the project manager"
+              ],
+              "explanation_en": "These improvements are deliberate and controlled through business analysis activities.",
+              "explanation": "Các cải thiện của change are deliberate and controlled through business analysis activities."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_1_b4",
+          "node_title": "2.1 The Business Analysis Core Concept Model™ – Bài 4: Stakeholder và Value",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Stakeholder",
+              "body": "Cá nhân hoặc nhóm có quan hệ với change, need hoặc solution."
+            },
+            {
+              "type": "text",
+              "title": "Mô tả stakeholder",
+              "body": "Thường theo 3 khía cạnh với change:",
+              "bullets": [
+                "Interest (mối quan tâm)",
+                "Impact (mức ảnh hưởng)",
+                "Influence (sức ảnh hưởng)"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Nhóm stakeholder",
+              "body": "Stakeholder được nhóm theo quan hệ của họ với need, change và solution."
+            },
+            {
+              "type": "text",
+              "title": "Value",
+              "body": "Giá trị, tầm quan trọng hoặc sự hữu ích của một thứ đối với stakeholder trong một context."
+            },
+            {
+              "type": "text",
+              "title": "Value tăng hoặc giảm",
+              "body": "Value có thể là:",
+              "bullets": [
+                "Lợi ích tiềm năng hoặc đã thực hiện: lợi nhuận, lợi ích, cải thiện",
+                "Giá trị giảm: tổn thất, rủi ro, chi phí"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Tangible và intangible",
+              "body": "Hai loại:",
+              "bullets": [
+                "Tangible: đo trực tiếp, thường có yếu tố tiền tệ lớn",
+                "Intangible: đo gián tiếp, thường có yếu tố động lực lớn, ví dụ uy tín công ty, tinh thần nhân viên"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Tuyệt đối hay tương đối",
+              "body": "Value đôi khi đánh giá tuyệt đối, nhưng thường đánh giá tương đối: phương án này giá trị hơn phương án kia theo góc nhìn của một nhóm stakeholder."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Tinh thần nhân viên được cải thiện sau khi triển khai hệ thống mới là loại value nào?",
+              "options": [
+                "Intangible value",
+                "Realized cost",
+                "Tangible value",
+                "Absolute value"
+              ],
+              "correct_answer": "Intangible value",
+              "prompt_en": "Improved employee morale after a new system goes live is what kind of value?",
+              "options_en": [
+                "Intangible value",
+                "Realized cost",
+                "Tangible value",
+                "Absolute value"
+              ],
+              "explanation_en": "Intangible value is measured indirectly and often has a motivational component, such as reputation or morale.",
+              "explanation": "Intangible value đo gián tiếp và thường có yếu tố động lực, ví dụ uy tín công ty hay tinh thần nhân viên."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BACCM, stakeholder thường được mô tả theo những khía cạnh nào đối với change?",
+              "options": [
+                "Chi phí, thời gian và phạm vi",
+                "Interest, impact và influence",
+                "Kỹ năng, kinh nghiệm và chứng chỉ",
+                "Tuổi, chức danh và phòng ban"
+              ],
+              "correct_answer": "Interest, impact và influence",
+              "prompt_en": "According to the BACCM, in what terms are stakeholders often defined relative to the change?",
+              "options_en": [
+                "Cost, time, and scope",
+                "Interest, impact, and influence",
+                "Skill, experience, and certification",
+                "Age, title, and department"
+              ],
+              "explanation_en": "Stakeholders are often defined in terms of interest in, impact on, and influence over the change.",
+              "explanation": "Stakeholders are often defined in terms of interest in, impact on, and influence over the change."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Nhóm quản lý nói: “Phương án A giá trị hơn phương án B đối với bộ phận bán hàng.” Đây là cách đánh giá value nào?",
+              "options": [
+                "Đánh giá tương đối",
+                "Đánh giá tangible bắt buộc",
+                "Đánh giá không hợp lệ",
+                "Đánh giá tuyệt đối"
+              ],
+              "correct_answer": "Đánh giá tương đối",
+              "prompt_en": "Management says, \"Option A is more valuable than option B for the sales team.\" What kind of value assessment is this?",
+              "options_en": [
+                "Relative assessment",
+                "A mandatory tangible assessment",
+                "An invalid assessment",
+                "Absolute assessment"
+              ],
+              "explanation_en": "Value is often assessed in relative terms: one option is more valuable than another from a given set of stakeholders' perspective.",
+              "explanation": "Value thường được đánh giá tương đối: một phương án giá trị hơn phương án khác theo góc nhìn một nhóm stakeholder."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phát biểu nào đúng về Value trong BACCM?",
+              "options": [
+                "Value có thể giảm, dưới dạng tổn thất, rủi ro và chi phí",
+                "Value không phụ thuộc context",
+                "Value luôn là số dương",
+                "Value chỉ đo bằng tiền"
+              ],
+              "correct_answer": "Value có thể giảm, dưới dạng tổn thất, rủi ro và chi phí",
+              "prompt_en": "Which statement about Value in the BACCM is correct?",
+              "options_en": [
+                "Value can decrease, in the form of losses, risks, and costs",
+                "Value is independent of context",
+                "Value is always positive",
+                "Value is measured only in money"
+              ],
+              "explanation_en": "Value can be gains, but it can also decrease in the form of losses, risks, and costs.",
+              "explanation": "Value có thể là lợi ích, nhưng cũng có thể giảm dưới dạng losses, risks, and costs."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BACCM, Stakeholder được định nghĩa là gì?",
+              "options": [
+                "Người dùng cuối của phần mềm",
+                "Thành viên đội dự án",
+                "Cá nhân hoặc nhóm có quan hệ với change, need hoặc solution",
+                "Người góp vốn vào doanh nghiệp"
+              ],
+              "correct_answer": "Cá nhân hoặc nhóm có quan hệ với change, need hoặc solution",
+              "prompt_en": "How is Stakeholder defined in the BACCM?",
+              "options_en": [
+                "An end user of software",
+                "A project team member",
+                "A group or individual with a relationship to the change, the need, or the solution",
+                "A person who invests in the enterprise"
+              ],
+              "explanation_en": "A stakeholder is a group or individual with a relationship to the change, the need, or the solution.",
+              "explanation": "Stakeholder: a group or individual with a relationship to the change, the need, or the solution."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Doanh thu tăng 10% sau khi triển khai giải pháp là ví dụ của loại value nào?",
+              "options": [
+                "Intangible value",
+                "Giá trị không đo được",
+                "Tangible value",
+                "Giá trị giảm"
+              ],
+              "correct_answer": "Tangible value",
+              "prompt_en": "A 10% revenue increase after a solution is deployed is an example of what kind of value?",
+              "options_en": [
+                "Intangible value",
+                "Unmeasurable value",
+                "Tangible value",
+                "A decrease in value"
+              ],
+              "explanation_en": "Tangible value is directly measurable and often has a significant monetary component.",
+              "explanation": "Tangible value đo trực tiếp và thường có yếu tố tiền tệ lớn."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_1_b5",
+          "node_title": "2.1 The Business Analysis Core Concept Model™ – Bài 5: Context",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Context",
+              "body": "Hoàn cảnh ảnh hưởng tới, bị ảnh hưởng bởi, và giúp hiểu về change."
+            },
+            {
+              "type": "text",
+              "title": "Change luôn nằm trong context",
+              "body": "Context là mọi thứ liên quan đến change trong môi trường."
+            },
+            {
+              "type": "text",
+              "title": "Ví dụ context (1)",
+              "body": "Có thể gồm:",
+              "bullets": [
+                "Thái độ, hành vi, niềm tin",
+                "Đối thủ cạnh tranh, văn hóa",
+                "Nhân khẩu học, mục tiêu",
+                "Chính phủ, hạ tầng"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Ví dụ context (2)",
+              "body": "Và:",
+              "bullets": [
+                "Ngôn ngữ, tổn thất, quy trình",
+                "Sản phẩm, dự án, doanh số",
+                "Mùa vụ, thuật ngữ, công nghệ",
+                "Thời tiết, và mọi yếu tố khác thỏa định nghĩa"
+              ]
+            },
+            {
+              "type": "tip",
+              "title": "Mẹo nhớ",
+              "body": "Context có 3 chiều: ảnh hưởng tới change, bị change ảnh hưởng, và giúp hiểu change."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BACCM, Context được định nghĩa là gì?",
+              "options": [
+                "Phạm vi của dự án",
+                "Môi trường kỹ thuật của phần mềm",
+                "Hoàn cảnh ảnh hưởng tới, bị ảnh hưởng bởi và giúp hiểu về change",
+                "Danh sách stakeholder"
+              ],
+              "correct_answer": "Hoàn cảnh ảnh hưởng tới, bị ảnh hưởng bởi và giúp hiểu về change",
+              "prompt_en": "How is Context defined in the BACCM?",
+              "options_en": [
+                "The project scope",
+                "The software's technical environment",
+                "The circumstances that influence, are influenced by, and provide understanding of the change",
+                "The stakeholder list"
+              ],
+              "explanation_en": "Context is the circumstances that influence, are influenced by, and provide understanding of the change.",
+              "explanation": "Context: the circumstances that influence, are influenced by, and provide understanding of the change."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Một chuỗi bán lẻ triển khai hệ thống mới, nhưng mùa mua sắm Tết khiến lịch triển khai phải điều chỉnh. Mùa Tết thuộc concept nào của BACCM?",
+              "options": [
+                "Context",
+                "Need",
+                "Solution",
+                "Value"
+              ],
+              "correct_answer": "Context",
+              "prompt_en": "A retailer rolls out a new system, but the holiday shopping season forces schedule changes. Which BACCM concept is the season?",
+              "options_en": [
+                "Context",
+                "Need",
+                "Solution",
+                "Value"
+              ],
+              "explanation_en": "Seasons are an example of context: circumstances that influence the change.",
+              "explanation": "Mùa vụ (seasons) là ví dụ của context: hoàn cảnh ảnh hưởng tới change."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Yếu tố nào sau đây được BABOK nêu là một ví dụ của context?",
+              "options": [
+                "Solution option",
+                "Business case",
+                "Requirement đã duyệt",
+                "Văn hóa"
+              ],
+              "correct_answer": "Văn hóa",
+              "prompt_en": "Which of the following does BABOK name as an example of context?",
+              "options_en": [
+                "A solution option",
+                "A business case",
+                "An approved requirement",
+                "Culture"
+              ],
+              "explanation_en": "Context may include culture, competitors, technology, weather and more. Culture is named.",
+              "explanation": "Context có thể gồm culture, competitors, technology, weather… Văn hóa là ví dụ được nêu."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phát biểu nào đúng về context?",
+              "options": [
+                "Context là mọi thứ liên quan đến change trong môi trường",
+                "Context chỉ gồm công nghệ đang dùng",
+                "Context chỉ quan trọng với perspective IT",
+                "Context không thay đổi trong suốt initiative"
+              ],
+              "correct_answer": "Context là mọi thứ liên quan đến change trong môi trường",
+              "prompt_en": "Which statement about context is correct?",
+              "options_en": [
+                "Context is everything relevant to the change within the environment",
+                "Context only includes current technology",
+                "Context only matters for the IT perspective",
+                "Context never changes during an initiative"
+              ],
+              "explanation_en": "The context is everything relevant to the change that is within the environment.",
+              "explanation": "The context is everything relevant to the change that is within the environment."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_1_b6",
+          "node_title": "2.1 The Business Analysis Core Concept Model™ – Bài 6: Dùng BACCM trong công việc",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Hình 2.1.1 The BACCM",
+              "body": "6 concept nối với nhau từng đôi một. Mọi concept liên hệ với mọi concept khác.",
+              "image": "fig_2_1_1.png"
+            },
+            {
+              "type": "text",
+              "title": "Kiểm tra chất lượng công việc",
+              "body": "BA dùng core concept để xem xét chất lượng và độ đầy đủ của công việc đang làm."
+            },
+            {
+              "type": "text",
+              "title": "Trong từng KA",
+              "body": "Mỗi mô tả knowledge area có ví dụ cách dùng core concept trong các task của KA đó."
+            },
+            {
+              "type": "text",
+              "title": "6 câu hỏi nên hỏi",
+              "body": "Khi lập kế hoạch hoặc thực hiện task/technique:",
+              "bullets": [
+                "Ta đang làm loại change nào?",
+                "Ta đang đáp ứng need nào?",
+                "Ta đang tạo hoặc thay đổi solution nào?",
+                "Stakeholder nào liên quan?",
+                "Stakeholder coi điều gì là có value?",
+                "Ta và solution đang ở context nào?"
+              ]
+            },
+            {
+              "type": "warn",
+              "title": "Một concept đổi, đánh giá lại tất cả",
+              "body": "Nếu một core concept thay đổi, cần đánh giá lại các core concept và quan hệ của chúng với việc tạo giá trị."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Giữa dự án, một luật mới được ban hành ảnh hưởng đến quy trình. Theo BACCM, BA nên làm gì?",
+              "options": [
+                "Chỉ cập nhật danh sách requirement",
+                "Đánh giá lại các core concept và quan hệ của chúng với việc tạo giá trị",
+                "Chờ dự án kết thúc rồi xem xét",
+                "Bỏ qua vì luật không thuộc BACCM"
+              ],
+              "correct_answer": "Đánh giá lại các core concept và quan hệ của chúng với việc tạo giá trị",
+              "prompt_en": "Mid-project, a new law affects the process. According to the BACCM, what should the BA do?",
+              "options_en": [
+                "Only update the requirements list",
+                "Re-evaluate the core concepts and their relationships to value delivery",
+                "Wait until the project ends",
+                "Ignore it because laws are not in the BACCM"
+              ],
+              "explanation_en": "If any core concept changes (here, the context), the BA should re-evaluate the concepts and their relationships to value delivery.",
+              "explanation": "Nếu bất kỳ core concept nào thay đổi (ở đây là context), cần re-evaluate các concept và quan hệ với value delivery."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Câu hỏi “Stakeholder coi điều gì là có giá trị?” giúp BA xem xét core concept nào?",
+              "options": [
+                "Value",
+                "Context",
+                "Change",
+                "Need"
+              ],
+              "correct_answer": "Value",
+              "prompt_en": "The question \"What do stakeholders consider to be of value?\" helps a BA consider which core concept?",
+              "options_en": [
+                "Value",
+                "Context",
+                "Change",
+                "Need"
+              ],
+              "explanation_en": "The question about what stakeholders consider valuable maps to the Value concept.",
+              "explanation": "Câu hỏi về điều stakeholder coi là có giá trị gắn với concept Value."
+            },
+            {
+              "type": "multiple_choice",
+              "image": "fig_2_1_1.png",
+              "prompt": "Hình 2.1.1 thể hiện quan hệ giữa các core concept như thế nào?",
+              "options": [
+                "Value nằm ở trung tâm, các concept khác xoay quanh",
+                "Mỗi concept nối với mọi concept còn lại",
+                "Chỉ các concept cùng màu mới liên hệ với nhau",
+                "Các concept xếp theo thứ tự từ Change đến Value"
+              ],
+              "correct_answer": "Mỗi concept nối với mọi concept còn lại",
+              "prompt_en": "How does Figure 2.1.1 show the relationships among the core concepts?",
+              "options_en": [
+                "Value is at the center with others around it",
+                "Every concept is connected to every other concept",
+                "Only same-coloured concepts are related",
+                "They are ordered from Change to Value"
+              ],
+              "explanation_en": "In the BACCM figure each concept links to all five others, matching the idea that each is defined by the others.",
+              "explanation": "Trong hình BACCM, mỗi concept có đường nối tới cả 5 concept còn lại. Điều này khớp với việc mỗi concept được định nghĩa bởi 5 concept kia."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "BA dùng core concept để xem xét điều gì về công việc mình đang làm?",
+              "options": [
+                "Số lượng tài liệu",
+                "Tốc độ và chi phí",
+                "Mức độ hài lòng của PM",
+                "Chất lượng và độ đầy đủ"
+              ],
+              "correct_answer": "Chất lượng và độ đầy đủ",
+              "prompt_en": "What do BAs use the core concepts to consider about their work?",
+              "options_en": [
+                "The number of documents",
+                "Its speed and cost",
+                "The PM's satisfaction",
+                "Its quality and completeness"
+              ],
+              "explanation_en": "The core concepts can be used to consider the quality and completeness of the work being done.",
+              "explanation": "Core concepts can be used to consider the quality and completeness of the work being done."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Câu hỏi “Ta và giải pháp đang ở trong hoàn cảnh nào?” gắn với core concept nào?",
+              "options": [
+                "Stakeholder",
+                "Context",
+                "Solution",
+                "Change"
+              ],
+              "correct_answer": "Context",
+              "prompt_en": "The question \"What are the contexts that we and the solution are in?\" relates to which core concept?",
+              "options_en": [
+                "Stakeholder",
+                "Context",
+                "Solution",
+                "Change"
+              ],
+              "explanation_en": "Asking about the circumstances we and the solution are in is about Context.",
+              "explanation": "Câu hỏi về hoàn cảnh mà ta và solution đang ở là câu hỏi về Context."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_2_b1",
+          "node_title": "2.2 Key Terms – Bài 1: Business Analysis và Business Analysis Information",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Business Analysis",
+              "body": "Thực hành tạo điều kiện cho thay đổi trong doanh nghiệp bằng cách xác định need và đề xuất solution mang lại value cho stakeholder."
+            },
+            {
+              "type": "text",
+              "title": "Business Analysis Information",
+              "body": "Tập thông tin rộng và đa dạng mà BA phân tích, chuyển đổi và báo cáo."
+            },
+            {
+              "type": "text",
+              "title": "Phạm vi của BA information",
+              "body": "Là thông tin thuộc bất kỳ loại nào, ở bất kỳ mức chi tiết nào, dùng làm input hoặc là output của công việc BA."
+            },
+            {
+              "type": "text",
+              "title": "Ví dụ BA information",
+              "body": "Gồm:",
+              "bullets": [
+                "Elicitation results",
+                "Requirements",
+                "Designs",
+                "Solution options",
+                "Solution scope",
+                "Change strategy"
+              ]
+            },
+            {
+              "type": "tip",
+              "title": "Vì sao dùng chữ “information”?",
+              "body": "Mở rộng đối tượng từ “requirements” sang “information” để mọi input và output của BA đều được các task trong BABOK áp dụng."
+            },
+            {
+              "type": "warn",
+              "title": "Ví dụ",
+              "body": "Task tên “Plan Business Analysis Information Management” bao gồm cả elicitation results, solution options, change strategy. Nếu gọi là “Plan Requirements Management” sẽ bỏ sót chúng."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Vì sao BABOK dùng thuật ngữ “business analysis information” thay vì chỉ “requirements”?",
+              "options": [
+                "Để giảm số lượng tài liệu",
+                "Vì requirement chỉ dùng trong Agile",
+                "Vì requirement đã lỗi thời",
+                "Để mọi input và output của BA đều được các task và hoạt động trong BABOK áp dụng"
+              ],
+              "correct_answer": "Để mọi input và output của BA đều được các task và hoạt động trong BABOK áp dụng",
+              "prompt_en": "Why does BABOK use the term \"business analysis information\" instead of just \"requirements\"?",
+              "options_en": [
+                "To reduce documentation",
+                "Because requirements are only used in Agile",
+                "Because requirements are outdated",
+                "So that all BA inputs and outputs are subject to the tasks and activities in the guide"
+              ],
+              "explanation_en": "Expanding from requirements to information ensures all inputs and outputs of BA are subject to the tasks.",
+              "explanation": "Mở rộng từ requirements sang information để mọi input và output của BA đều thuộc phạm vi các task."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Thứ nào sau đây KHÔNG được BABOK nêu là ví dụ của business analysis information?",
+              "options": [
+                "Change strategy",
+                "Bảng lương nhân viên",
+                "Solution scope",
+                "Elicitation results"
+              ],
+              "correct_answer": "Bảng lương nhân viên",
+              "prompt_en": "Which is NOT named by BABOK as an example of business analysis information?",
+              "options_en": [
+                "Change strategy",
+                "Employee payroll",
+                "Solution scope",
+                "Elicitation results"
+              ],
+              "explanation_en": "Examples are elicitation results, requirements, designs, solution options, solution scope and change strategy. Payroll is not one.",
+              "explanation": "Ví dụ gồm elicitation results, requirements, designs, solution options, solution scope, change strategy. Bảng lương không được nêu."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phát biểu nào đúng về business analysis information?",
+              "options": [
+                "Chỉ gồm requirement đã được duyệt",
+                "Chỉ gồm tài liệu chính thức",
+                "Chỉ gồm thông tin mức cao",
+                "Có thể ở bất kỳ loại và mức chi tiết nào, là input hoặc output của công việc BA"
+              ],
+              "correct_answer": "Có thể ở bất kỳ loại và mức chi tiết nào, là input hoặc output của công việc BA",
+              "prompt_en": "Which statement about business analysis information is correct?",
+              "options_en": [
+                "It includes only approved requirements",
+                "It includes only formal documents",
+                "It includes only high-level information",
+                "It can be of any kind and level of detail, as input to or output of BA work"
+              ],
+              "explanation_en": "BA information is information of any kind, at any level of detail, used as input to or output of BA work.",
+              "explanation": "BA information là thông tin of any kind, at any level of detail, used as input to or output of BA work."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Nếu BABOK đặt tên task là “Plan Requirements Management” thay vì “Plan Business Analysis Information Management”, điều gì có thể xảy ra?",
+              "options": [
+                "Không có gì khác biệt",
+                "Bỏ sót các output quan trọng như elicitation results, solution options và change strategy",
+                "Task sẽ nhanh hơn",
+                "Task chỉ áp dụng cho Agile"
+              ],
+              "correct_answer": "Bỏ sót các output quan trọng như elicitation results, solution options và change strategy",
+              "prompt_en": "If BABOK named the task \"Plan Requirements Management\" instead of \"Plan Business Analysis Information Management\", what could happen?",
+              "options_en": [
+                "No difference",
+                "Important outputs like elicitation results, solution options and change strategy would be excluded",
+                "The task would be faster",
+                "The task would apply only to Agile"
+              ],
+              "explanation_en": "\"Plan Requirements Management\" would exclude outputs like elicitation results, solution options and change strategy.",
+              "explanation": "Tên “Plan Requirements Management” sẽ loại trừ các output như elicitation results, solution options và change strategy."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_2_b2",
+          "node_title": "2.2 Key Terms – Bài 2: Requirement và Design",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Requirement",
+              "body": "Một biểu diễn có thể dùng được (usable representation) của một need."
+            },
+            {
+              "type": "text",
+              "title": "Requirement tập trung vào",
+              "body": "Hiểu loại value có thể được tạo ra nếu requirement được đáp ứng."
+            },
+            {
+              "type": "text",
+              "title": "Design",
+              "body": "Một biểu diễn có thể dùng được của một solution."
+            },
+            {
+              "type": "text",
+              "title": "Design tập trung vào",
+              "body": "Hiểu value có thể được hiện thực hóa thế nào bởi solution nếu nó được xây dựng."
+            },
+            {
+              "type": "text",
+              "title": "Hình thức biểu diễn",
+              "body": "Cả requirement và design có thể là một tài liệu (hoặc bộ tài liệu), nhưng hình thức thay đổi rất nhiều tùy hoàn cảnh."
+            },
+            {
+              "type": "tip",
+              "title": "Mẹo nhớ",
+              "body": "Requirement ↔ Need: value GÌ. Design ↔ Solution: value thế NÀO."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, requirement là gì?",
+              "options": [
+                "Một biểu diễn có thể dùng được của một solution",
+                "Một tính năng phần mềm",
+                "Một biểu diễn có thể dùng được của một need",
+                "Một tài liệu đã được ký duyệt"
+              ],
+              "correct_answer": "Một biểu diễn có thể dùng được của một need",
+              "prompt_en": "According to BABOK, what is a requirement?",
+              "options_en": [
+                "A usable representation of a solution",
+                "A software feature",
+                "A usable representation of a need",
+                "A signed-off document"
+              ],
+              "explanation_en": "A requirement is a usable representation of a need. A design represents a solution.",
+              "explanation": "Requirement is a usable representation of a need. Design là biểu diễn của solution."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Design tập trung vào điều gì?",
+              "options": [
+                "Hiểu value có thể được hiện thực hóa thế nào bởi solution nếu nó được xây dựng",
+                "Xác định ai là stakeholder",
+                "Xác định ngân sách dự án",
+                "Hiểu loại value có thể tạo ra nếu need được đáp ứng"
+              ],
+              "correct_answer": "Hiểu value có thể được hiện thực hóa thế nào bởi solution nếu nó được xây dựng",
+              "prompt_en": "What does a design focus on?",
+              "options_en": [
+                "Understanding how value might be realized by a solution if it is built",
+                "Identifying stakeholders",
+                "Setting the project budget",
+                "Understanding what value could be delivered if a need is met"
+              ],
+              "explanation_en": "Design focuses on understanding how value might be realized by a solution if it is built.",
+              "explanation": "Design focuses on understanding how value might be realized by a solution if it is built."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Một BA khẳng định requirement bắt buộc phải là tài liệu Word theo mẫu. Theo BABOK, nhận xét nào đúng?",
+              "options": [
+                "Sai, requirement không bao giờ là tài liệu",
+                "Đúng, requirement phải là tài liệu chính thức",
+                "Đúng, nếu là dự án lớn",
+                "Sai, hình thức biểu diễn có thể thay đổi rất nhiều tùy hoàn cảnh"
+              ],
+              "correct_answer": "Sai, hình thức biểu diễn có thể thay đổi rất nhiều tùy hoàn cảnh",
+              "prompt_en": "A BA insists requirements must be a Word document using a template. According to BABOK, which comment is correct?",
+              "options_en": [
+                "Incorrect, requirements are never documents",
+                "Correct, requirements must be formal documents",
+                "Correct, for large projects",
+                "Incorrect, the representation can vary widely depending on circumstances"
+              ],
+              "explanation_en": "A requirement may be a document or set of documents, but its form can vary widely depending on the circumstances.",
+              "explanation": "Requirement có thể là tài liệu hoặc bộ tài liệu, nhưng hình thức can vary widely depending on the circumstances."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Requirement tập trung vào điều gì?",
+              "options": [
+                "Mô tả giao diện màn hình",
+                "Hiểu loại value có thể được tạo ra nếu requirement được đáp ứng",
+                "Hiểu cách xây dựng giải pháp",
+                "Lập lịch triển khai"
+              ],
+              "correct_answer": "Hiểu loại value có thể được tạo ra nếu requirement được đáp ứng",
+              "prompt_en": "What do requirements focus on?",
+              "options_en": [
+                "Describing screen layouts",
+                "Understanding what kind of value could be delivered if the requirement is fulfilled",
+                "Understanding how to build the solution",
+                "Scheduling deployment"
+              ],
+              "explanation_en": "Requirements focus on understanding what kind of value could be delivered if a requirement is fulfilled.",
+              "explanation": "Requirements focus on understanding what kind of value could be delivered if a requirement is fulfilled."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_2_b3",
+          "node_title": "2.2 Key Terms – Bài 3: Enterprise và Organization",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Enterprise",
+              "body": "Hệ thống gồm một hoặc nhiều tổ chức và các giải pháp họ dùng để theo đuổi bộ mục tiêu chung."
+            },
+            {
+              "type": "text",
+              "title": "Giải pháp của enterprise",
+              "body": "Còn gọi là organizational capabilities. Có thể là:",
+              "bullets": [
+                "Quy trình (processes)",
+                "Công cụ (tools)",
+                "Thông tin (information)"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Ranh giới enterprise",
+              "body": "Với BA, ranh giới enterprise được xác định theo change. Không bị giới hạn bởi pháp nhân, tổ chức hay đơn vị tổ chức."
+            },
+            {
+              "type": "text",
+              "title": "Enterprise có thể gồm",
+              "body": "Bất kỳ số lượng doanh nghiệp, cơ quan nhà nước hay loại tổ chức nào khác."
+            },
+            {
+              "type": "text",
+              "title": "Organization",
+              "body": "Nhóm người tự chủ, dưới sự quản lý của một cá nhân hoặc hội đồng, cùng hướng đến mục tiêu chung."
+            },
+            {
+              "type": "text",
+              "title": "Organization khác team dự án",
+              "body": "Organization thường có ranh giới rõ và hoạt động liên tục. Team dự án có thể giải tán khi đạt mục tiêu."
+            },
+            {
+              "type": "warn",
+              "title": "Đừng nhầm",
+              "body": "Enterprise có thể lớn hơn một organization: nhiều công ty và cơ quan cùng tham gia một change vẫn là một enterprise."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Một initiative liên kết bệnh viện, công ty bảo hiểm và cơ quan y tế nhà nước để chia sẻ hồ sơ bệnh án. Theo BABOK, phạm vi này là gì?",
+              "options": [
+                "Một enterprise, vì ranh giới enterprise xác định theo change chứ không theo pháp nhân",
+                "Không phải enterprise vì có cơ quan nhà nước",
+                "Một organization duy nhất",
+                "Ba enterprise riêng biệt"
+              ],
+              "correct_answer": "Một enterprise, vì ranh giới enterprise xác định theo change chứ không theo pháp nhân",
+              "prompt_en": "An initiative links a hospital, an insurer, and a government health agency to share patient records. In BABOK terms, what is this scope?",
+              "options_en": [
+                "One enterprise, since enterprise boundaries are defined relative to the change, not legal entities",
+                "Not an enterprise because government is involved",
+                "A single organization",
+                "Three separate enterprises"
+              ],
+              "explanation_en": "Enterprise boundaries can be defined relative to the change, not constrained by legal entities, and may include business, government or other organizations.",
+              "explanation": "Enterprise boundaries can be defined relative to the change, không bị giới hạn bởi pháp nhân, và có thể gồm doanh nghiệp, chính phủ hay tổ chức khác."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, điểm khác biệt chính giữa organization và team dự án là gì?",
+              "options": [
+                "Organization chỉ tồn tại trong một dự án",
+                "Team dự án có ranh giới rõ hơn organization",
+                "Organization hoạt động liên tục; team dự án có thể giải tán khi đạt mục tiêu",
+                "Organization không có người quản lý"
+              ],
+              "correct_answer": "Organization hoạt động liên tục; team dự án có thể giải tán khi đạt mục tiêu",
+              "prompt_en": "According to BABOK, what is the main difference between an organization and a project team?",
+              "options_en": [
+                "An organization exists only within a project",
+                "A project team has clearer boundaries",
+                "An organization operates continuously; a project team may be disbanded once objectives are met",
+                "An organization has no manager"
+              ],
+              "explanation_en": "Organizations operate on a continuous basis, unlike a project team, which may be disbanded once its objectives are achieved.",
+              "explanation": "Organizations operate on a continuous basis, as opposed to an initiative or project team, which may be disbanded once objectives are achieved."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Giải pháp mà enterprise dùng để theo đuổi mục tiêu chung còn được gọi là gì?",
+              "options": [
+                "Solution options",
+                "Organizational capabilities",
+                "Business requirements",
+                "Stakeholder needs"
+              ],
+              "correct_answer": "Organizational capabilities",
+              "prompt_en": "What else are the solutions an enterprise uses to pursue its goals called?",
+              "options_en": [
+                "Solution options",
+                "Organizational capabilities",
+                "Business requirements",
+                "Stakeholder needs"
+              ],
+              "explanation_en": "These solutions are also referred to as organizational capabilities and can be processes, tools or information.",
+              "explanation": "Các giải pháp này còn được gọi là organizational capabilities, có thể là processes, tools hoặc information."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, organization được định nghĩa là gì?",
+              "options": [
+                "Hệ thống gồm nhiều enterprise",
+                "Tập hợp các quy trình và công cụ",
+                "Bất kỳ nhóm nào tham gia một dự án",
+                "Nhóm người tự chủ dưới sự quản lý của một cá nhân hoặc hội đồng, hướng đến mục tiêu chung"
+              ],
+              "correct_answer": "Nhóm người tự chủ dưới sự quản lý của một cá nhân hoặc hội đồng, hướng đến mục tiêu chung",
+              "prompt_en": "According to BABOK, what is an organization?",
+              "options_en": [
+                "A system of several enterprises",
+                "A set of processes and tools",
+                "Any group on a project",
+                "An autonomous group under a single individual or board, working towards common goals"
+              ],
+              "explanation_en": "An organization is an autonomous group of people under the management of a single individual or board that works towards common goals.",
+              "explanation": "Organization: an autonomous group of people under the management of a single individual or board, working towards common goals."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_2_b4",
+          "node_title": "2.2 Key Terms – Bài 4: Plan và Risk",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Plan",
+              "body": "Một đề xuất để làm hoặc đạt được điều gì đó."
+            },
+            {
+              "type": "text",
+              "title": "Plan mô tả",
+              "body": "Gồm:",
+              "bullets": [
+                "Các sự kiện và phụ thuộc giữa chúng",
+                "Trình tự dự kiến và lịch",
+                "Kết quả mong đợi",
+                "Vật tư, nguồn lực cần thiết",
+                "Stakeholder liên quan"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Risk",
+              "body": "Tác động của sự không chắc chắn lên value của một change, một solution hoặc enterprise."
+            },
+            {
+              "type": "text",
+              "title": "BA làm gì với risk?",
+              "body": "Cộng tác với stakeholder để xác định, đánh giá, ưu tiên risk, rồi xử lý bằng cách thay đổi khả năng xảy ra của điều kiện gây bất định."
+            },
+            {
+              "type": "text",
+              "title": "Cách xử lý risk",
+              "body": "Gồm:",
+              "bullets": [
+                "Giảm nhẹ hậu quả (mitigate)",
+                "Loại bỏ nguồn gây risk",
+                "Tránh: không bắt đầu hoặc dừng hoạt động gây risk",
+                "Chia sẻ risk với bên khác",
+                "Chấp nhận, hoặc tăng risk để nắm cơ hội"
+              ]
+            },
+            {
+              "type": "warn",
+              "title": "Đừng nhầm",
+              "body": "Risk trong BABOK không chỉ là điều xấu. Có thể chấp nhận hoặc thậm chí tăng risk để nắm một cơ hội."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, risk được định nghĩa là gì?",
+              "options": [
+                "Một vấn đề kỹ thuật trong phần mềm",
+                "Một sự cố đã xảy ra",
+                "Chi phí vượt ngân sách",
+                "Tác động của sự không chắc chắn lên value của change, solution hoặc enterprise"
+              ],
+              "correct_answer": "Tác động của sự không chắc chắn lên value của change, solution hoặc enterprise",
+              "prompt_en": "According to BABOK, what is risk?",
+              "options_en": [
+                "A software defect",
+                "An incident that has happened",
+                "A budget overrun",
+                "The effect of uncertainty on the value of a change, a solution, or the enterprise"
+              ],
+              "explanation_en": "Risk is the effect of uncertainty on the value of a change, a solution, or the enterprise.",
+              "explanation": "Risk is the effect of uncertainty on the value of a change, a solution, or the enterprise."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Công ty quyết định không triển khai tính năng thanh toán quốc tế vì rủi ro pháp lý quá cao. Đây là cách xử lý risk nào?",
+              "options": [
+                "Giảm nhẹ hậu quả",
+                "Chia sẻ risk",
+                "Chấp nhận risk",
+                "Tránh risk (avoid)"
+              ],
+              "correct_answer": "Tránh risk (avoid)",
+              "prompt_en": "The company decides not to launch international payments because the legal risk is too high. Which risk response is this?",
+              "options_en": [
+                "Mitigating the consequences",
+                "Sharing the risk",
+                "Accepting the risk",
+                "Avoiding the risk"
+              ],
+              "explanation_en": "Avoiding the risk means deciding not to start or continue an activity that leads to it.",
+              "explanation": "Avoiding the risk altogether by deciding not to start or continue with an activity that leads to the risk."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Công ty mua bảo hiểm cho hệ thống để giảm thiệt hại nếu có sự cố. Đây là cách xử lý risk nào?",
+              "options": [
+                "Chia sẻ risk với bên khác",
+                "Loại bỏ nguồn risk",
+                "Tránh risk",
+                "Tăng risk để nắm cơ hội"
+              ],
+              "correct_answer": "Chia sẻ risk với bên khác",
+              "prompt_en": "The company buys insurance to limit losses if the system fails. Which risk response is this?",
+              "options_en": [
+                "Sharing the risk with other parties",
+                "Removing the source of risk",
+                "Avoiding the risk",
+                "Increasing the risk to pursue an opportunity"
+              ],
+              "explanation_en": "Buying insurance is sharing the risk with other parties.",
+              "explanation": "Mua bảo hiểm là sharing the risk with other parties."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Yếu tố nào KHÔNG được BABOK nêu là nội dung mà một plan mô tả?",
+              "options": [
+                "Nguồn lực cần thiết",
+                "Đánh giá hiệu suất nhân viên",
+                "Các sự kiện và phụ thuộc giữa chúng",
+                "Trình tự dự kiến và lịch"
+              ],
+              "correct_answer": "Đánh giá hiệu suất nhân viên",
+              "prompt_en": "Which is NOT something a plan describes according to BABOK?",
+              "options_en": [
+                "Resources needed",
+                "Employee performance ratings",
+                "Events and their dependencies",
+                "Expected sequence and schedule"
+              ],
+              "explanation_en": "A plan describes events, dependencies, sequence, schedule, outcomes, resources and stakeholders. Performance ratings are not included.",
+              "explanation": "Plan mô tả sự kiện, phụ thuộc, trình tự, lịch, kết quả, nguồn lực và stakeholder. Đánh giá nhân viên không có."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phát biểu nào đúng về cách xử lý risk theo BABOK?",
+              "options": [
+                "Risk chỉ liên quan đến công nghệ",
+                "Chỉ project manager được xử lý risk",
+                "Có thể chấp nhận, hoặc thậm chí tăng risk để nắm một cơ hội",
+                "Risk luôn phải được loại bỏ hoàn toàn"
+              ],
+              "correct_answer": "Có thể chấp nhận, hoặc thậm chí tăng risk để nắm một cơ hội",
+              "prompt_en": "Which statement about risk responses in BABOK is correct?",
+              "options_en": [
+                "Risk only concerns technology",
+                "Only the project manager handles risk",
+                "Risk can be accepted or even increased to pursue an opportunity",
+                "Risk must always be fully removed"
+              ],
+              "explanation_en": "BABOK includes accepting or even increasing the risk to deal with an opportunity.",
+              "explanation": "BABOK nêu cả lựa chọn accepting or even increasing the risk to deal with an opportunity."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_3_b1",
+          "node_title": "2.3 Requirements Classification Schema – Bài 1: Business và Stakeholder requirements",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "4 loại requirement",
+              "body": "BABOK phân loại requirement thành:",
+              "bullets": [
+                "Business requirements",
+                "Stakeholder requirements",
+                "Solution requirements",
+                "Transition requirements"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Business requirements",
+              "body": "Phát biểu về mục tiêu (goals, objectives) và kết quả (outcomes), mô tả VÌ SAO change được khởi xướng."
+            },
+            {
+              "type": "text",
+              "title": "Phạm vi business requirements",
+              "body": "Có thể áp dụng cho toàn enterprise, một mảng kinh doanh, hoặc một initiative cụ thể."
+            },
+            {
+              "type": "text",
+              "title": "Stakeholder requirements",
+              "body": "Mô tả need của stakeholder phải được đáp ứng để đạt business requirements."
+            },
+            {
+              "type": "tip",
+              "title": "Cầu nối",
+              "body": "Stakeholder requirements có thể đóng vai trò cầu nối giữa business requirements và solution requirements."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "“Giảm 20% thời gian xử lý khiếu nại trong năm nay” thuộc loại requirement nào?",
+              "options": [
+                "Business requirement",
+                "Functional requirement",
+                "Stakeholder requirement",
+                "Transition requirement"
+              ],
+              "correct_answer": "Business requirement",
+              "prompt_en": "\"Reduce complaint handling time by 20% this year\" is which type of requirement?",
+              "options_en": [
+                "Business requirement",
+                "Functional requirement",
+                "Stakeholder requirement",
+                "Transition requirement"
+              ],
+              "explanation_en": "Business requirements are statements of goals, objectives and outcomes that describe why a change was initiated.",
+              "explanation": "Business requirements là phát biểu về goals, objectives, outcomes mô tả vì sao change được khởi xướng."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "“Nhân viên chăm sóc khách hàng cần xem toàn bộ lịch sử khiếu nại của khách trong một màn hình” thuộc loại requirement nào?",
+              "options": [
+                "Non-functional requirement",
+                "Transition requirement",
+                "Business requirement",
+                "Stakeholder requirement"
+              ],
+              "correct_answer": "Stakeholder requirement",
+              "prompt_en": "\"Customer service agents need to see a customer's full complaint history on one screen\" is which type?",
+              "options_en": [
+                "Non-functional requirement",
+                "Transition requirement",
+                "Business requirement",
+                "Stakeholder requirement"
+              ],
+              "explanation_en": "It is a need of a stakeholder group that must be met to achieve the business requirements.",
+              "explanation": "Đây là need của một nhóm stakeholder cần đáp ứng để đạt business requirement."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Loại requirement nào có thể đóng vai trò cầu nối giữa business requirements và solution requirements?",
+              "options": [
+                "Stakeholder requirements",
+                "Transition requirements",
+                "Functional requirements",
+                "Non-functional requirements"
+              ],
+              "correct_answer": "Stakeholder requirements",
+              "prompt_en": "Which requirement type may serve as a bridge between business and solution requirements?",
+              "options_en": [
+                "Stakeholder requirements",
+                "Transition requirements",
+                "Functional requirements",
+                "Non-functional requirements"
+              ],
+              "explanation_en": "Stakeholder requirements may serve as a bridge between business and solution requirements.",
+              "explanation": "Stakeholder requirements may serve as a bridge between business and solution requirements."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Business requirements trả lời câu hỏi chính nào về change?",
+              "options": [
+                "Ai sẽ kiểm thử giải pháp",
+                "Giải pháp phải có chức năng gì",
+                "Cần điều kiện gì để chuyển đổi",
+                "Vì sao change được khởi xướng"
+              ],
+              "correct_answer": "Vì sao change được khởi xướng",
+              "prompt_en": "What key question about the change do business requirements answer?",
+              "options_en": [
+                "Who will test the solution",
+                "What functions the solution must have",
+                "What conditions are needed for transition",
+                "Why the change was initiated"
+              ],
+              "explanation_en": "Business requirements describe why a change has been initiated.",
+              "explanation": "Business requirements describe why a change has been initiated."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Business requirements có thể áp dụng ở phạm vi nào?",
+              "options": [
+                "Toàn enterprise, một mảng kinh doanh, hoặc một initiative cụ thể",
+                "Chỉ một hệ thống phần mềm",
+                "Chỉ một phòng ban",
+                "Chỉ một initiative"
+              ],
+              "correct_answer": "Toàn enterprise, một mảng kinh doanh, hoặc một initiative cụ thể",
+              "prompt_en": "At what scope can business requirements apply?",
+              "options_en": [
+                "The whole enterprise, a business area, or a specific initiative",
+                "Only one software system",
+                "Only one department",
+                "Only a single initiative"
+              ],
+              "explanation_en": "Business requirements can apply to the whole of an enterprise, a business area, or a specific initiative.",
+              "explanation": "Business requirements can apply to the whole enterprise, a business area, or a specific initiative."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_3_b2",
+          "node_title": "2.3 Requirements Classification Schema – Bài 2: Solution requirements",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Solution requirements",
+              "body": "Mô tả năng lực (capabilities) và chất lượng (qualities) của solution đáp ứng stakeholder requirements."
+            },
+            {
+              "type": "text",
+              "title": "Mức chi tiết",
+              "body": "Cung cấp mức chi tiết phù hợp để phát triển và triển khai solution."
+            },
+            {
+              "type": "text",
+              "title": "Hai nhóm con",
+              "body": "Solution requirements gồm:",
+              "bullets": [
+                "Functional requirements",
+                "Non-functional requirements (quality of service requirements)"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Functional requirements",
+              "body": "Mô tả năng lực solution phải có, xét về hành vi và thông tin mà solution sẽ quản lý."
+            },
+            {
+              "type": "text",
+              "title": "Non-functional requirements",
+              "body": "Không liên quan trực tiếp đến hành vi chức năng. Mô tả điều kiện để solution vẫn hiệu quả, hoặc chất lượng solution phải có."
+            },
+            {
+              "type": "tip",
+              "title": "Mẹo phân biệt",
+              "body": "Hệ thống LÀM gì → functional. Hệ thống làm TỐT thế nào, trong điều kiện nào → non-functional."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "“Hệ thống phải cho phép nhân viên tạo, sửa và hủy đơn hàng” là loại requirement nào?",
+              "options": [
+                "Non-functional requirement",
+                "Business requirement",
+                "Functional requirement",
+                "Transition requirement"
+              ],
+              "correct_answer": "Functional requirement",
+              "prompt_en": "\"The system must let staff create, edit, and cancel orders\" is which type of requirement?",
+              "options_en": [
+                "Non-functional requirement",
+                "Business requirement",
+                "Functional requirement",
+                "Transition requirement"
+              ],
+              "explanation_en": "Functional requirements describe capabilities in terms of behaviour and information the solution manages.",
+              "explanation": "Functional requirements mô tả năng lực về hành vi và thông tin mà solution quản lý."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "“Trang tìm kiếm phải trả kết quả trong vòng 2 giây với 1.000 người dùng đồng thời” là loại requirement nào?",
+              "options": [
+                "Non-functional requirement",
+                "Stakeholder requirement",
+                "Transition requirement",
+                "Functional requirement"
+              ],
+              "correct_answer": "Non-functional requirement",
+              "prompt_en": "\"Search must return results within 2 seconds with 1,000 concurrent users\" is which type?",
+              "options_en": [
+                "Non-functional requirement",
+                "Stakeholder requirement",
+                "Transition requirement",
+                "Functional requirement"
+              ],
+              "explanation_en": "It is a condition under which the solution must remain effective, a non-functional (quality of service) requirement.",
+              "explanation": "Đây là điều kiện để solution vẫn hiệu quả (hiệu năng), tức non-functional / quality of service requirement."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Non-functional requirements còn được gọi là gì trong BABOK?",
+              "options": [
+                "Transition requirements",
+                "Business rules",
+                "Quality of service requirements",
+                "Stakeholder requirements"
+              ],
+              "correct_answer": "Quality of service requirements",
+              "prompt_en": "What else are non-functional requirements called in BABOK?",
+              "options_en": [
+                "Transition requirements",
+                "Business rules",
+                "Quality of service requirements",
+                "Stakeholder requirements"
+              ],
+              "explanation_en": "BABOK calls them non-functional requirements or quality of service requirements.",
+              "explanation": "Non-functional requirements or quality of service requirements."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Solution requirements mô tả điều gì?",
+              "options": [
+                "Need của từng nhóm stakeholder",
+                "Điều kiện tạm thời để chuyển đổi",
+                "Năng lực và chất lượng của solution đáp ứng stakeholder requirements",
+                "Mục tiêu kinh doanh của tổ chức"
+              ],
+              "correct_answer": "Năng lực và chất lượng của solution đáp ứng stakeholder requirements",
+              "prompt_en": "What do solution requirements describe?",
+              "options_en": [
+                "Each stakeholder group's needs",
+                "Temporary conditions for transition",
+                "The capabilities and qualities of a solution that meets stakeholder requirements",
+                "The organization's business goals"
+              ],
+              "explanation_en": "Solution requirements describe the capabilities and qualities of a solution that meets the stakeholder requirements.",
+              "explanation": "Solution requirements describe the capabilities and qualities of a solution that meets the stakeholder requirements."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Vì sao solution requirements quan trọng với đội phát triển?",
+              "options": [
+                "Vì chúng giải thích lý do khởi xướng change",
+                "Vì chúng cung cấp mức chi tiết phù hợp để phát triển và triển khai solution",
+                "Vì chúng thay thế cho design",
+                "Vì chúng chỉ tồn tại trong giai đoạn chuyển đổi"
+              ],
+              "correct_answer": "Vì chúng cung cấp mức chi tiết phù hợp để phát triển và triển khai solution",
+              "prompt_en": "Why are solution requirements important to the development team?",
+              "options_en": [
+                "They explain why the change was initiated",
+                "They provide the right level of detail to develop and implement the solution",
+                "They replace designs",
+                "They exist only during transition"
+              ],
+              "explanation_en": "Solution requirements provide the appropriate level of detail to allow for development and implementation.",
+              "explanation": "Solution requirements provide the appropriate level of detail to allow development and implementation."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_3_b3",
+          "node_title": "2.3 Requirements Classification Schema – Bài 3: Transition requirements",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Transition requirements",
+              "body": "Mô tả năng lực solution phải có và điều kiện solution phải đáp ứng để chuyển từ current state sang future state."
+            },
+            {
+              "type": "warn",
+              "title": "Tính tạm thời",
+              "body": "Transition requirements không còn cần khi change đã hoàn tất. Đây là điểm khác biệt với các loại requirement khác."
+            },
+            {
+              "type": "text",
+              "title": "Chủ đề thường gặp",
+              "body": "Gồm:",
+              "bullets": [
+                "Chuyển đổi dữ liệu (data conversion)",
+                "Đào tạo (training)",
+                "Duy trì hoạt động kinh doanh (business continuity)"
+              ]
+            },
+            {
+              "type": "tip",
+              "title": "Mẹo nhớ",
+              "body": "Hỏi: “Sau khi go-live xong, yêu cầu này còn cần không?” Nếu không → transition requirement."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "“Toàn bộ dữ liệu khách hàng từ hệ thống cũ phải được chuyển sang hệ thống mới trước ngày go-live” là loại requirement nào?",
+              "options": [
+                "Business requirement",
+                "Transition requirement",
+                "Non-functional requirement",
+                "Functional requirement"
+              ],
+              "correct_answer": "Transition requirement",
+              "prompt_en": "\"All customer data from the old system must be migrated to the new one before go-live\" is which type?",
+              "options_en": [
+                "Business requirement",
+                "Transition requirement",
+                "Non-functional requirement",
+                "Functional requirement"
+              ],
+              "explanation_en": "Data conversion is a typical transition requirement topic, needed only during the transition.",
+              "explanation": "Data conversion là chủ đề điển hình của transition requirement, chỉ cần trong giai đoạn chuyển đổi."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Điều gì phân biệt transition requirements với các loại requirement khác?",
+              "options": [
+                "Luôn là non-functional",
+                "Tính tạm thời: không còn cần khi change hoàn tất",
+                "Không cần stakeholder phê duyệt",
+                "Chỉ do đội kỹ thuật viết"
+              ],
+              "correct_answer": "Tính tạm thời: không còn cần khi change hoàn tất",
+              "prompt_en": "What distinguishes transition requirements from other types?",
+              "options_en": [
+                "They are always non-functional",
+                "Their temporary nature: not needed once the change is complete",
+                "They need no stakeholder approval",
+                "They are written only by the technical team"
+              ],
+              "explanation_en": "Transition requirements are differentiated by their temporary nature.",
+              "explanation": "Transition requirements are differentiated by their temporary nature."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "“Tất cả nhân viên bán hàng phải được đào tạo hệ thống mới trước khi chuyển đổi” là loại requirement nào?",
+              "options": [
+                "Business requirement",
+                "Stakeholder requirement",
+                "Functional requirement",
+                "Transition requirement"
+              ],
+              "correct_answer": "Transition requirement",
+              "prompt_en": "\"All sales staff must be trained on the new system before cutover\" is which type?",
+              "options_en": [
+                "Business requirement",
+                "Stakeholder requirement",
+                "Functional requirement",
+                "Transition requirement"
+              ],
+              "explanation_en": "Training to support the transition is a transition requirement.",
+              "explanation": "Training phục vụ chuyển đổi là transition requirement."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Chủ đề nào KHÔNG được BABOK nêu là chủ đề điển hình của transition requirements?",
+              "options": [
+                "Duy trì hoạt động kinh doanh",
+                "Bảo mật đăng nhập lâu dài",
+                "Chuyển đổi dữ liệu",
+                "Đào tạo"
+              ],
+              "correct_answer": "Bảo mật đăng nhập lâu dài",
+              "prompt_en": "Which topic is NOT named as typical for transition requirements?",
+              "options_en": [
+                "Business continuity",
+                "Ongoing login security",
+                "Data conversion",
+                "Training"
+              ],
+              "explanation_en": "Transition requirements address data conversion, training, and business continuity. Ongoing login security is permanent, not temporary.",
+              "explanation": "Transition requirements nói về data conversion, training, business continuity. Bảo mật đăng nhập lâu dài là yêu cầu thường trực, không tạm thời."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_4",
+          "node_title": "2.4 Stakeholders – Tổng quan",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Stakeholder trong mỗi task",
+              "body": "Mỗi task có danh sách stakeholder có khả năng tham gia hoặc bị ảnh hưởng bởi task."
+            },
+            {
+              "type": "text",
+              "title": "Stakeholder là ai?",
+              "body": "Cá nhân hoặc nhóm mà BA có khả năng tương tác trực tiếp hoặc gián tiếp."
+            },
+            {
+              "type": "warn",
+              "title": "Không bắt buộc",
+              "body": "BABOK không bắt buộc các vai trò này phải có trong mọi initiative."
+            },
+            {
+              "type": "text",
+              "title": "Nguồn thông tin",
+              "body": "Bất kỳ stakeholder nào cũng có thể là nguồn của:",
+              "bullets": [
+                "Requirements",
+                "Assumptions (giả định)",
+                "Constraints (ràng buộc)"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Danh sách chưa đầy đủ",
+              "body": "Danh sách không nhằm liệt kê mọi cách phân loại stakeholder."
+            },
+            {
+              "type": "text",
+              "title": "Vai trò và con người",
+              "body": "Mỗi nhóm thường có nhiều vai trò. Một người có thể đảm nhận nhiều vai trò."
+            },
+            {
+              "type": "text",
+              "title": "11 vai trò chung",
+              "body": "Gồm:",
+              "bullets": [
+                "Business analyst, customer, domain SME, end user",
+                "Implementation SME, operational support",
+                "Project manager, regulator, sponsor",
+                "Supplier, tester"
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, stakeholder có thể là nguồn của những thông tin nào?",
+              "options": [
+                "Chỉ ngân sách",
+                "Chỉ quyết định phê duyệt",
+                "Requirements, assumptions hoặc constraints",
+                "Chỉ requirements"
+              ],
+              "correct_answer": "Requirements, assumptions hoặc constraints",
+              "prompt_en": "According to BABOK, what can any stakeholder be a source of?",
+              "options_en": [
+                "Budget only",
+                "Approval decisions only",
+                "Requirements, assumptions, or constraints",
+                "Requirements only"
+              ],
+              "explanation_en": "Any stakeholder can be a source of requirements, assumptions, or constraints.",
+              "explanation": "Any stakeholder can be a source of requirements, assumptions, or constraints."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Trong một công ty nhỏ, giám đốc vừa là sponsor vừa là domain SME. Theo BABOK, điều này có hợp lệ không?",
+              "options": [
+                "Không, mỗi người chỉ được một vai trò",
+                "Chỉ hợp lệ nếu có PM đồng ý",
+                "Không, sponsor không được là SME",
+                "Có, một người có thể đảm nhận nhiều vai trò stakeholder"
+              ],
+              "correct_answer": "Có, một người có thể đảm nhận nhiều vai trò stakeholder",
+              "prompt_en": "In a small company, the director is both sponsor and domain SME. According to BABOK, is that valid?",
+              "options_en": [
+                "No, each person may have only one role",
+                "Only if the PM agrees",
+                "No, a sponsor cannot be an SME",
+                "Yes, one individual may fill more than one stakeholder role"
+              ],
+              "explanation_en": "A single individual may fill more than one role.",
+              "explanation": "A single individual may fill more than one role."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Vai trò nào KHÔNG nằm trong danh sách 11 stakeholder chung của BABOK?",
+              "options": [
+                "Investor",
+                "Regulator",
+                "Operational support",
+                "Supplier"
+              ],
+              "correct_answer": "Investor",
+              "prompt_en": "Which role is NOT in BABOK's generic list of 11 stakeholders?",
+              "options_en": [
+                "Investor",
+                "Regulator",
+                "Operational support",
+                "Supplier"
+              ],
+              "explanation_en": "The 11 roles are BA, customer, domain SME, end user, implementation SME, operational support, PM, regulator, sponsor, supplier and tester. Investor is not one.",
+              "explanation": "11 vai trò: BA, customer, domain SME, end user, implementation SME, operational support, PM, regulator, sponsor, supplier, tester. Investor không có."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, stakeholder được mô tả là ai trong mục 2.4?",
+              "options": [
+                "Chỉ người ký duyệt requirement",
+                "Chỉ thành viên đội dự án",
+                "Cá nhân hoặc nhóm mà BA có khả năng tương tác trực tiếp hoặc gián tiếp",
+                "Chỉ khách hàng trả tiền"
+              ],
+              "correct_answer": "Cá nhân hoặc nhóm mà BA có khả năng tương tác trực tiếp hoặc gián tiếp",
+              "prompt_en": "In section 2.4, how does BABOK describe a stakeholder?",
+              "options_en": [
+                "Only people who sign off requirements",
+                "Only project team members",
+                "An individual or group the BA is likely to interact with directly or indirectly",
+                "Only paying customers"
+              ],
+              "explanation_en": "A stakeholder is an individual or group that a business analyst is likely to interact with directly or indirectly.",
+              "explanation": "A stakeholder is an individual or group that a BA is likely to interact with directly or indirectly."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_4_1",
+          "node_title": "2.4.1 Business Analyst",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "BA luôn là stakeholder",
+              "body": "BA vốn dĩ là stakeholder trong mọi hoạt động business analysis."
+            },
+            {
+              "type": "text",
+              "title": "Trách nhiệm",
+              "body": "BABOK giả định BA chịu trách nhiệm (responsible) và giải trình (accountable) cho việc thực hiện các hoạt động BA."
+            },
+            {
+              "type": "text",
+              "title": "Đảm nhận thêm vai trò",
+              "body": "Đôi khi BA cũng chịu trách nhiệm thực hiện hoạt động thuộc vai trò stakeholder khác."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, phát biểu nào đúng về business analyst với tư cách stakeholder?",
+              "options": [
+                "BA không phải stakeholder vì là người thực hiện",
+                "BA chỉ là stakeholder khi được sponsor chỉ định",
+                "BA vốn dĩ là stakeholder trong mọi hoạt động business analysis",
+                "BA chỉ là stakeholder trong Strategy Analysis"
+              ],
+              "correct_answer": "BA vốn dĩ là stakeholder trong mọi hoạt động business analysis",
+              "prompt_en": "According to BABOK, which statement about the BA as a stakeholder is correct?",
+              "options_en": [
+                "The BA is not a stakeholder because they do the work",
+                "The BA is a stakeholder only when appointed by the sponsor",
+                "The BA is inherently a stakeholder in all BA activities",
+                "The BA is a stakeholder only in Strategy Analysis"
+              ],
+              "explanation_en": "The business analyst is inherently a stakeholder in all business analysis activities.",
+              "explanation": "The business analyst is inherently a stakeholder in all business analysis activities."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Trong một startup, BA vừa phân tích requirement vừa viết test case. Theo BABOK, điều này thế nào?",
+              "options": [
+                "Không hợp lệ, BA chỉ được làm task BA",
+                "Hợp lệ, BA có thể thực hiện hoạt động thuộc vai trò stakeholder khác",
+                "Không hợp lệ vì vi phạm phân quyền",
+                "Chỉ hợp lệ nếu có chứng chỉ kiểm thử"
+              ],
+              "correct_answer": "Hợp lệ, BA có thể thực hiện hoạt động thuộc vai trò stakeholder khác",
+              "prompt_en": "In a startup, the BA both analyzes requirements and writes test cases. According to BABOK, is this acceptable?",
+              "options_en": [
+                "No, the BA may only do BA tasks",
+                "Yes, the BA may perform activities under another stakeholder role",
+                "No, it breaks segregation of duties",
+                "Only with a testing certification"
+              ],
+              "explanation_en": "In some cases the BA may also be responsible for activities that fall under another stakeholder role.",
+              "explanation": "In some cases the BA may also be responsible for performing activities that fall under another stakeholder role."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "BABOK giả định ai chịu trách nhiệm và giải trình cho việc thực hiện các hoạt động business analysis?",
+              "options": [
+                "Business analyst",
+                "Domain SME",
+                "Project manager",
+                "Sponsor"
+              ],
+              "correct_answer": "Business analyst",
+              "prompt_en": "Who does BABOK presume is responsible and accountable for executing business analysis activities?",
+              "options_en": [
+                "The business analyst",
+                "The domain SME",
+                "The project manager",
+                "The sponsor"
+              ],
+              "explanation_en": "BABOK presumes the business analyst is responsible and accountable for executing these activities.",
+              "explanation": "BABOK presumes that the business analyst is responsible and accountable for the execution of these activities."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_4_2",
+          "node_title": "2.4.2 Customer",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Customer là ai?",
+              "body": "Người dùng hoặc có thể dùng sản phẩm, dịch vụ do enterprise tạo ra."
+            },
+            {
+              "type": "text",
+              "title": "Quyền của customer",
+              "body": "Customer có thể có quyền theo hợp đồng hoặc quyền đạo đức mà enterprise có nghĩa vụ đáp ứng."
+            },
+            {
+              "type": "warn",
+              "title": "Đừng nhầm",
+              "body": "Customer dùng sản phẩm/dịch vụ của enterprise. End user tương tác trực tiếp với solution. Hai vai trò có thể khác nhau."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, customer là ai?",
+              "options": [
+                "Người tương tác trực tiếp với solution",
+                "Người cấp vốn cho initiative",
+                "Người dùng hoặc có thể dùng sản phẩm, dịch vụ do enterprise tạo ra",
+                "Người cung cấp dịch vụ cho tổ chức"
+              ],
+              "correct_answer": "Người dùng hoặc có thể dùng sản phẩm, dịch vụ do enterprise tạo ra",
+              "prompt_en": "According to BABOK, who is a customer?",
+              "options_en": [
+                "Someone who directly interacts with the solution",
+                "Someone who funds the initiative",
+                "Someone who uses or may use products or services produced by the enterprise",
+                "Someone who provides services to the organization"
+              ],
+              "explanation_en": "A customer uses or may use products or services produced by the enterprise.",
+              "explanation": "Customer uses or may use products or services produced by the enterprise."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Ngân hàng xây hệ thống nội bộ cho giao dịch viên. Người gửi tiết kiệm không dùng hệ thống nhưng dùng dịch vụ của ngân hàng. Người gửi tiết kiệm là stakeholder nào?",
+              "options": [
+                "End user",
+                "Customer",
+                "Supplier",
+                "Domain SME"
+              ],
+              "correct_answer": "Customer",
+              "prompt_en": "A bank builds an internal system for tellers. Depositors don't use the system but use the bank's services. Which stakeholder are depositors?",
+              "options_en": [
+                "End user",
+                "Customer",
+                "Supplier",
+                "Domain SME"
+              ],
+              "explanation_en": "Depositors use the enterprise's services, so they are customers, even without interacting with the system.",
+              "explanation": "Người gửi tiết kiệm dùng dịch vụ của enterprise nên là customer, dù không tương tác trực tiếp với hệ thống."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, customer có thể có quyền gì mà enterprise phải đáp ứng?",
+              "options": [
+                "Quyền theo hợp đồng hoặc quyền đạo đức",
+                "Quyền phê duyệt ngân sách",
+                "Quyền quản lý dự án",
+                "Quyền ban hành tiêu chuẩn"
+              ],
+              "correct_answer": "Quyền theo hợp đồng hoặc quyền đạo đức",
+              "prompt_en": "According to BABOK, what rights may customers have that the enterprise must meet?",
+              "options_en": [
+                "Contractual or moral rights",
+                "Budget approval rights",
+                "Project management rights",
+                "Standard-setting rights"
+              ],
+              "explanation_en": "Customers may have contractual or moral rights that the enterprise is obliged to meet.",
+              "explanation": "Customers may have contractual or moral rights that the enterprise is obliged to meet."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_4_3",
+          "node_title": "2.4.3 Domain Subject Matter Expert",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Domain SME là ai?",
+              "body": "Bất kỳ ai có kiến thức sâu về một chủ đề liên quan đến business need hoặc solution scope."
+            },
+            {
+              "type": "text",
+              "title": "Thường là ai?",
+              "body": "Có thể là end user, hoặc người hiểu sâu về giải pháp như:",
+              "bullets": [
+                "Manager",
+                "Process owner",
+                "Nhân viên pháp chế",
+                "Consultant"
+              ]
+            },
+            {
+              "type": "warn",
+              "title": "Đừng nhầm",
+              "body": "Domain SME giỏi về NGHIỆP VỤ. Implementation SME giỏi về cách TRIỂN KHAI thành phần giải pháp."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Kế toán trưởng có hiểu biết sâu về quy trình đối soát công nợ, được mời giải thích quy trình cho BA. Người này là stakeholder nào?",
+              "options": [
+                "Implementation subject matter expert",
+                "Domain subject matter expert",
+                "Operational support",
+                "Regulator"
+              ],
+              "correct_answer": "Domain subject matter expert",
+              "prompt_en": "The chief accountant, with deep knowledge of the reconciliation process, explains it to the BA. Which stakeholder are they?",
+              "options_en": [
+                "Implementation subject matter expert",
+                "Domain subject matter expert",
+                "Operational support",
+                "Regulator"
+              ],
+              "explanation_en": "A domain SME has in-depth knowledge of a topic relevant to the business need or solution scope.",
+              "explanation": "Domain SME có kiến thức sâu về chủ đề liên quan đến business need hoặc solution scope."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, kiến thức của domain SME liên quan tới điều gì?",
+              "options": [
+                "Cách cài đặt thành phần giải pháp",
+                "Ban hành và thực thi tiêu chuẩn",
+                "Business need hoặc solution scope",
+                "Vận hành hệ thống hằng ngày"
+              ],
+              "correct_answer": "Business need hoặc solution scope",
+              "prompt_en": "According to BABOK, a domain SME's knowledge relates to what?",
+              "options_en": [
+                "How to implement solution components",
+                "Defining and enforcing standards",
+                "The business need or solution scope",
+                "Day-to-day system operation"
+              ],
+              "explanation_en": "A domain SME has in-depth knowledge of a topic relevant to the business need or solution scope.",
+              "explanation": "Domain SME có kiến thức sâu về topic relevant to the business need or solution scope."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Ai thường KHÔNG được BABOK nêu là người đảm nhận vai trò domain SME?",
+              "options": [
+                "Process owner",
+                "Database administrator",
+                "Nhân viên pháp chế",
+                "Manager"
+              ],
+              "correct_answer": "Database administrator",
+              "prompt_en": "Who is NOT typically named by BABOK as filling the domain SME role?",
+              "options_en": [
+                "Process owner",
+                "Database administrator",
+                "Legal staff",
+                "Manager"
+              ],
+              "explanation_en": "Domain SMEs are often end users, managers, process owners, legal staff and consultants. A DBA is an implementation SME example.",
+              "explanation": "Domain SME thường là end user, manager, process owner, legal staff, consultant. DBA là ví dụ của implementation SME."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_4_4",
+          "node_title": "2.4.4 End User",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "End user là ai?",
+              "body": "Stakeholder tương tác trực tiếp với solution."
+            },
+            {
+              "type": "text",
+              "title": "Bao gồm",
+              "body": "Mọi người tham gia vào một quy trình kinh doanh, hoặc người dùng sản phẩm hay solution."
+            },
+            {
+              "type": "tip",
+              "title": "Mẹo nhớ",
+              "body": "Chạm trực tiếp vào giải pháp → end user."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, end user là ai?",
+              "options": [
+                "Người bảo trì hệ thống",
+                "Stakeholder tương tác trực tiếp với solution",
+                "Người phê duyệt ngân sách",
+                "Người trả tiền cho sản phẩm"
+              ],
+              "correct_answer": "Stakeholder tương tác trực tiếp với solution",
+              "prompt_en": "According to BABOK, who is an end user?",
+              "options_en": [
+                "Someone who maintains the system",
+                "A stakeholder who directly interacts with the solution",
+                "Someone who approves the budget",
+                "Someone who pays for the product"
+              ],
+              "explanation_en": "End users are stakeholders who directly interact with the solution.",
+              "explanation": "End users are stakeholders who directly interact with the solution."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Nhân viên kho dùng máy quét mã vạch của hệ thống quản lý kho mới mỗi ngày. Họ là stakeholder nào?",
+              "options": [
+                "Supplier",
+                "End user",
+                "Operational support",
+                "Implementation SME"
+              ],
+              "correct_answer": "End user",
+              "prompt_en": "Warehouse staff use the new warehouse system's barcode scanners every day. Which stakeholder are they?",
+              "options_en": [
+                "Supplier",
+                "End user",
+                "Operational support",
+                "Implementation SME"
+              ],
+              "explanation_en": "They directly interact with the solution in the business process, so they are end users.",
+              "explanation": "Họ tương tác trực tiếp với solution trong quy trình kinh doanh nên là end user."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, end user có thể bao gồm ai?",
+              "options": [
+                "Chỉ khách hàng bên ngoài",
+                "Chỉ quản lý cấp cao",
+                "Chỉ nhân viên IT",
+                "Mọi người tham gia quy trình kinh doanh hoặc dùng sản phẩm/solution"
+              ],
+              "correct_answer": "Mọi người tham gia quy trình kinh doanh hoặc dùng sản phẩm/solution",
+              "prompt_en": "According to BABOK, who can end users include?",
+              "options_en": [
+                "Only external customers",
+                "Only senior managers",
+                "Only IT staff",
+                "All participants in a business process or users of the product/solution"
+              ],
+              "explanation_en": "End users can include all participants in a business process, or who use the product or solution.",
+              "explanation": "End users can include all participants in a business process, or who use the product or solution."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_4_5",
+          "node_title": "2.4.5 Implementation Subject Matter Expert",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Implementation SME là ai?",
+              "body": "Stakeholder có kiến thức chuyên môn về việc triển khai một hoặc nhiều thành phần của solution."
+            },
+            {
+              "type": "warn",
+              "title": "Không có danh sách đầy đủ",
+              "body": "Không thể liệt kê mọi vai trò implementation SME phù hợp cho mọi initiative."
+            },
+            {
+              "type": "text",
+              "title": "Vai trò thường gặp (1)",
+              "body": "Gồm:",
+              "bullets": [
+                "Project librarian",
+                "Change manager",
+                "Configuration manager",
+                "Solution architect",
+                "Developer"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Vai trò thường gặp (2)",
+              "body": "Và:",
+              "bullets": [
+                "Database administrator",
+                "Information architect",
+                "Usability analyst",
+                "Trainer",
+                "Organizational change consultant"
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Solution architect thiết kế cách tích hợp các thành phần của hệ thống mới. Theo BABOK, người này là stakeholder nào?",
+              "options": [
+                "Project manager",
+                "Implementation subject matter expert",
+                "Domain subject matter expert",
+                "Operational support"
+              ],
+              "correct_answer": "Implementation subject matter expert",
+              "prompt_en": "A solution architect designs how the new system's components integrate. Which stakeholder are they?",
+              "options_en": [
+                "Project manager",
+                "Implementation subject matter expert",
+                "Domain subject matter expert",
+                "Operational support"
+              ],
+              "explanation_en": "Solution architect is a common implementation SME role: specialized knowledge about implementing solution components.",
+              "explanation": "Solution architect là vai trò implementation SME phổ biến: có kiến thức chuyên môn về triển khai thành phần solution."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Vai trò nào KHÔNG nằm trong danh sách implementation SME phổ biến của BABOK?",
+              "options": [
+                "Help desk",
+                "Trainer",
+                "Organizational change consultant",
+                "Usability analyst"
+              ],
+              "correct_answer": "Help desk",
+              "prompt_en": "Which role is NOT in BABOK's common implementation SME list?",
+              "options_en": [
+                "Help desk",
+                "Trainer",
+                "Organizational change consultant",
+                "Usability analyst"
+              ],
+              "explanation_en": "Help desk is an operational support role. Trainer, usability analyst and organizational change consultant are implementation SMEs.",
+              "explanation": "Help desk là vai trò operational support. Trainer, usability analyst, organizational change consultant là implementation SME."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Điểm khác biệt chính giữa implementation SME và domain SME là gì?",
+              "options": [
+                "Implementation SME hiểu sâu về triển khai thành phần solution; domain SME hiểu sâu về chủ đề nghiệp vụ",
+                "Domain SME chỉ là end user",
+                "Không có khác biệt",
+                "Implementation SME luôn ở ngoài tổ chức"
+              ],
+              "correct_answer": "Implementation SME hiểu sâu về triển khai thành phần solution; domain SME hiểu sâu về chủ đề nghiệp vụ",
+              "prompt_en": "What is the main difference between an implementation SME and a domain SME?",
+              "options_en": [
+                "An implementation SME knows how to implement solution components; a domain SME knows the business topic",
+                "Domain SMEs are only end users",
+                "There is no difference",
+                "Implementation SMEs are always external"
+              ],
+              "explanation_en": "Implementation SMEs know about implementing solution components; domain SMEs know the topic relevant to the business need.",
+              "explanation": "Implementation SME: kiến thức về implementation of solution components. Domain SME: kiến thức về topic liên quan business need."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Người tập huấn cho nhân viên sử dụng hệ thống mới được BABOK xếp vào vai trò nào?",
+              "options": [
+                "Implementation SME",
+                "Regulator",
+                "End user",
+                "Customer"
+              ],
+              "correct_answer": "Implementation SME",
+              "prompt_en": "Which role does BABOK assign to the trainer who teaches staff to use the new system?",
+              "options_en": [
+                "Implementation SME",
+                "Regulator",
+                "End user",
+                "Customer"
+              ],
+              "explanation_en": "Trainer is in the list of common implementation SME roles.",
+              "explanation": "Trainer nằm trong danh sách implementation SME phổ biến."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_4_6",
+          "node_title": "2.4.6 Operational Support",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Operational support là ai?",
+              "body": "Chịu trách nhiệm quản lý và bảo trì hằng ngày một hệ thống hoặc sản phẩm."
+            },
+            {
+              "type": "warn",
+              "title": "Không có danh sách đầy đủ",
+              "body": "Không thể liệt kê mọi vai trò operational support phù hợp cho mọi initiative."
+            },
+            {
+              "type": "text",
+              "title": "Vai trò thường gặp",
+              "body": "Gồm:",
+              "bullets": [
+                "Operations analyst",
+                "Product analyst",
+                "Help desk",
+                "Release manager"
+              ]
+            },
+            {
+              "type": "tip",
+              "title": "Mẹo nhớ",
+              "body": "Xây giải pháp → implementation SME. Vận hành hằng ngày sau go-live → operational support."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Đội help desk tiếp nhận và xử lý sự cố hằng ngày của hệ thống CRM. Họ là stakeholder nào?",
+              "options": [
+                "Implementation SME",
+                "Operational support",
+                "Tester",
+                "End user"
+              ],
+              "correct_answer": "Operational support",
+              "prompt_en": "The help desk team handles daily CRM incidents. Which stakeholder are they?",
+              "options_en": [
+                "Implementation SME",
+                "Operational support",
+                "Tester",
+                "End user"
+              ],
+              "explanation_en": "Operational support handles day-to-day management and maintenance; help desk is a common role.",
+              "explanation": "Operational support chịu trách nhiệm quản lý và bảo trì hằng ngày hệ thống; help desk là vai trò phổ biến."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Vai trò nào được BABOK nêu là vai trò operational support phổ biến?",
+              "options": [
+                "Configuration manager",
+                "Developer",
+                "Solution architect",
+                "Release manager"
+              ],
+              "correct_answer": "Release manager",
+              "prompt_en": "Which role does BABOK name as a common operational support role?",
+              "options_en": [
+                "Configuration manager",
+                "Developer",
+                "Solution architect",
+                "Release manager"
+              ],
+              "explanation_en": "Operational support includes operations analyst, product analyst, help desk and release manager. The others are implementation SMEs.",
+              "explanation": "Operational support gồm operations analyst, product analyst, help desk, release manager. Các vai trò còn lại là implementation SME."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, operational support chịu trách nhiệm gì?",
+              "options": [
+                "Khởi xướng initiative và kiểm soát ngân sách",
+                "Ban hành tiêu chuẩn",
+                "Quản lý và bảo trì hằng ngày hệ thống hoặc sản phẩm",
+                "Xác minh solution đáp ứng requirement"
+              ],
+              "correct_answer": "Quản lý và bảo trì hằng ngày hệ thống hoặc sản phẩm",
+              "prompt_en": "According to BABOK, what is operational support responsible for?",
+              "options_en": [
+                "Initiating the initiative and controlling the budget",
+                "Defining standards",
+                "Day-to-day management and maintenance of a system or product",
+                "Verifying the solution meets requirements"
+              ],
+              "explanation_en": "Operational support is responsible for the day-to-day management and maintenance of a system or product.",
+              "explanation": "Operational support is responsible for the day-to-day management and maintenance of a system or product."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_4_7",
+          "node_title": "2.4.7 Project Manager",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Project manager là ai?",
+              "body": "Chịu trách nhiệm quản lý công việc cần thiết để bàn giao solution đáp ứng business need."
+            },
+            {
+              "type": "text",
+              "title": "Đảm bảo mục tiêu dự án",
+              "body": "Cân bằng các yếu tố dự án:",
+              "bullets": [
+                "Scope (phạm vi)",
+                "Budget (ngân sách)",
+                "Schedule (lịch)",
+                "Resources (nguồn lực)",
+                "Quality (chất lượng)",
+                "Risk (rủi ro)"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Vai trò thường gặp",
+              "body": "Gồm:",
+              "bullets": [
+                "Project lead",
+                "Technical lead",
+                "Product manager",
+                "Team leader"
+              ]
+            },
+            {
+              "type": "warn",
+              "title": "Đừng nhầm",
+              "body": "PM quản lý công việc và cân bằng yếu tố dự án. Sponsor mới là người cho phép công việc và kiểm soát ngân sách, phạm vi."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Ai chịu trách nhiệm cân bằng phạm vi, ngân sách, lịch, nguồn lực, chất lượng và rủi ro để đạt mục tiêu dự án?",
+              "options": [
+                "Regulator",
+                "Project manager",
+                "Business analyst",
+                "Sponsor"
+              ],
+              "correct_answer": "Project manager",
+              "prompt_en": "Who is responsible for balancing scope, budget, schedule, resources, quality and risk to meet project objectives?",
+              "options_en": [
+                "Regulator",
+                "Project manager",
+                "Business analyst",
+                "Sponsor"
+              ],
+              "explanation_en": "The project manager ensures objectives are met while balancing scope, budget, schedule, resources, quality and risk.",
+              "explanation": "Project manager ensures project objectives are met while balancing scope, budget, schedule, resources, quality, and risk."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Vai trò nào được BABOK nêu là vai trò project management phổ biến?",
+              "options": [
+                "Technical lead",
+                "Auditor",
+                "Usability analyst",
+                "Release manager"
+              ],
+              "correct_answer": "Technical lead",
+              "prompt_en": "Which role does BABOK list as a common project management role?",
+              "options_en": [
+                "Technical lead",
+                "Auditor",
+                "Usability analyst",
+                "Release manager"
+              ],
+              "explanation_en": "Common PM roles are project lead, technical lead, product manager and team leader.",
+              "explanation": "Vai trò PM phổ biến: project lead, technical lead, product manager, team leader."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Yếu tố nào KHÔNG nằm trong các yếu tố dự án mà project manager cần cân bằng theo BABOK?",
+              "options": [
+                "Scope",
+                "Quality",
+                "Giá cổ phiếu công ty",
+                "Risk"
+              ],
+              "correct_answer": "Giá cổ phiếu công ty",
+              "prompt_en": "Which is NOT one of the project factors a PM balances according to BABOK?",
+              "options_en": [
+                "Scope",
+                "Quality",
+                "The company's share price",
+                "Risk"
+              ],
+              "explanation_en": "The factors are scope, budget, schedule, resources, quality and risk. Share price is not one.",
+              "explanation": "Các yếu tố: scope, budget, schedule, resources, quality, risk. Giá cổ phiếu không có."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_4_8",
+          "node_title": "2.4.8 Regulator",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Regulator là ai?",
+              "body": "Chịu trách nhiệm xác định và thực thi tiêu chuẩn."
+            },
+            {
+              "type": "text",
+              "title": "Tiêu chuẩn áp lên solution qua",
+              "body": "Gồm:",
+              "bullets": [
+                "Luật pháp (legislation)",
+                "Tiêu chuẩn quản trị doanh nghiệp",
+                "Tiêu chuẩn kiểm toán",
+                "Tiêu chuẩn của trung tâm năng lực trong tổ chức"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Vai trò thay thế",
+              "body": "Gồm:",
+              "bullets": [
+                "Chính phủ (government)",
+                "Cơ quan quản lý (regulatory bodies)",
+                "Kiểm toán viên (auditor)"
+              ]
+            },
+            {
+              "type": "tip",
+              "title": "Lưu ý",
+              "body": "Regulator có thể ở trong tổ chức: kiểm toán nội bộ hoặc trung tâm năng lực cũng áp tiêu chuẩn."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Ngân hàng nhà nước ban hành quy định bảo mật mà hệ thống thanh toán mới phải tuân thủ. Ngân hàng nhà nước là stakeholder nào?",
+              "options": [
+                "Supplier",
+                "Sponsor",
+                "Customer",
+                "Regulator"
+              ],
+              "correct_answer": "Regulator",
+              "prompt_en": "The central bank issues security rules the new payment system must follow. Which stakeholder is the central bank?",
+              "options_en": [
+                "Supplier",
+                "Sponsor",
+                "Customer",
+                "Regulator"
+              ],
+              "explanation_en": "Regulators define and enforce standards, for example through legislation.",
+              "explanation": "Regulators are responsible for the definition and enforcement of standards, ví dụ qua legislation."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kiểm toán viên nội bộ yêu cầu hệ thống phải lưu nhật ký mọi thay đổi dữ liệu. Theo BABOK, kiểm toán viên đóng vai trò nào?",
+              "options": [
+                "Domain SME",
+                "Tester",
+                "Operational support",
+                "Regulator"
+              ],
+              "correct_answer": "Regulator",
+              "prompt_en": "An internal auditor requires the system to log every data change. What role does the auditor play in BABOK terms?",
+              "options_en": [
+                "Domain SME",
+                "Tester",
+                "Operational support",
+                "Regulator"
+              ],
+              "explanation_en": "Auditor is an alternate regulator role; standards can come from audit standards.",
+              "explanation": "Auditor là vai trò thay thế của regulator. Tiêu chuẩn có thể đến từ audit standards."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Nguồn nào KHÔNG được BABOK nêu là cách regulator áp tiêu chuẩn lên solution?",
+              "options": [
+                "Sở thích cá nhân của end user",
+                "Tiêu chuẩn quản trị doanh nghiệp",
+                "Luật pháp",
+                "Tiêu chuẩn của trung tâm năng lực trong tổ chức"
+              ],
+              "correct_answer": "Sở thích cá nhân của end user",
+              "prompt_en": "Which is NOT a way BABOK says regulators impose standards on a solution?",
+              "options_en": [
+                "End users' personal preferences",
+                "Corporate governance standards",
+                "Legislation",
+                "Standards from organizational centers of competency"
+              ],
+              "explanation_en": "Standards come from legislation, corporate governance, audit standards or organizational centers of competency.",
+              "explanation": "Tiêu chuẩn đến từ legislation, corporate governance, audit standards hoặc organizational centers of competency."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_4_9",
+          "node_title": "2.4.9 Sponsor",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Sponsor là ai?",
+              "body": "Chịu trách nhiệm khởi xướng nỗ lực xác định business need và phát triển solution đáp ứng need đó."
+            },
+            {
+              "type": "text",
+              "title": "Quyền của sponsor",
+              "body": "Sponsor:",
+              "bullets": [
+                "Cho phép (authorize) công việc được thực hiện",
+                "Kiểm soát ngân sách của initiative",
+                "Kiểm soát phạm vi của initiative"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Vai trò thay thế",
+              "body": "Executive và project sponsor."
+            },
+            {
+              "type": "tip",
+              "title": "Mẹo thi",
+              "body": "Câu hỏi về ai “phê duyệt ngân sách”, “cho phép bắt đầu”, “quyết định phạm vi” thường chọn sponsor."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Ai chịu trách nhiệm cho phép công việc được thực hiện và kiểm soát ngân sách, phạm vi của initiative?",
+              "options": [
+                "Business analyst",
+                "Sponsor",
+                "Domain SME",
+                "Project manager"
+              ],
+              "correct_answer": "Sponsor",
+              "prompt_en": "Who authorizes the work and controls the budget and scope of the initiative?",
+              "options_en": [
+                "Business analyst",
+                "Sponsor",
+                "Domain SME",
+                "Project manager"
+              ],
+              "explanation_en": "Sponsors authorize the work to be performed and control the budget and scope for the initiative.",
+              "explanation": "Sponsors authorize the work to be performed, and control the budget and scope for the initiative."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Giám đốc kinh doanh đề xuất xây hệ thống CRM mới, cấp ngân sách và quyết định phạm vi. Theo BABOK, người này là stakeholder nào?",
+              "options": [
+                "Customer",
+                "Sponsor",
+                "End user",
+                "Project manager"
+              ],
+              "correct_answer": "Sponsor",
+              "prompt_en": "The sales director proposes a new CRM, funds it, and decides its scope. Which stakeholder are they?",
+              "options_en": [
+                "Customer",
+                "Sponsor",
+                "End user",
+                "Project manager"
+              ],
+              "explanation_en": "The sponsor initiates the effort, authorizes the work, and controls budget and scope.",
+              "explanation": "Sponsor khởi xướng nỗ lực, cho phép công việc và kiểm soát ngân sách, phạm vi."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Vai trò thay thế của sponsor theo BABOK là gì?",
+              "options": [
+                "Auditor và government",
+                "Vendor và consultant",
+                "Team leader và technical lead",
+                "Executive và project sponsor"
+              ],
+              "correct_answer": "Executive và project sponsor",
+              "prompt_en": "What are the alternate roles for a sponsor in BABOK?",
+              "options_en": [
+                "Auditor and government",
+                "Vendor and consultant",
+                "Team leader and technical lead",
+                "Executive and project sponsor"
+              ],
+              "explanation_en": "Alternate roles are executive and project sponsor.",
+              "explanation": "Alternate roles are executive and project sponsor."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_4_10",
+          "node_title": "2.4.10 Supplier",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Supplier là ai?",
+              "body": "Stakeholder nằm ngoài ranh giới của một tổ chức hoặc đơn vị tổ chức."
+            },
+            {
+              "type": "text",
+              "title": "Supplier làm gì?",
+              "body": "Cung cấp sản phẩm hoặc dịch vụ cho tổ chức."
+            },
+            {
+              "type": "text",
+              "title": "Quyền và nghĩa vụ",
+              "body": "Supplier có thể có quyền và nghĩa vụ theo hợp đồng hoặc đạo đức cần được xem xét."
+            },
+            {
+              "type": "text",
+              "title": "Vai trò thay thế",
+              "body": "Gồm:",
+              "bullets": [
+                "Provider",
+                "Vendor",
+                "Consultant"
+              ]
+            },
+            {
+              "type": "warn",
+              "title": "Đừng nhầm",
+              "body": "Customer nhận sản phẩm từ enterprise. Supplier cung cấp sản phẩm cho tổ chức."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Công ty phần mềm bên ngoài cung cấp gói ERP cho doanh nghiệp. Theo BABOK, công ty này là stakeholder nào?",
+              "options": [
+                "Customer",
+                "Supplier",
+                "Implementation SME",
+                "Regulator"
+              ],
+              "correct_answer": "Supplier",
+              "prompt_en": "An outside software company provides an ERP package to the business. Which stakeholder is it?",
+              "options_en": [
+                "Customer",
+                "Supplier",
+                "Implementation SME",
+                "Regulator"
+              ],
+              "explanation_en": "A supplier is outside the organization's boundary and provides products or services; vendor is an alternate role.",
+              "explanation": "Supplier nằm ngoài ranh giới tổ chức và cung cấp sản phẩm, dịch vụ cho tổ chức; vendor là vai trò thay thế."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Đặc điểm chính phân biệt supplier với các stakeholder khác là gì?",
+              "options": [
+                "Tương tác trực tiếp với solution",
+                "Ban hành tiêu chuẩn",
+                "Nằm ngoài ranh giới của tổ chức hoặc đơn vị tổ chức",
+                "Kiểm soát ngân sách"
+              ],
+              "correct_answer": "Nằm ngoài ranh giới của tổ chức hoặc đơn vị tổ chức",
+              "prompt_en": "What mainly distinguishes a supplier from other stakeholders?",
+              "options_en": [
+                "Directly interacting with the solution",
+                "Defining standards",
+                "Being outside the boundary of the organization or organizational unit",
+                "Controlling the budget"
+              ],
+              "explanation_en": "A supplier is a stakeholder outside the boundary of a given organization or organizational unit.",
+              "explanation": "A supplier is a stakeholder outside the boundary of a given organization or organizational unit."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Vai trò nào KHÔNG phải vai trò thay thế của supplier theo BABOK?",
+              "options": [
+                "Auditor",
+                "Provider",
+                "Consultant",
+                "Vendor"
+              ],
+              "correct_answer": "Auditor",
+              "prompt_en": "Which is NOT an alternate role for a supplier in BABOK?",
+              "options_en": [
+                "Auditor",
+                "Provider",
+                "Consultant",
+                "Vendor"
+              ],
+              "explanation_en": "Supplier alternate roles are providers, vendors and consultants. Auditor is a regulator role.",
+              "explanation": "Vai trò thay thế của supplier: providers, vendors, consultants. Auditor là vai trò của regulator."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_4_11",
+          "node_title": "2.4.11 Tester",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Tester là ai?",
+              "body": "Chịu trách nhiệm xác định cách verify rằng solution đáp ứng requirement do BA xác định, và thực hiện việc verify đó."
+            },
+            {
+              "type": "text",
+              "title": "Tester còn đảm bảo",
+              "body": "Gồm:",
+              "bullets": [
+                "Solution đáp ứng tiêu chuẩn chất lượng áp dụng",
+                "Rủi ro lỗi hoặc hỏng hóc được hiểu rõ và giảm thiểu"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Vai trò thay thế",
+              "body": "Quality assurance analyst (QA)."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Ai chịu trách nhiệm xác định cách verify solution đáp ứng requirement và thực hiện việc verify?",
+              "options": [
+                "Business analyst",
+                "Regulator",
+                "Operational support",
+                "Tester"
+              ],
+              "correct_answer": "Tester",
+              "prompt_en": "Who determines how to verify that the solution meets the requirements and carries out that verification?",
+              "options_en": [
+                "Business analyst",
+                "Regulator",
+                "Operational support",
+                "Tester"
+              ],
+              "explanation_en": "Testers determine how to verify the solution meets the requirements and conduct the verification process.",
+              "explanation": "Testers determine how to verify that the solution meets the requirements and conduct the verification."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Vai trò thay thế của tester theo BABOK là gì?",
+              "options": [
+                "Release manager",
+                "Usability analyst",
+                "Auditor",
+                "Quality assurance analyst"
+              ],
+              "correct_answer": "Quality assurance analyst",
+              "prompt_en": "What is the alternate role for a tester in BABOK?",
+              "options_en": [
+                "Release manager",
+                "Usability analyst",
+                "Auditor",
+                "Quality assurance analyst"
+              ],
+              "explanation_en": "An alternate role is quality assurance analyst.",
+              "explanation": "An alternate role is quality assurance analyst."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Ngoài verify requirement, tester còn tìm cách đảm bảo điều gì?",
+              "options": [
+                "Rủi ro lỗi được hiểu rõ và giảm thiểu, và solution đáp ứng tiêu chuẩn chất lượng",
+                "Requirement được viết đúng mẫu",
+                "Người dùng được đào tạo đầy đủ",
+                "Ngân sách dự án không bị vượt"
+              ],
+              "correct_answer": "Rủi ro lỗi được hiểu rõ và giảm thiểu, và solution đáp ứng tiêu chuẩn chất lượng",
+              "prompt_en": "Besides verifying requirements, what else do testers seek to ensure?",
+              "options_en": [
+                "The risk of defects is understood and minimized, and quality standards are met",
+                "Requirements follow the template",
+                "Users are fully trained",
+                "The project budget is not exceeded"
+              ],
+              "explanation_en": "Testers also seek to ensure the solution meets quality standards and the risk of defects or failures is understood and minimized.",
+              "explanation": "Testers also seek to ensure the solution meets quality standards and that the risk of defects or failures is understood and minimized."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_5_b1",
+          "node_title": "2.5 Requirements and Designs – Bài 1: Requirement và design khác nhau thế nào",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Hoạt động chính của BA",
+              "body": "Elicit, phân tích, validate và quản lý requirement luôn được xem là hoạt động chính của BA."
+            },
+            {
+              "type": "text",
+              "title": "BA cũng làm design",
+              "body": "BA còn chịu trách nhiệm xác định design ở một mức nào đó trong initiative."
+            },
+            {
+              "type": "text",
+              "title": "Mức trách nhiệm design",
+              "body": "Thay đổi tùy perspective mà BA đang làm việc."
+            },
+            {
+              "type": "text",
+              "title": "Trọng tâm khác nhau",
+              "body": "Requirement tập trung vào need. Design tập trung vào solution."
+            },
+            {
+              "type": "warn",
+              "title": "Ranh giới không rõ",
+              "body": "Phân biệt requirement và design không phải lúc nào cũng rõ. Cùng technique được dùng để elicit, mô hình hóa và phân tích cả hai."
+            },
+            {
+              "type": "text",
+              "title": "Requirement dẫn tới design",
+              "body": "Requirement dẫn tới design, và design có thể dẫn tới phát hiện và phân tích thêm requirement. Sự chuyển trọng tâm thường rất tinh tế."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Phát biểu nào đúng về trách nhiệm design của business analyst?",
+              "options": [
+                "BA chịu trách nhiệm xác định design ở một mức nào đó; mức này tùy perspective",
+                "BA không bao giờ làm design",
+                "Chỉ BA theo Agile mới làm design",
+                "BA chịu trách nhiệm toàn bộ design chi tiết trong mọi initiative"
+              ],
+              "correct_answer": "BA chịu trách nhiệm xác định design ở một mức nào đó; mức này tùy perspective",
+              "prompt_en": "Which statement about a BA's design responsibility is correct?",
+              "options_en": [
+                "BAs are responsible for design at some level, varying by perspective",
+                "BAs never do design",
+                "Only Agile BAs do design",
+                "BAs own all detailed design on every initiative"
+              ],
+              "explanation_en": "BAs are responsible for the definition of design at some level; the level varies based on the perspective.",
+              "explanation": "BA cũng chịu trách nhiệm definition of design at some level; mức trách nhiệm varies based on the perspective."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Requirement và design khác nhau ở trọng tâm như thế nào?",
+              "options": [
+                "Requirement tập trung vào need; design tập trung vào solution",
+                "Requirement tập trung vào solution; design tập trung vào need",
+                "Requirement cho business, design chỉ cho IT",
+                "Cả hai đều tập trung vào stakeholder"
+              ],
+              "correct_answer": "Requirement tập trung vào need; design tập trung vào solution",
+              "prompt_en": "How do requirements and designs differ in focus?",
+              "options_en": [
+                "Requirements focus on the need; designs focus on the solution",
+                "Requirements focus on the solution; designs on the need",
+                "Requirements are for business, designs only for IT",
+                "Both focus on stakeholders"
+              ],
+              "explanation_en": "Requirements are focused on the need; designs are focused on the solution.",
+              "explanation": "Requirements are focused on the need; designs are focused on the solution."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Một BA nói: “Requirement và design phải dùng technique hoàn toàn khác nhau.” Theo BABOK, nhận xét nào đúng?",
+              "options": [
+                "Đúng, design cần technique riêng",
+                "Sai, design không cần technique nào",
+                "Sai, cùng technique được dùng để elicit, mô hình hóa và phân tích cả hai",
+                "Đúng, requirement chỉ dùng phỏng vấn"
+              ],
+              "correct_answer": "Sai, cùng technique được dùng để elicit, mô hình hóa và phân tích cả hai",
+              "prompt_en": "A BA says, \"Requirements and designs must use completely different techniques.\" According to BABOK, which comment is correct?",
+              "options_en": [
+                "Correct, designs need their own techniques",
+                "Incorrect, designs need no technique",
+                "Incorrect, the same techniques are used to elicit, model and analyze both",
+                "Correct, requirements use only interviews"
+              ],
+              "explanation_en": "The same techniques are used to elicit, model, and analyze both.",
+              "explanation": "The same techniques are used to elicit, model, and analyze both."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, quan hệ giữa requirement và design là gì?",
+              "options": [
+                "Requirement chỉ được viết sau khi có design cuối",
+                "Requirement dẫn tới design, và design có thể dẫn tới thêm requirement",
+                "Design luôn phải hoàn tất trước requirement",
+                "Hai thứ hoàn toàn độc lập"
+              ],
+              "correct_answer": "Requirement dẫn tới design, và design có thể dẫn tới thêm requirement",
+              "prompt_en": "According to BABOK, how are requirements and designs related?",
+              "options_en": [
+                "Requirements are written only after the final design",
+                "A requirement leads to a design, which may drive more requirements",
+                "Design must always be finished before requirements",
+                "They are completely independent"
+              ],
+              "explanation_en": "A requirement leads to a design which in turn may drive the discovery and analysis of more requirements.",
+              "explanation": "A requirement leads to a design which in turn may drive the discovery and analysis of more requirements."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_5_b2",
+          "node_title": "2.5 Requirements and Designs – Bài 2: Tính lặp và ví dụ",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Phân loại bớt quan trọng dần",
+              "body": "Khi BA hiểu sâu hơn và tiến tới đáp ứng need, việc phân loại là requirement hay design có thể bớt quan trọng."
+            },
+            {
+              "type": "text",
+              "title": "Task áp dụng cho cả hai",
+              "body": "Các task như Trace Requirements hay Specify and Model Requirements nói “requirements” nhưng ý định là bao gồm cả designs."
+            },
+            {
+              "type": "text",
+              "title": "Phức tạp và đệ quy",
+              "body": "Requirement định nghĩa design → design giúp elicit thêm requirement → requirement định nghĩa design chi tiết hơn."
+            },
+            {
+              "type": "text",
+              "title": "Bàn giao và rà soát",
+              "body": "BA có thể bàn giao requirement và design cho stakeholder khác phát triển tiếp. Dù ai hoàn thiện design, BA thường rà soát design cuối để đảm bảo khớp requirement."
+            },
+            {
+              "type": "text",
+              "title": "Ví dụ Requirement → Design (1)",
+              "body": "Bảng 2.5.1:",
+              "bullets": [
+                "Xem dữ liệu bán hàng 6 tháng của nhiều đơn vị trong một màn hình → Phác thảo dashboard",
+                "Giảm thời gian lấy và đóng gói đơn hàng → Process model",
+                "Ghi và truy cập lịch sử bệnh nhân → Mock-up màn hình với trường dữ liệu cụ thể"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Ví dụ Requirement → Design (2)",
+              "body": "Bảng 2.5.1 (tiếp):",
+              "bullets": [
+                "Xây dựng chiến lược, mục tiêu cho doanh nghiệp mới → Business Capability Model",
+                "Cung cấp thông tin bằng tiếng Anh và tiếng Pháp → Prototype hiển thị văn bản hai thứ tiếng"
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Requirement “Giảm thời gian lấy và đóng gói đơn hàng” tương ứng với design nào trong ví dụ của BABOK?",
+              "options": [
+                "Mock-up màn hình",
+                "Process model",
+                "Phác thảo dashboard",
+                "Business Capability Model"
+              ],
+              "correct_answer": "Process model",
+              "prompt_en": "In BABOK's examples, which design corresponds to the requirement \"Reduce the time to pick and pack a customer order\"?",
+              "options_en": [
+                "Screen mock-up",
+                "Process model",
+                "A dashboard sketch",
+                "Business Capability Model"
+              ],
+              "explanation_en": "Table 2.5.1: reducing pick-and-pack time → process model.",
+              "explanation": "Bảng 2.5.1: giảm thời gian pick and pack → process model."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task Trace Requirements nói về “requirements”. Theo BABOK, task này có áp dụng cho design không?",
+              "options": [
+                "Chỉ áp dụng cho design đã duyệt",
+                "Không, chỉ áp dụng cho requirement",
+                "Có, ý định là bao gồm cả design",
+                "Chỉ khi BA làm toàn bộ design"
+              ],
+              "correct_answer": "Có, ý định là bao gồm cả design",
+              "prompt_en": "Trace Requirements refers to \"requirements\". According to BABOK, does it also apply to designs?",
+              "options_en": [
+                "Only approved designs",
+                "No, only requirements",
+                "Yes, the intent is to include designs as well",
+                "Only if the BA does all design"
+              ],
+              "explanation_en": "Tasks like Trace Requirements or Specify and Model Requirements refer to requirements, but the intent is to include designs as well.",
+              "explanation": "Các task như Trace Requirements hay Specify and Model Requirements may refer to requirements, but the intent is to include designs as well."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Đội kiến trúc hoàn thiện design chi tiết sau khi BA bàn giao. BA nên làm gì theo BABOK?",
+              "options": [
+                "Viết lại toàn bộ design",
+                "Thường rà soát design cuối để đảm bảo khớp với requirement",
+                "Không cần làm gì vì đã bàn giao",
+                "Phê duyệt ngân sách cho design"
+              ],
+              "correct_answer": "Thường rà soát design cuối để đảm bảo khớp với requirement",
+              "prompt_en": "The architecture team completes the detailed design after the BA hands off. What should the BA do according to BABOK?",
+              "options_en": [
+                "Rewrite the whole design",
+                "Often review the final designs to ensure they align with the requirements",
+                "Nothing, since it was handed off",
+                "Approve the design budget"
+              ],
+              "explanation_en": "Whoever completes the designs, the BA often reviews the final designs to ensure they align with the requirements.",
+              "explanation": "Whether the BA or another role completes the designs, the BA often reviews the final designs to ensure they align with the requirements."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Requirement “Cung cấp thông tin bằng tiếng Anh và tiếng Pháp” tương ứng với design nào trong ví dụ của BABOK?",
+              "options": [
+                "Phác thảo dashboard",
+                "Business Capability Model",
+                "Prototype hiển thị văn bản bằng tiếng Anh và tiếng Pháp",
+                "Process model"
+              ],
+              "correct_answer": "Prototype hiển thị văn bản bằng tiếng Anh và tiếng Pháp",
+              "prompt_en": "In BABOK's examples, which design corresponds to \"Provide information in English and French\"?",
+              "options_en": [
+                "A dashboard sketch",
+                "A Business Capability Model",
+                "A prototype with text displayed in English and French",
+                "A process model"
+              ],
+              "explanation_en": "Table 2.5.1: bilingual information → prototype with text in English and French.",
+              "explanation": "Bảng 2.5.1: thông tin hai thứ tiếng → prototype với văn bản tiếng Anh và tiếng Pháp."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Vì sao BABOK mô tả business analysis là “phức tạp và đệ quy”?",
+              "options": [
+                "Vì requirement không bao giờ được duyệt",
+                "Vì mọi task phải làm lại từ đầu mỗi tháng",
+                "Vì requirement định nghĩa design, design lại giúp elicit thêm requirement để định nghĩa design chi tiết hơn",
+                "Vì BA phải làm cả việc của PM"
+              ],
+              "correct_answer": "Vì requirement định nghĩa design, design lại giúp elicit thêm requirement để định nghĩa design chi tiết hơn",
+              "prompt_en": "Why does BABOK describe business analysis as \"complex and recursive\"?",
+              "options_en": [
+                "Requirements are never approved",
+                "Every task restarts monthly",
+                "Requirements define designs, which help elicit more requirements for more detailed designs",
+                "BAs must also do PM work"
+              ],
+              "explanation_en": "A requirement may define a design; that design may elicit more requirements used to define more detailed designs.",
+              "explanation": "A requirement may define a design; that design may then elicit more requirements used to define more detailed designs."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_2_5_b3",
+          "node_title": "2.5 Requirements and Designs – Bài 3: Hỏi “vì sao?” và chu trình",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Stakeholder đưa ra gì?",
+              "body": "Stakeholder có thể đưa ra một need, hoặc một solution cho một need mà họ giả định."
+            },
+            {
+              "type": "text",
+              "title": "BA chuyển đổi yêu cầu",
+              "body": "BA dùng hoạt động trong các KA sau để biến yêu cầu thành requirement hoặc design:",
+              "bullets": [
+                "Elicitation and Collaboration",
+                "Strategy Analysis",
+                "Requirements Analysis and Design Definition",
+                "Solution Evaluation"
+              ]
+            },
+            {
+              "type": "tip",
+              "title": "Liên tục hỏi “Vì sao?”",
+              "body": "Dù stakeholder tập trung vào gì, giá trị của BA nằm ở việc liên tục hỏi “vì sao?”. Ví dụ: vì sao requirement hoặc design này cần để tạo value và giúp đạt mục tiêu doanh nghiệp?"
+            },
+            {
+              "type": "text",
+              "title": "Hình 2.5.1 Requirements and Design Cycle",
+              "body": "Chu trình 4 loại requirement nối với nhau bằng design:",
+              "bullets": [
+                "Business: Why do I want it?",
+                "Stakeholder: What are the needs?",
+                "Solution: What do I want?",
+                "Transition: What are the conditions?"
+              ],
+              "image": "fig_2_5_1.png"
+            },
+            {
+              "type": "text",
+              "title": "Đánh giá kết quả",
+              "body": "Từ transition requirements, bước Assess Outcomes quay lại business requirements. Chu trình tiếp tục đến khi requirement được đáp ứng."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Khách hàng nói: “Tôi muốn một dashboard màu xanh.” Theo BABOK, vai trò quan trọng nhất của BA lúc này là gì?",
+              "options": [
+                "Vẽ ngay dashboard theo yêu cầu",
+                "Chuyển cho tester",
+                "Từ chối vì đây là design, không phải requirement",
+                "Liên tục hỏi “vì sao?” để hiểu need và value phía sau"
+              ],
+              "correct_answer": "Liên tục hỏi “vì sao?” để hiểu need và value phía sau",
+              "prompt_en": "A customer says, \"I want a blue dashboard.\" According to BABOK, what is the BA's most important role now?",
+              "options_en": [
+                "Draw the dashboard immediately",
+                "Pass it to the tester",
+                "Reject it because it is a design",
+                "Keep asking \"why?\" to understand the underlying need and value"
+              ],
+              "explanation_en": "Stakeholders may present a solution to an assumed need; the BA's importance lies in continuously asking \"why?\".",
+              "explanation": "Stakeholder có thể đưa ra solution cho một need giả định. Tầm quan trọng của BA nằm ở việc continuously asking “why?”."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Trong hình Requirements and Design Cycle, loại requirement nào gắn với câu hỏi “What are the conditions?”",
+              "options": [
+                "Solution requirements",
+                "Transition requirements",
+                "Business requirements",
+                "Stakeholder requirements"
+              ],
+              "correct_answer": "Transition requirements",
+              "prompt_en": "In the Requirements and Design Cycle, which requirement type is paired with \"What are the conditions?\"",
+              "options_en": [
+                "Solution requirements",
+                "Transition requirements",
+                "Business requirements",
+                "Stakeholder requirements"
+              ],
+              "explanation_en": "Business: Why do I want it? Stakeholder: What are the needs? Solution: What do I want? Transition: What are the conditions?",
+              "explanation": "Business: Why do I want it? Stakeholder: What are the needs? Solution: What do I want? Transition: What are the conditions?"
+            },
+            {
+              "type": "multiple_choice",
+              "image": "fig_2_5_1.png",
+              "prompt": "Theo hình 2.5.1, chu trình requirement và design kết thúc khi nào?",
+              "options": [
+                "Sau đúng một vòng",
+                "Khi hết ngân sách",
+                "Khi requirement được đáp ứng",
+                "Khi sponsor ký duyệt tài liệu"
+              ],
+              "correct_answer": "Khi requirement được đáp ứng",
+              "prompt_en": "According to Figure 2.5.1, when does the requirements and design cycle end?",
+              "options_en": [
+                "After exactly one loop",
+                "When the budget runs out",
+                "When requirements are met",
+                "When the sponsor signs off"
+              ],
+              "explanation_en": "The figure states: \"Cycle continues until requirements are met.\"",
+              "explanation": "Trong hình: “Cycle continues until requirements are met.”"
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Trong hình 2.5.1, hoạt động nào nối transition requirements quay lại business requirements?",
+              "options": [
+                "Approve Requirements",
+                "Assess Outcomes",
+                "Elicitation",
+                "Design"
+              ],
+              "correct_answer": "Assess Outcomes",
+              "prompt_en": "In Figure 2.5.1, which activity links transition requirements back to business requirements?",
+              "options_en": [
+                "Approve Requirements",
+                "Assess Outcomes",
+                "Elicitation",
+                "Design"
+              ],
+              "explanation_en": "Design links the requirement types; from transition back to business it is Assess Outcomes.",
+              "explanation": "Giữa các loại requirement là Design; riêng từ transition quay về business là Assess Outcomes."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "KA nào KHÔNG được BABOK nêu là nơi chứa hoạt động giúp BA biến yêu cầu của stakeholder thành requirement hoặc design?",
+              "options": [
+                "Strategy Analysis",
+                "Solution Evaluation",
+                "Elicitation and Collaboration",
+                "Business Analysis Planning and Monitoring"
+              ],
+              "correct_answer": "Business Analysis Planning and Monitoring",
+              "prompt_en": "Which KA is NOT named as containing activities a BA uses to turn a stakeholder request into a requirement or design?",
+              "options_en": [
+                "Strategy Analysis",
+                "Solution Evaluation",
+                "Elicitation and Collaboration",
+                "Business Analysis Planning and Monitoring"
+              ],
+              "explanation_en": "BABOK names Elicitation and Collaboration, Strategy Analysis, RADD, and Solution Evaluation.",
+              "explanation": "BABOK nêu Elicitation and Collaboration, Strategy Analysis, RADD và Solution Evaluation."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "BACCM™",
+      "def": "Business Analysis Core Concept Model: khung khái niệm cho nghề BA, gồm 6 core concept ngang nhau.",
+      "cmd": "Mục 2.1",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Change",
+      "def": "Hành động chuyển đổi để đáp ứng một need; có chủ đích và được kiểm soát qua hoạt động BA.",
+      "cmd": "Mục 2.1",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Need",
+      "def": "Một vấn đề hoặc cơ hội cần được giải quyết.",
+      "cmd": "Mục 2.1",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Solution",
+      "def": "Cách cụ thể để đáp ứng một hoặc nhiều need trong một context.",
+      "cmd": "Mục 2.1",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Stakeholder",
+      "def": "Cá nhân hoặc nhóm có quan hệ với change, need hoặc solution.",
+      "cmd": "Mục 2.1, 2.4",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Value",
+      "def": "Giá trị, tầm quan trọng hoặc sự hữu ích của một thứ với stakeholder trong một context.",
+      "cmd": "Mục 2.1",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Context",
+      "def": "Hoàn cảnh ảnh hưởng tới, bị ảnh hưởng bởi và giúp hiểu về change.",
+      "cmd": "Mục 2.1",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Tangible value",
+      "def": "Giá trị đo trực tiếp, thường có yếu tố tiền tệ lớn.",
+      "cmd": "Mục 2.1",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Intangible value",
+      "def": "Giá trị đo gián tiếp, thường có yếu tố động lực, ví dụ uy tín, tinh thần nhân viên.",
+      "cmd": "Mục 2.1",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Business Analysis Information",
+      "def": "Mọi thông tin, ở mọi mức chi tiết, là input hoặc output của công việc BA.",
+      "cmd": "Mục 2.2",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Requirement",
+      "def": "Biểu diễn có thể dùng được của một need.",
+      "cmd": "Mục 2.2",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Design",
+      "def": "Biểu diễn có thể dùng được của một solution.",
+      "cmd": "Mục 2.2",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Enterprise",
+      "def": "Hệ thống gồm một hoặc nhiều tổ chức và giải pháp họ dùng để theo đuổi mục tiêu chung; ranh giới xác định theo change.",
+      "cmd": "Mục 2.2",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Organizational capability",
+      "def": "Giải pháp của enterprise: quy trình, công cụ hoặc thông tin.",
+      "cmd": "Mục 2.2",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Organization",
+      "def": "Nhóm người tự chủ dưới sự quản lý của một cá nhân hoặc hội đồng, hoạt động liên tục vì mục tiêu chung.",
+      "cmd": "Mục 2.2",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Plan",
+      "def": "Đề xuất để làm hoặc đạt điều gì đó: sự kiện, phụ thuộc, trình tự, lịch, kết quả, nguồn lực, stakeholder.",
+      "cmd": "Mục 2.2",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Risk",
+      "def": "Tác động của sự không chắc chắn lên value của change, solution hoặc enterprise.",
+      "cmd": "Mục 2.2",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Business requirement",
+      "def": "Phát biểu về goals, objectives, outcomes mô tả vì sao change được khởi xướng.",
+      "cmd": "Mục 2.3",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Stakeholder requirement",
+      "def": "Need của stakeholder phải đáp ứng để đạt business requirements; cầu nối tới solution requirements.",
+      "cmd": "Mục 2.3",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Solution requirement",
+      "def": "Năng lực và chất lượng của solution đáp ứng stakeholder requirements.",
+      "cmd": "Mục 2.3",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Functional requirement",
+      "def": "Năng lực solution phải có, xét về hành vi và thông tin nó quản lý.",
+      "cmd": "Mục 2.3",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Non-functional requirement",
+      "def": "Còn gọi quality of service requirement: điều kiện để solution vẫn hiệu quả hoặc chất lượng nó phải có.",
+      "cmd": "Mục 2.3",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Transition requirement",
+      "def": "Năng lực và điều kiện tạm thời để chuyển từ current sang future state, như chuyển đổi dữ liệu, đào tạo.",
+      "cmd": "Mục 2.3",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Customer",
+      "def": "Người dùng hoặc có thể dùng sản phẩm, dịch vụ của enterprise; có thể có quyền theo hợp đồng hoặc đạo đức.",
+      "cmd": "Mục 2.4.2",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Domain Subject Matter Expert",
+      "def": "Người có kiến thức sâu về chủ đề liên quan business need hoặc solution scope.",
+      "cmd": "Mục 2.4.3",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "End User",
+      "def": "Stakeholder tương tác trực tiếp với solution.",
+      "cmd": "Mục 2.4.4",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Implementation Subject Matter Expert",
+      "def": "Người có kiến thức chuyên môn về triển khai thành phần solution, ví dụ developer, solution architect.",
+      "cmd": "Mục 2.4.5",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Operational Support",
+      "def": "Chịu trách nhiệm quản lý và bảo trì hằng ngày hệ thống hoặc sản phẩm, ví dụ help desk.",
+      "cmd": "Mục 2.4.6",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Project Manager",
+      "def": "Quản lý công việc bàn giao solution, cân bằng scope, budget, schedule, resources, quality, risk.",
+      "cmd": "Mục 2.4.7",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Regulator",
+      "def": "Xác định và thực thi tiêu chuẩn; vai trò thay thế: government, regulatory bodies, auditor.",
+      "cmd": "Mục 2.4.8",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Sponsor",
+      "def": "Khởi xướng nỗ lực, cho phép công việc, kiểm soát ngân sách và phạm vi initiative.",
+      "cmd": "Mục 2.4.9",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Supplier",
+      "def": "Stakeholder ngoài ranh giới tổ chức, cung cấp sản phẩm hoặc dịch vụ; ví dụ vendor, consultant.",
+      "cmd": "Mục 2.4.10",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Tester",
+      "def": "Xác định cách verify solution đáp ứng requirement và thực hiện verify; vai trò thay thế: QA analyst.",
+      "cmd": "Mục 2.4.11",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Assumption",
+      "def": "Giả định; một trong những thứ stakeholder có thể là nguồn cung cấp.",
+      "cmd": "Mục 2.4",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Constraint",
+      "def": "Ràng buộc; một trong những thứ stakeholder có thể là nguồn cung cấp.",
+      "cmd": "Mục 2.4",
+      "tag": "BABOK Ch2"
+    },
+    {
+      "term": "Requirements and Design Cycle",
+      "def": "Chu trình business → stakeholder → solution → transition requirements nối bằng design, quay lại qua Assess Outcomes đến khi requirement được đáp ứng.",
+      "cmd": "Mục 2.5",
+      "tag": "BABOK Ch2"
+    }
+  ]
+}

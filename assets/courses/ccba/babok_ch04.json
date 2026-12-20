@@ -1,0 +1,2862 @@
+{
+  "course_id": "babok_v3_ch04",
+  "course_title": "BABOK® Guide v3 - Chương 4: Elicitation and Collaboration",
+  "chapters": [
+    {
+      "chapter_id": "babok_ch04",
+      "chapter_title": "Chương 4: Elicitation and Collaboration (Khơi gợi và cộng tác)",
+      "nodes": [
+        {
+          "node_id": "babok_4_0_b1",
+          "node_title": "4. Elicitation and Collaboration – Tổng quan, Bài 1: Elicitation và Collaboration là gì",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "KA này làm gì?",
+              "body": "Mô tả các task BA làm để lấy thông tin từ stakeholder và xác nhận kết quả, cùng việc giao tiếp với stakeholder khi thông tin đã tập hợp."
+            },
+            {
+              "type": "text",
+              "title": "Elicitation",
+              "body": "Rút ra (drawing forth) hoặc nhận thông tin từ stakeholder hay nguồn khác. Là con đường chính để khám phá thông tin requirement và design."
+            },
+            {
+              "type": "text",
+              "title": "Elicitation có thể là",
+              "body": "Gồm:",
+              "bullets": [
+                "Nói chuyện trực tiếp với stakeholder",
+                "Nghiên cứu chủ đề",
+                "Thử nghiệm",
+                "Đơn giản là được trao thông tin"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Collaboration",
+              "body": "Hai người trở lên cùng làm việc vì một mục tiêu chung. KA mô tả cách BA xác định và đạt đồng thuận về hiểu biết chung với mọi loại thông tin BA."
+            },
+            {
+              "type": "warn",
+              "title": "Không phải một giai đoạn",
+              "body": "Elicitation và collaboration KHÔNG bao giờ là một “phase”. Nó diễn ra liên tục chừng nào còn làm BA."
+            },
+            {
+              "type": "text",
+              "title": "Planned và unplanned",
+              "body": "Có kế hoạch: workshop, thử nghiệm, khảo sát được tổ chức trước. Không kế hoạch: trao đổi tức thời, “just in time”. Thông tin từ hoạt động không kế hoạch có thể cần khám phá sâu hơn bằng hoạt động có kế hoạch."
+            },
+            {
+              "type": "tip",
+              "title": "Không tách rời",
+              "body": "Thông tin được elicit trong mọi task có tương tác với stakeholder, và cả khi BA tự phân tích độc lập. Elicitation có thể kích hoạt thêm elicitation để lấp chỗ trống."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, phát biểu nào đúng về elicitation và collaboration?",
+              "options": [
+                "Chỉ diễn ra trước khi viết requirement",
+                "Chỉ diễn ra trong workshop",
+                "Là giai đoạn đầu tiên của dự án",
+                "Diễn ra liên tục chừng nào còn làm BA, không phải một giai đoạn"
+              ],
+              "correct_answer": "Diễn ra liên tục chừng nào còn làm BA, không phải một giai đoạn",
+              "prompt_en": "According to BABOK, which statement about elicitation and collaboration is correct?",
+              "options_en": [
+                "It only happens before writing requirements",
+                "It only happens in workshops",
+                "It is the first project phase",
+                "It is ongoing as long as BA work occurs, never a phase"
+              ],
+              "explanation_en": "Elicitation and collaboration work is never a 'phase'; it is ongoing as long as business analysis work is occurring.",
+              "explanation": "Elicitation and collaboration work is never a 'phase'; it is ongoing as long as BA work is occurring."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "BA gặp trưởng phòng ở hành lang và được kể về một vấn đề mới của quy trình. Theo BABOK, BA nên làm gì với thông tin này?",
+              "options": [
+                "Bỏ qua vì không phải hoạt động chính thức",
+                "Yêu cầu trưởng phòng gửi email chính thức rồi mới xem",
+                "Đưa thẳng vào requirement đã duyệt",
+                "Ghi nhận và có thể khám phá sâu hơn bằng một hoạt động có kế hoạch"
+              ],
+              "correct_answer": "Ghi nhận và có thể khám phá sâu hơn bằng một hoạt động có kế hoạch",
+              "prompt_en": "A department head tells the BA about a new process issue in the hallway. According to BABOK, what should the BA do?",
+              "options_en": [
+                "Ignore it because it was informal",
+                "Require a formal email first",
+                "Add it straight to approved requirements",
+                "Capture it and possibly explore it further through a planned activity"
+              ],
+              "explanation_en": "Information from an unplanned activity may require deeper exploration through a planned activity.",
+              "explanation": "Thông tin từ hoạt động unplanned có thể cần khám phá sâu hơn qua hoạt động planned."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Elicitation được định nghĩa là gì?",
+              "options": [
+                "Kiểm thử giải pháp",
+                "Phê duyệt requirement",
+                "Rút ra hoặc nhận thông tin từ stakeholder hay nguồn khác",
+                "Viết tài liệu đặc tả"
+              ],
+              "correct_answer": "Rút ra hoặc nhận thông tin từ stakeholder hay nguồn khác",
+              "prompt_en": "How is elicitation defined?",
+              "options_en": [
+                "Testing the solution",
+                "Approving requirements",
+                "Drawing forth or receiving information from stakeholders or other sources",
+                "Writing specifications"
+              ],
+              "explanation_en": "Elicitation is the drawing forth or receiving of information from stakeholders or other sources.",
+              "explanation": "Elicitation is the drawing forth or receiving of information from stakeholders or other sources."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phát biểu nào đúng về việc elicit thông tin trong BA?",
+              "options": [
+                "Chỉ diễn ra trong KA Elicitation and Collaboration",
+                "Chỉ diễn ra khi phỏng vấn",
+                "Không bao giờ dẫn tới elicitation thêm",
+                "Diễn ra cả khi tương tác với stakeholder lẫn khi BA tự phân tích độc lập"
+              ],
+              "correct_answer": "Diễn ra cả khi tương tác với stakeholder lẫn khi BA tự phân tích độc lập",
+              "prompt_en": "Which statement about eliciting information in BA is correct?",
+              "options_en": [
+                "It only happens in the Elicitation and Collaboration KA",
+                "It only happens in interviews",
+                "It never triggers more elicitation",
+                "It happens both when interacting with stakeholders and during independent analysis"
+              ],
+              "explanation_en": "Information is elicited in any task with stakeholder interaction and during independent analysis; it may trigger further elicitation.",
+              "explanation": "Information is elicited while performing any task with stakeholder interaction and during independent analytical work; elicitation may trigger more elicitation."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_4_0_b2",
+          "node_title": "4. Elicitation and Collaboration – Tổng quan, Bài 2: 5 task của knowledge area",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "4.1 Prepare for Elicitation",
+              "body": "Đảm bảo stakeholder có thông tin cần cung cấp và hiểu bản chất hoạt động. Đặt kỳ vọng chung về kết quả. Có thể gồm chuẩn bị nguồn nghiên cứu hoặc thử nghiệm."
+            },
+            {
+              "type": "text",
+              "title": "4.2 Conduct Elicitation",
+              "body": "Hiểu nhu cầu stakeholder và xác định giải pháp tiềm năng. Có thể tương tác trực tiếp, nghiên cứu hoặc thử nghiệm."
+            },
+            {
+              "type": "text",
+              "title": "4.3 Confirm Elicitation Results",
+              "body": "Đảm bảo stakeholder hiểu chung kết quả, thông tin được ghi đúng, và BA có thông tin cần tìm. So sánh với thông tin khác để tìm mâu thuẫn, thiếu sót."
+            },
+            {
+              "type": "text",
+              "title": "4.4 Communicate Business Analysis Information",
+              "body": "Cung cấp cho stakeholder thông tin họ cần, đúng lúc, ở dạng hữu ích, dùng thuật ngữ và khái niệm phù hợp."
+            },
+            {
+              "type": "text",
+              "title": "4.5 Manage Stakeholder Collaboration",
+              "body": "Làm việc với stakeholder để họ tham gia quá trình BA và để BA đạt được kết quả cần."
+            },
+            {
+              "type": "text",
+              "title": "Hình 4.0.1: Input/Output",
+              "body": "Input: Needs, BA Information, Stakeholder Engagement Approach, BA Performance Assessment. Output:",
+              "bullets": [
+                "4.1 → Elicitation Activity Plan",
+                "4.2 → Elicitation Results (unconfirmed)",
+                "4.3 → Elicitation Results (confirmed)",
+                "4.4 → BA Information (communicated)",
+                "4.5 → Stakeholder Engagement"
+              ],
+              "image": "fig_4_0_1.png"
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Output của task Conduct Elicitation là gì?",
+              "options": [
+                "Elicitation Results (confirmed)",
+                "Stakeholder Engagement",
+                "Elicitation Activity Plan",
+                "Elicitation Results (unconfirmed)"
+              ],
+              "correct_answer": "Elicitation Results (unconfirmed)",
+              "prompt_en": "What is the output of Conduct Elicitation?",
+              "options_en": [
+                "Elicitation Results (confirmed)",
+                "Stakeholder Engagement",
+                "Elicitation Activity Plan",
+                "Elicitation Results (unconfirmed)"
+              ],
+              "explanation_en": "4.2 Conduct Elicitation → Elicitation Results (unconfirmed). 4.3 produces the confirmed version.",
+              "explanation": "4.2 Conduct Elicitation → Elicitation Results (unconfirmed). 4.3 tạo bản confirmed."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào so sánh thông tin nhận được với thông tin khác để tìm mâu thuẫn hoặc thiếu sót?",
+              "options": [
+                "Manage Stakeholder Collaboration",
+                "Confirm Elicitation Results",
+                "Prepare for Elicitation",
+                "Conduct Elicitation"
+              ],
+              "correct_answer": "Confirm Elicitation Results",
+              "prompt_en": "Which task compares information received with other information to find inconsistencies or gaps?",
+              "options_en": [
+                "Manage Stakeholder Collaboration",
+                "Confirm Elicitation Results",
+                "Prepare for Elicitation",
+                "Conduct Elicitation"
+              ],
+              "explanation_en": "Confirm Elicitation Results involves comparing information to look for inconsistencies or gaps.",
+              "explanation": "Confirm Elicitation Results also involves comparing information received with other information to look for inconsistencies or gaps."
+            },
+            {
+              "type": "multiple_choice",
+              "image": "fig_4_0_1.png",
+              "prompt": "Theo hình 4.0.1, output của task Manage Stakeholder Collaboration là gì?",
+              "options": [
+                "Elicitation Activity Plan",
+                "Business Analysis Information (communicated)",
+                "Stakeholder Engagement",
+                "Stakeholder Engagement Approach"
+              ],
+              "correct_answer": "Stakeholder Engagement",
+              "prompt_en": "According to Figure 4.0.1, what is the output of Manage Stakeholder Collaboration?",
+              "options_en": [
+                "Elicitation Activity Plan",
+                "Business Analysis Information (communicated)",
+                "Stakeholder Engagement",
+                "Stakeholder Engagement Approach"
+              ],
+              "explanation_en": "4.5 → Stakeholder Engagement. The Stakeholder Engagement Approach comes from 3.2 and is an input here.",
+              "explanation": "4.5 → Stakeholder Engagement. Stakeholder Engagement Approach là output của 3.2 và là input của KA này."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào cung cấp cho stakeholder thông tin họ cần, đúng lúc, với thuật ngữ và khái niệm phù hợp?",
+              "options": [
+                "Communicate Business Analysis Information",
+                "Conduct Elicitation",
+                "Confirm Elicitation Results",
+                "Prepare for Elicitation"
+              ],
+              "correct_answer": "Communicate Business Analysis Information",
+              "prompt_en": "Which task gives stakeholders the information they need, when they need it, with the right terminology?",
+              "options_en": [
+                "Communicate Business Analysis Information",
+                "Conduct Elicitation",
+                "Confirm Elicitation Results",
+                "Prepare for Elicitation"
+              ],
+              "explanation_en": "Communicate BA Information provides needed information at the right time in a useful form.",
+              "explanation": "Communicate BA Information provides stakeholders with the information they need, at the time they need it, in a useful form."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_4_0_b3",
+          "node_title": "4. Elicitation and Collaboration – Tổng quan, Bài 3: BACCM trong knowledge area",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Bảng 4.0.1",
+              "body": "Cách áp dụng 6 core concept trong Elicitation and Collaboration."
+            },
+            {
+              "type": "text",
+              "title": "Change",
+              "body": "Dùng nhiều technique elicitation để xác định đầy đủ đặc điểm của change, gồm cả lo ngại của stakeholder. Bản thân change có thể quyết định loại và mức elicitation."
+            },
+            {
+              "type": "text",
+              "title": "Need",
+              "body": "Elicit, xác nhận và truyền đạt need cùng thông tin hỗ trợ. Vì elicitation lặp và tăng dần, hiểu biết về need có thể thay đổi theo thời gian."
+            },
+            {
+              "type": "text",
+              "title": "Solution",
+              "body": "Elicit, xác nhận và truyền đạt các đặc điểm cần thiết hoặc mong muốn của giải pháp đề xuất."
+            },
+            {
+              "type": "text",
+              "title": "Stakeholder",
+              "body": "Quản lý cộng tác với stakeholder tham gia công việc BA. Stakeholder có thể tham gia ở vai trò và thời điểm khác nhau."
+            },
+            {
+              "type": "text",
+              "title": "Value",
+              "body": "Cộng tác với stakeholder để đánh giá giá trị tương đối của thông tin elicit được, và dùng technique để xác nhận, truyền đạt giá trị đó."
+            },
+            {
+              "type": "text",
+              "title": "Context",
+              "body": "Dùng nhiều technique elicitation để xác định thông tin về context có thể ảnh hưởng change."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo bảng 4.0.1, vì sao hiểu biết về need có thể thay đổi theo thời gian?",
+              "options": [
+                "Vì need không quan trọng",
+                "Vì BA ghi chép sai",
+                "Vì stakeholder luôn đổi ý",
+                "Vì elicitation lặp lại và tăng dần"
+              ],
+              "correct_answer": "Vì elicitation lặp lại và tăng dần",
+              "prompt_en": "According to Table 4.0.1, why may the understanding of needs evolve over time?",
+              "options_en": [
+                "Because needs are unimportant",
+                "Because the BA records wrongly",
+                "Because stakeholders always change their minds",
+                "Because elicitation is iterative and incremental"
+              ],
+              "explanation_en": "As elicitation is iterative and incremental, the understanding of needs may evolve over time.",
+              "explanation": "As elicitation is iterative and incremental, the understanding of needs may evolve over time."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Với core concept Value, BA làm gì trong Elicitation and Collaboration?",
+              "options": [
+                "Phê duyệt ngân sách",
+                "Chọn giải pháp rẻ nhất",
+                "Cộng tác với stakeholder để đánh giá giá trị tương đối của thông tin elicit được",
+                "Tính ROI của dự án"
+              ],
+              "correct_answer": "Cộng tác với stakeholder để đánh giá giá trị tương đối của thông tin elicit được",
+              "prompt_en": "For the Value concept, what does the BA do in Elicitation and Collaboration?",
+              "options_en": [
+                "Approve the budget",
+                "Pick the cheapest solution",
+                "Collaborate with stakeholders to assess the relative value of elicited information",
+                "Calculate project ROI"
+              ],
+              "explanation_en": "Value: collaborate with stakeholders to assess the relative value of information provided through elicitation.",
+              "explanation": "Value: collaborate with stakeholders to assess the relative value of information provided through elicitation."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Với core concept Change, điều gì có thể quyết định loại và mức độ elicitation?",
+              "options": [
+                "Số lượng tester",
+                "Sở thích của BA",
+                "Bản thân change",
+                "Ngân sách marketing"
+              ],
+              "correct_answer": "Bản thân change",
+              "prompt_en": "For the Change concept, what may determine the types and extent of elicitation?",
+              "options_en": [
+                "The number of testers",
+                "The BA's preference",
+                "The change itself",
+                "The marketing budget"
+              ],
+              "explanation_en": "The change itself may determine the appropriate types and extent of elicitation and collaboration.",
+              "explanation": "The change itself may determine the appropriate types and extent of elicitation and collaboration."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Với core concept Stakeholder, phát biểu nào đúng trong KA này?",
+              "options": [
+                "Chỉ sponsor tham gia elicitation",
+                "Stakeholder có thể tham gia ở vai trò và thời điểm khác nhau trong change",
+                "Mọi stakeholder tham gia cùng lúc ngay từ đầu",
+                "Stakeholder không cần được quản lý"
+              ],
+              "correct_answer": "Stakeholder có thể tham gia ở vai trò và thời điểm khác nhau trong change",
+              "prompt_en": "For the Stakeholder concept, which statement is correct in this KA?",
+              "options_en": [
+                "Only the sponsor joins elicitation",
+                "Stakeholders may participate in different roles and at different times",
+                "All stakeholders join at once at the start",
+                "Stakeholders need no management"
+              ],
+              "explanation_en": "All stakeholders may participate in different roles and at different times during a change.",
+              "explanation": "All stakeholders may participate in different roles and at different times during a change."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_4_1_b1",
+          "node_title": "4.1 Prepare for Elicitation – Bài 1: Purpose, Description, Inputs, Outputs",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Purpose",
+              "body": "Hiểu phạm vi hoạt động elicitation, chọn technique phù hợp, và lên kế hoạch (hoặc mua sắm) tài liệu, nguồn lực hỗ trợ."
+            },
+            {
+              "type": "text",
+              "title": "Description",
+              "body": "BA xác định kết quả mong muốn của hoạt động, xét stakeholder liên quan và mục tiêu initiative. Gồm:",
+              "bullets": [
+                "Sản phẩm sẽ tạo từ kết quả elicitation",
+                "Technique phù hợp nhất",
+                "Hậu cần (logistics)",
+                "Tài liệu hỗ trợ",
+                "Hoàn cảnh để thúc đẩy cộng tác"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Input: Needs",
+              "body": "Định hướng phạm vi và mục đích elicitation. Để bắt đầu phải có một need nào đó, dù chưa được elicit hay hiểu đầy đủ."
+            },
+            {
+              "type": "text",
+              "title": "Input: Stakeholder Engagement Approach",
+              "body": "Hiểu nhu cầu giao tiếp, cộng tác của stakeholder giúp chuẩn bị sự kiện elicitation phù hợp."
+            },
+            {
+              "type": "text",
+              "title": "Hình 4.1.1",
+              "body": "Guidelines: BA Approach, Business Objectives, Existing BA Information, Potential Value. Output dùng cho 4.2 và 4.3.",
+              "image": "fig_4_1_1.png"
+            },
+            {
+              "type": "text",
+              "title": "Guidelines and Tools",
+              "body": "Gồm:",
+              "bullets": [
+                "BA Approach: chiến lược chung, phương pháp, stakeholder, thời điểm, định dạng kết quả",
+                "Business Objectives: hướng đi tới future state",
+                "Existing BA Information: hiểu rõ mục tiêu elicitation",
+                "Potential Value: giá trị khi đạt future state, giúp định hình sự kiện"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Output: Elicitation Activity Plan",
+              "body": "Dùng cho từng hoạt động elicitation. Gồm logistics, phạm vi, technique đã chọn và tài liệu hỗ trợ."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Mục đích của Prepare for Elicitation là gì?",
+              "options": [
+                "Thực hiện phỏng vấn stakeholder",
+                "Xác nhận kết quả elicitation",
+                "Hiểu phạm vi hoạt động, chọn technique phù hợp và chuẩn bị tài liệu, nguồn lực hỗ trợ",
+                "Phê duyệt requirement"
+              ],
+              "correct_answer": "Hiểu phạm vi hoạt động, chọn technique phù hợp và chuẩn bị tài liệu, nguồn lực hỗ trợ",
+              "prompt_en": "What is the purpose of Prepare for Elicitation?",
+              "options_en": [
+                "Interview stakeholders",
+                "Confirm elicitation results",
+                "Understand the activity's scope, select techniques, and plan supporting materials and resources",
+                "Approve requirements"
+              ],
+              "explanation_en": "The purpose is to understand the scope, select techniques, and plan for or procure supporting materials and resources.",
+              "explanation": "Purpose: understand the scope of the elicitation activity, select techniques, and plan for (or procure) supporting materials and resources."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Output Elicitation Activity Plan KHÔNG bao gồm nội dung nào?",
+              "options": [
+                "Tài liệu hỗ trợ",
+                "Logistics",
+                "Kết quả elicitation đã xác nhận",
+                "Technique đã chọn"
+              ],
+              "correct_answer": "Kết quả elicitation đã xác nhận",
+              "prompt_en": "What does the Elicitation Activity Plan NOT include?",
+              "options_en": [
+                "Supporting materials",
+                "Logistics",
+                "Confirmed elicitation results",
+                "Selected techniques"
+              ],
+              "explanation_en": "The plan includes logistics, scope, techniques and supporting materials. Confirmed results come from 4.3.",
+              "explanation": "Plan gồm logistics, scope, selected techniques, supporting materials. Kết quả đã xác nhận là output của 4.3."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Need chưa được hiểu đầy đủ. BA có thể bắt đầu chuẩn bị elicitation không?",
+              "options": [
+                "Có, chỉ cần tồn tại một need nào đó, dù chưa được elicit đầy đủ",
+                "Không, phải hiểu đầy đủ need trước",
+                "Không, cần requirement đã duyệt",
+                "Chỉ khi sponsor viết need ra giấy"
+              ],
+              "correct_answer": "Có, chỉ cần tồn tại một need nào đó, dù chưa được elicit đầy đủ",
+              "prompt_en": "The need is not fully understood. Can the BA start preparing for elicitation?",
+              "options_en": [
+                "Yes, some need must exist even if not fully elicited",
+                "No, the need must be fully understood",
+                "No, approved requirements are needed",
+                "Only if the sponsor writes it down"
+              ],
+              "explanation_en": "There must be some need that exists, even if it has not yet been fully elicited or understood.",
+              "explanation": "To get started there must be some need that exists, even if it has not yet been fully elicited or understood."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Guideline nào mô tả giá trị sẽ đạt được khi triển khai future state và có thể dùng để định hình sự kiện elicitation?",
+              "options": [
+                "Existing Business Analysis Information",
+                "Potential Value",
+                "Business Analysis Approach",
+                "Business Objectives"
+              ],
+              "correct_answer": "Potential Value",
+              "prompt_en": "Which guideline describes the value of the proposed future state and can shape elicitation events?",
+              "options_en": [
+                "Existing Business Analysis Information",
+                "Potential Value",
+                "Business Analysis Approach",
+                "Business Objectives"
+              ],
+              "explanation_en": "Potential Value describes the value to be realized by the future state and can shape elicitation events.",
+              "explanation": "Potential Value describes the value to be realized by implementing the future state and can shape elicitation events."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_4_1_b2",
+          "node_title": "4.1 Prepare for Elicitation – Bài 2: .1 Scope of Elicitation và .2 Select Techniques",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": ".1 Hiểu phạm vi elicitation (1)",
+              "body": "Để xác định loại thông tin cần tìm và technique, BA xét:",
+              "bullets": [
+                "Lĩnh vực kinh doanh",
+                "Văn hóa, môi trường công ty",
+                "Vị trí stakeholder",
+                "Stakeholder tham gia và động lực nhóm",
+                "Output mà hoạt động sẽ đóng góp"
+              ]
+            },
+            {
+              "type": "text",
+              "title": ".1 Hiểu phạm vi elicitation (2)",
+              "body": "Và:",
+              "bullets": [
+                "Kỹ năng của BA",
+                "Hoạt động elicitation khác bổ trợ",
+                "Chiến lược hoặc solution approach",
+                "Phạm vi solution tương lai",
+                "Nguồn thông tin có thể có"
+              ]
+            },
+            {
+              "type": "tip",
+              "title": "Vì sao cần hiểu phạm vi?",
+              "body": "Giúp BA phản ứng khi hoạt động lệch phạm vi, nhận ra khi thiếu người, tài liệu, và biết khi nào hoạt động đã xong."
+            },
+            {
+              "type": "text",
+              "title": ".2 Chọn technique",
+              "body": "Thường dùng nhiều technique. Tùy chi phí, thời gian, nguồn thông tin, văn hóa tổ chức, kết quả mong muốn, nhu cầu, thời gian và vị trí stakeholder."
+            },
+            {
+              "type": "text",
+              "title": "Khi chọn technique, BA xét",
+              "body": "Gồm:",
+              "bullets": [
+                "Technique thường dùng trong initiative tương tự",
+                "Technique phù hợp riêng tình huống",
+                "Task cần để chuẩn bị, thực hiện, hoàn tất từng technique"
+              ]
+            },
+            {
+              "type": "warn",
+              "title": "Điều chỉnh khi cần",
+              "body": "Tình huống thay đổi có thể buộc BA thay technique. Hiểu rộng nhiều technique giúp BA thích ứng."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Giữa buổi workshop, nhóm bắt đầu bàn sang chủ đề ngoài phạm vi. Việc BA đã hiểu rõ phạm vi elicitation giúp gì?",
+              "options": [
+                "Không giúp gì",
+                "Giúp kéo dài workshop",
+                "Giúp BA nhận ra và phản ứng khi hoạt động lệch phạm vi",
+                "Giúp bỏ qua stakeholder"
+              ],
+              "correct_answer": "Giúp BA nhận ra và phản ứng khi hoạt động lệch phạm vi",
+              "prompt_en": "Mid-workshop, the group drifts off-topic. How does a clear understanding of elicitation scope help?",
+              "options_en": [
+                "It doesn't help",
+                "It extends the workshop",
+                "It helps the BA notice and respond when the activity strays",
+                "It lets the BA skip stakeholders"
+              ],
+              "explanation_en": "Understanding the scope allows BAs to respond if the activity strays from the intended scope.",
+              "explanation": "Understanding the scope allows BAs to respond if the activity strays from the intended scope."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phát biểu nào đúng về số lượng technique trong một hoạt động elicitation?",
+              "options": [
+                "Trong đa số trường hợp, nhiều technique được dùng",
+                "Technique do sponsor chọn",
+                "Chỉ được dùng một technique",
+                "Phải dùng mọi technique có trong BABOK"
+              ],
+              "correct_answer": "Trong đa số trường hợp, nhiều technique được dùng",
+              "prompt_en": "Which statement about the number of techniques in an elicitation activity is correct?",
+              "options_en": [
+                "In most cases, multiple techniques are used",
+                "The sponsor picks techniques",
+                "Only one technique is allowed",
+                "All BABOK techniques must be used"
+              ],
+              "explanation_en": "In most cases, multiple techniques are used during an elicitation activity.",
+              "explanation": "In most cases, multiple techniques are used during an elicitation activity."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Yếu tố nào KHÔNG được BABOK nêu khi xét phạm vi elicitation?",
+              "options": [
+                "Vị trí stakeholder",
+                "Màu sắc logo công ty",
+                "Kỹ năng của BA",
+                "Văn hóa và môi trường công ty"
+              ],
+              "correct_answer": "Màu sắc logo công ty",
+              "prompt_en": "Which is NOT a BABOK consideration for the scope of elicitation?",
+              "options_en": [
+                "Stakeholder locations",
+                "The company logo colour",
+                "The BA's skills",
+                "Corporate culture and environment"
+              ],
+              "explanation_en": "Scope considers domain, culture, locations, group dynamics, outputs, BA skills, other activities, strategy, future scope and sources.",
+              "explanation": "Phạm vi xét business domain, culture, locations, group dynamics, outputs, BA skills, other activities, strategy, future scope, sources."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Stakeholder đột ngột chuyển sang làm việc từ xa nên workshop trực tiếp không còn khả thi. BA nên làm gì?",
+              "options": [
+                "Hủy elicitation",
+                "Điều chỉnh, chọn technique phù hợp hơn với tình huống mới",
+                "Chờ stakeholder quay lại văn phòng",
+                "Giữ nguyên kế hoạch"
+              ],
+              "correct_answer": "Điều chỉnh, chọn technique phù hợp hơn với tình huống mới",
+              "prompt_en": "Stakeholders suddenly go remote, so the in-person workshop is no longer feasible. What should the BA do?",
+              "options_en": [
+                "Cancel elicitation",
+                "Adjust by choosing techniques better suited to the new situation",
+                "Wait for stakeholders to return",
+                "Keep the plan"
+              ],
+              "explanation_en": "The BA may need to adjust initial selections by incorporating more appropriate techniques.",
+              "explanation": "Due to changing dynamics, the BA may be required to adjust the initial selections by incorporating more appropriate techniques."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_4_1_b3",
+          "node_title": "4.1 Prepare for Elicitation – Bài 3: .3 Logistics, .4 Supporting Material, .5 Prepare Stakeholders",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": ".3 Set Up Logistics",
+              "body": "Lên trước mỗi hoạt động:",
+              "bullets": [
+                "Mục tiêu hoạt động",
+                "Người tham gia và vai trò",
+                "Nguồn lực: người, phòng, công cụ",
+                "Địa điểm, kênh giao tiếp",
+                "Technique",
+                "Ngôn ngữ nói và viết của stakeholder"
+              ]
+            },
+            {
+              "type": "tip",
+              "title": "Agenda",
+              "body": "Có thể cần tạo agenda nếu có stakeholder khác tham gia."
+            },
+            {
+              "type": "text",
+              "title": ".4 Secure Supporting Material",
+              "body": "Xác định nguồn thông tin cần: người, hệ thống, dữ liệu lịch sử, tài liệu như tài liệu hệ thống, business rule, chính sách, quy định, hợp đồng; cả bản nháp model phân tích."
+            },
+            {
+              "type": "text",
+              "title": "Thử nghiệm mới",
+              "body": "Có thể cần lên kế hoạch thêm nếu dùng công cụ, thiết bị hoặc technique mới để thử nghiệm."
+            },
+            {
+              "type": "text",
+              "title": ".5 Prepare Stakeholders",
+              "body": "BA có thể cần hướng dẫn stakeholder cách technique hoạt động hoặc thông tin cần. Giải thích cả cho người không tham gia để họ tin vào kết quả."
+            },
+            {
+              "type": "warn",
+              "title": "Stakeholder khó hợp tác",
+              "body": "Họ có thể không hợp tác nếu thấy không khớp mục tiêu riêng, không hiểu mục đích hoặc bối rối về quy trình. BA cần đảm bảo có sự đồng thuận (buy-in) của mọi stakeholder cần thiết."
+            },
+            {
+              "type": "text",
+              "title": "Chuẩn bị trước",
+              "body": "Có thể nhờ stakeholder đọc trước tài liệu, gửi agenda trước. Nghiên cứu một mình thì không cần chuẩn bị stakeholder khác."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Trong buổi elicitation, một trưởng nhóm im lặng và phản đối vì không hiểu mục đích buổi họp. Theo BABOK, đáng lẽ BA nên làm gì khi chuẩn bị?",
+              "options": [
+                "Thêm nhiều slide hơn",
+                "Không mời người đó",
+                "Chuẩn bị stakeholder: giải thích mục đích, quy trình và đảm bảo buy-in",
+                "Rút ngắn buổi họp"
+              ],
+              "correct_answer": "Chuẩn bị stakeholder: giải thích mục đích, quy trình và đảm bảo buy-in",
+              "prompt_en": "In an elicitation session, a team lead is silent and resistant because they don't understand the purpose. What should the BA have done in preparation?",
+              "options_en": [
+                "Add more slides",
+                "Not invite them",
+                "Prepare stakeholders: explain the purpose and process and secure buy-in",
+                "Shorten the meeting"
+              ],
+              "explanation_en": "Stakeholders may be unresponsive if they don't understand the purpose; the BA should ensure buy-in when preparing.",
+              "explanation": "Stakeholders may be unresponsive if they don't understand the purpose; the BA should ensure buy-in from all necessary stakeholders."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Yếu tố nào KHÔNG thuộc logistics của một hoạt động elicitation theo BABOK?",
+              "options": [
+                "Người tham gia và vai trò",
+                "Ngôn ngữ của stakeholder",
+                "Ngân sách marketing năm sau",
+                "Kênh giao tiếp"
+              ],
+              "correct_answer": "Ngân sách marketing năm sau",
+              "prompt_en": "Which is NOT part of an elicitation activity's logistics per BABOK?",
+              "options_en": [
+                "Participants and roles",
+                "Stakeholder languages",
+                "Next year's marketing budget",
+                "Communication channels"
+              ],
+              "explanation_en": "Logistics include goals, participants and roles, resources, locations, channels, techniques and languages.",
+              "explanation": "Logistics gồm goals, participants/roles, resources, locations, channels, techniques, languages."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "BA tự nghiên cứu báo cáo ngành một mình. Theo BABOK, có cần bước chuẩn bị stakeholder không?",
+              "options": [
+                "Có, luôn bắt buộc",
+                "Không nhất thiết, vì nghiên cứu một mình không cần chuẩn bị stakeholder khác",
+                "Có, phải có workshop trước",
+                "Có, phải gửi agenda cho sponsor"
+              ],
+              "correct_answer": "Không nhất thiết, vì nghiên cứu một mình không cần chuẩn bị stakeholder khác",
+              "prompt_en": "The BA researches industry reports alone. Per BABOK, is preparing stakeholders needed?",
+              "options_en": [
+                "Yes, always",
+                "Not necessarily; solo research may not require preparing others",
+                "Yes, hold a workshop first",
+                "Yes, send an agenda to the sponsor"
+              ],
+              "explanation_en": "Elicitation through research may be solo and not require preparing other stakeholders.",
+              "explanation": "Eliciting through research or exploration may be a solo activity and not require preparing other stakeholders."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Thứ nào có thể là supporting material cho một hoạt động elicitation?",
+              "options": [
+                "Bản nháp model phân tích và tài liệu hệ thống hiện có",
+                "Kết quả elicitation đã xác nhận của dự án khác chưa liên quan",
+                "Kế hoạch nghỉ phép",
+                "Bảng lương"
+              ],
+              "correct_answer": "Bản nháp model phân tích và tài liệu hệ thống hiện có",
+              "prompt_en": "What can be supporting material for an elicitation activity?",
+              "options_en": [
+                "Draft analysis models and existing system documents",
+                "Unrelated confirmed results from another project",
+                "Leave schedules",
+                "Payroll"
+              ],
+              "explanation_en": "Supporting materials include people, systems, historical data, documents, and draft analysis models.",
+              "explanation": "Supporting materials include people, systems, historical data, documents, and draft analysis models."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_4_1_b4",
+          "node_title": "4.1 Prepare for Elicitation – Bài 4: Techniques và Stakeholders",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Technique (1)",
+              "body": "Gồm:",
+              "bullets": [
+                "Brainstorming, Mind Mapping: cùng thống nhất nguồn thông tin và technique hiệu quả",
+                "Data Mining: tìm thông tin, mẫu cần điều tra thêm",
+                "Document Analysis: đánh giá nguồn tài liệu hỗ trợ",
+                "Estimation: ước thời gian, công sức, chi phí elicitation"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Technique (2)",
+              "body": "Gồm:",
+              "bullets": [
+                "Interviews: tìm lo ngại về kế hoạch elicitation, xin quyền tiến hành",
+                "Risk Analysis and Management: tình huống có thể phá hỏng elicitation; điều chỉnh để tránh, chuyển giao, giảm nhẹ",
+                "Stakeholder List, Map, or Personas: ai cần hỏi, ai tham gia, vai trò"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Stakeholder",
+              "body": "Gồm:",
+              "bullets": [
+                "Domain SME: cung cấp tài liệu, gợi ý nguồn khác; giúp sắp xếp nghiên cứu, thử nghiệm",
+                "Project Manager: đảm bảo có đúng người và nguồn lực",
+                "Sponsor: có quyền duyệt hoặc từ chối sự kiện elicitation, yêu cầu stakeholder cụ thể tham gia"
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Ai có quyền phê duyệt hoặc từ chối một sự kiện elicitation đã lên kế hoạch?",
+              "options": [
+                "Domain SME",
+                "Sponsor",
+                "Project Manager",
+                "End User"
+              ],
+              "correct_answer": "Sponsor",
+              "prompt_en": "Who has the authority to approve or deny a planned elicitation event?",
+              "options_en": [
+                "Domain SME",
+                "Sponsor",
+                "Project Manager",
+                "End User"
+              ],
+              "explanation_en": "The sponsor can approve or deny a planned elicitation event and require specific stakeholders to participate.",
+              "explanation": "Sponsor has the authority to approve or deny a planned elicitation event and require participation of specific stakeholders."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Technique nào được dùng để ước tính thời gian, công sức và chi phí cho elicitation?",
+              "options": [
+                "Data Mining",
+                "Mind Mapping",
+                "Estimation",
+                "Document Analysis"
+              ],
+              "correct_answer": "Estimation",
+              "prompt_en": "Which technique estimates the time, effort and cost of elicitation?",
+              "options_en": [
+                "Data Mining",
+                "Mind Mapping",
+                "Estimation",
+                "Document Analysis"
+              ],
+              "explanation_en": "Estimation estimates the time, effort and cost of elicitation.",
+              "explanation": "Estimation used to estimate time, effort and associated cost of elicitation."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Khi chuẩn bị elicitation, project manager có vai trò gì?",
+              "options": [
+                "Duyệt nội dung requirement",
+                "Viết agenda",
+                "Trực tiếp phỏng vấn stakeholder",
+                "Đảm bảo có đúng người và nguồn lực để thực hiện elicitation"
+              ],
+              "correct_answer": "Đảm bảo có đúng người và nguồn lực để thực hiện elicitation",
+              "prompt_en": "When preparing for elicitation, what is the project manager's role?",
+              "options_en": [
+                "Approve requirement content",
+                "Write the agenda",
+                "Interview stakeholders",
+                "Ensure the right people and resources are available"
+              ],
+              "explanation_en": "The project manager ensures the appropriate people and resources are available.",
+              "explanation": "Project Manager ensures that the appropriate people and resources are available."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, khi Risk Analysis and Management phát hiện rủi ro nghiêm trọng cho elicitation, kế hoạch nên được điều chỉnh thế nào?",
+              "options": [
+                "Chỉ báo cáo cho regulator",
+                "Để tránh, chuyển giao hoặc giảm nhẹ các rủi ro nghiêm trọng nhất",
+                "Giữ nguyên kế hoạch",
+                "Hủy toàn bộ initiative"
+              ],
+              "correct_answer": "Để tránh, chuyển giao hoặc giảm nhẹ các rủi ro nghiêm trọng nhất",
+              "prompt_en": "Per BABOK, when risk analysis finds serious risks to elicitation, how should plans be adjusted?",
+              "options_en": [
+                "Only report to the regulator",
+                "To avoid, transfer, or mitigate the most serious risks",
+                "Keep the plan",
+                "Cancel the initiative"
+              ],
+              "explanation_en": "Plans should be adjusted to avoid, transfer, or mitigate the most serious risks.",
+              "explanation": "Plans should be adjusted to avoid, transfer, or mitigate the most serious risks."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_4_2_b1",
+          "node_title": "4.2 Conduct Elicitation – Bài 1: Purpose, 3 loại elicitation, Inputs, Outputs",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Purpose",
+              "body": "Rút ra, khám phá và xác định thông tin liên quan đến change."
+            },
+            {
+              "type": "text",
+              "title": "Collaborative",
+              "body": "Tương tác trực tiếp với stakeholder, dựa vào kinh nghiệm, chuyên môn và đánh giá của họ."
+            },
+            {
+              "type": "text",
+              "title": "Research",
+              "body": "Khám phá, nghiên cứu có hệ thống thông tin từ nguồn mà stakeholder không trực tiếp biết. Có thể gồm phân tích dữ liệu lịch sử để tìm xu hướng."
+            },
+            {
+              "type": "text",
+              "title": "Experiments",
+              "body": "Tìm thông tin không thể biết nếu không có thử nghiệm có kiểm soát. Gồm nghiên cứu quan sát, proof of concept, prototype."
+            },
+            {
+              "type": "text",
+              "title": "Stakeholder cộng tác bằng cách",
+              "body": "Gồm:",
+              "bullets": [
+                "Tham gia, tương tác trong hoạt động",
+                "Nghiên cứu, góp ý về tài liệu, hệ thống, model, giao diện"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Input: Elicitation Activity Plan",
+              "body": "Gồm hoạt động, technique, logistics (ngày, giờ, địa điểm, nguồn lực, agenda), phạm vi và nguồn thông tin nền."
+            },
+            {
+              "type": "text",
+              "title": "Hình 4.2.1",
+              "body": "Guidelines: BA Approach, Existing BA Information, Stakeholder Engagement Approach, Supporting Materials. Output dùng cho 4.3.",
+              "image": "fig_4_2_1.png"
+            },
+            {
+              "type": "text",
+              "title": "Output",
+              "body": "Elicitation Results (unconfirmed): thông tin ghi nhận ở định dạng riêng của hoạt động elicitation."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "BA phân tích dữ liệu bán hàng 3 năm để tìm xu hướng mà stakeholder chưa biết. Đây là loại elicitation nào?",
+              "options": [
+                "Observation",
+                "Collaborative",
+                "Research",
+                "Experiments"
+              ],
+              "correct_answer": "Research",
+              "prompt_en": "The BA analyzes 3 years of sales data to find trends stakeholders don't know. Which type of elicitation is this?",
+              "options_en": [
+                "Observation",
+                "Collaborative",
+                "Research",
+                "Experiments"
+              ],
+              "explanation_en": "Research includes analysis of historical data to identify trends.",
+              "explanation": "Research: systematically studying information from sources not directly known by stakeholders, including historical data analysis."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Nhóm xây proof of concept để kiểm tra một thuật toán gợi ý có thật sự tăng doanh số không. Đây là loại elicitation nào?",
+              "options": [
+                "Document analysis",
+                "Collaborative",
+                "Experiments",
+                "Research"
+              ],
+              "correct_answer": "Experiments",
+              "prompt_en": "The team builds a proof of concept to test whether a recommendation algorithm really boosts sales. Which type of elicitation is this?",
+              "options_en": [
+                "Document analysis",
+                "Collaborative",
+                "Experiments",
+                "Research"
+              ],
+              "explanation_en": "Experiments identify information that can't be known without a controlled test, including proofs of concept.",
+              "explanation": "Experiments identify information that could not be known without a controlled test; include proofs of concept and prototypes."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Elicitation collaborative dựa vào điều gì?",
+              "options": [
+                "Dữ liệu lịch sử",
+                "Kinh nghiệm, chuyên môn và đánh giá của stakeholder",
+                "Thử nghiệm có kiểm soát",
+                "Báo cáo ngành"
+              ],
+              "correct_answer": "Kinh nghiệm, chuyên môn và đánh giá của stakeholder",
+              "prompt_en": "What does collaborative elicitation rely on?",
+              "options_en": [
+                "Historical data",
+                "Stakeholders' experience, expertise and judgment",
+                "Controlled tests",
+                "Industry reports"
+              ],
+              "explanation_en": "Collaborative elicitation relies on stakeholders' experiences, expertise, and judgment.",
+              "explanation": "Collaborative elicitation involves direct interaction with stakeholders and relies on their experiences, expertise, and judgment."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Mục đích của Conduct Elicitation là gì?",
+              "options": [
+                "Quản lý quan hệ stakeholder",
+                "Rút ra, khám phá và xác định thông tin liên quan đến change",
+                "Lên kế hoạch hậu cần cho elicitation",
+                "Xác nhận thông tin đã thu thập"
+              ],
+              "correct_answer": "Rút ra, khám phá và xác định thông tin liên quan đến change",
+              "prompt_en": "What is the purpose of Conduct Elicitation?",
+              "options_en": [
+                "Manage stakeholder relationships",
+                "Draw out, explore, and identify information relevant to the change",
+                "Plan elicitation logistics",
+                "Confirm gathered information"
+              ],
+              "explanation_en": "The purpose is to draw out, explore, and identify information relevant to the change.",
+              "explanation": "Purpose: draw out, explore, and identify information relevant to the change."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Vì sao cần thử nghiệm (experiments) trong elicitation?",
+              "options": [
+                "Vì phỏng vấn tốn kém",
+                "Vì stakeholder không hợp tác",
+                "Vì có thông tin không thể rút ra từ người hay tài liệu do chưa ai biết",
+                "Vì BABOK bắt buộc"
+              ],
+              "correct_answer": "Vì có thông tin không thể rút ra từ người hay tài liệu do chưa ai biết",
+              "prompt_en": "Why use experiments in elicitation?",
+              "options_en": [
+                "Interviews are expensive",
+                "Stakeholders won't cooperate",
+                "Some information can't come from people or documents because it is unknown",
+                "BABOK mandates it"
+              ],
+              "explanation_en": "Some information cannot be drawn from people or documents because it is unknown; experiments help discover it.",
+              "explanation": "Some information cannot be drawn from people or documents because it is unknown; experiments can discover it."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_4_2_b2",
+          "node_title": "4.2 Conduct Elicitation – Bài 2: .1 Guide Elicitation Activity và .2 Capture Outcomes",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": ".1 Dẫn dắt hoạt động",
+              "body": "Hiểu cách biểu diễn thông tin đã định khi lập kế hoạch giúp hoạt động tập trung tạo đúng thông tin ở đúng mức chi tiết."
+            },
+            {
+              "type": "text",
+              "title": "BA xét (1)",
+              "body": "Gồm:",
+              "bullets": [
+                "Mục tiêu, agenda của hoạt động",
+                "Phạm vi change",
+                "Dạng output sẽ tạo",
+                "Representation khác mà kết quả hỗ trợ"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "BA xét (2)",
+              "body": "Gồm:",
+              "bullets": [
+                "Output tích hợp với điều đã biết thế nào",
+                "Ai cung cấp thông tin",
+                "Ai dùng thông tin",
+                "Thông tin sẽ được dùng thế nào"
+              ]
+            },
+            {
+              "type": "tip",
+              "title": "Giữ đúng hướng",
+              "body": "Khi stakeholder bàn ngoài phạm vi, BA nhận ra ngay để chọn: ghi nhận rồi tiếp tục, hoặc dẫn cuộc trao đổi theo hướng khác."
+            },
+            {
+              "type": "text",
+              "title": "Khi nào dừng?",
+              "body": "BA dùng các yếu tố trên để xác định khi nào đã elicit đủ và dừng hoạt động."
+            },
+            {
+              "type": "text",
+              "title": ".2 Ghi nhận kết quả",
+              "body": "Elicitation thường lặp, diễn ra qua nhiều buổi song song hoặc nối tiếp. Ghi lại kết quả để tham chiếu và dùng sau."
+            },
+            {
+              "type": "warn",
+              "title": "Hoạt động không kế hoạch",
+              "body": "Kết quả từ hoạt động không kế hoạch được ghi lại và tích hợp vào kết quả của hoạt động có kế hoạch phù hợp."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Trong buổi phỏng vấn, stakeholder bàn sang một chủ đề ngoài phạm vi. BA nên làm gì?",
+              "options": [
+                "Kết thúc buổi phỏng vấn",
+                "Để họ nói hết rồi tính",
+                "Đưa chủ đề đó vào phạm vi",
+                "Nhận ra ngay và chọn: ghi nhận rồi tiếp tục, hoặc dẫn cuộc trao đổi về đúng hướng"
+              ],
+              "correct_answer": "Nhận ra ngay và chọn: ghi nhận rồi tiếp tục, hoặc dẫn cuộc trao đổi về đúng hướng",
+              "prompt_en": "During an interview, a stakeholder drifts out of scope. What should the BA do?",
+              "options_en": [
+                "End the interview",
+                "Let them finish",
+                "Add the topic to scope",
+                "Recognize it and either acknowledge and continue, or redirect"
+              ],
+              "explanation_en": "The BA recognizes it in the moment and either acknowledges and continues, or guides the conversation differently.",
+              "explanation": "The BA recognizes out-of-scope discussion in the moment and either acknowledges it and continues, or guides the conversation differently."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "BA dựa vào đâu để xác định khi nào đã elicit đủ và có thể dừng hoạt động?",
+              "options": [
+                "Mục tiêu, phạm vi, dạng output và cách thông tin sẽ được dùng",
+                "Khi đủ 100 requirement",
+                "Khi stakeholder mệt",
+                "Khi hết giờ họp"
+              ],
+              "correct_answer": "Mục tiêu, phạm vi, dạng output và cách thông tin sẽ được dùng",
+              "prompt_en": "What does the BA use to decide when elicitation is sufficient and can stop?",
+              "options_en": [
+                "Goals, scope, output forms and how the information will be used",
+                "When there are 100 requirements",
+                "When stakeholders are tired",
+                "When the meeting time ends"
+              ],
+              "explanation_en": "The BA uses goals, scope, outputs and usage to determine when there has been sufficient elicitation.",
+              "explanation": "The BA uses the goals, scope, outputs and usage considerations to determine when there has been sufficient elicitation."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kết quả từ một hoạt động elicitation không có kế hoạch nên được xử lý thế nào?",
+              "options": [
+                "Lưu riêng và không dùng",
+                "Gửi thẳng cho tester",
+                "Bỏ qua",
+                "Ghi lại và tích hợp vào kết quả của hoạt động có kế hoạch phù hợp"
+              ],
+              "correct_answer": "Ghi lại và tích hợp vào kết quả của hoạt động có kế hoạch phù hợp",
+              "prompt_en": "How should outcomes from an unplanned elicitation activity be handled?",
+              "options_en": [
+                "Stored separately and unused",
+                "Sent straight to testers",
+                "Ignored",
+                "Captured and integrated into the appropriate planned outcomes"
+              ],
+              "explanation_en": "Unplanned outcomes are captured and integrated into the appropriate planned outcomes.",
+              "explanation": "If the activity is unplanned, outcomes are captured and integrated into the appropriate planned outcomes."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phát biểu nào đúng về việc thực hiện elicitation?",
+              "options": [
+                "Thường lặp lại, qua nhiều buổi song song hoặc nối tiếp",
+                "Luôn là một buổi duy nhất",
+                "Chỉ diễn ra tuần tự",
+                "Không cần ghi lại kết quả"
+              ],
+              "correct_answer": "Thường lặp lại, qua nhiều buổi song song hoặc nối tiếp",
+              "prompt_en": "Which statement about conducting elicitation is correct?",
+              "options_en": [
+                "It is often iterative, in sessions run in parallel or in sequence",
+                "It is always one session",
+                "It is only sequential",
+                "Results need not be captured"
+              ],
+              "explanation_en": "Conducting elicitation is frequently iterative and takes place in a series of sessions in parallel or sequence.",
+              "explanation": "Conducting elicitation is frequently iterative and takes place in a series of sessions, in parallel or in sequence."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_4_2_b3",
+          "node_title": "4.2 Conduct Elicitation – Bài 3: Techniques (phần 1)",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Benchmarking and Market Analysis",
+              "body": "So sánh quy trình, hệ thống, sản phẩm với chuẩn bên ngoài. Market analysis tìm điều khách hàng muốn và đối thủ cung cấp."
+            },
+            {
+              "type": "text",
+              "title": "Brainstorming, Mind Mapping",
+              "body": "Tạo nhiều ý tưởng từ nhóm trong thời gian ngắn, rồi sắp xếp và ưu tiên."
+            },
+            {
+              "type": "text",
+              "title": "Business Rules Analysis",
+              "body": "Xác định quy tắc chi phối quyết định và định nghĩa, ràng buộc hoặc cho phép hoạt động của tổ chức."
+            },
+            {
+              "type": "text",
+              "title": "Collaborative Games",
+              "body": "Hiểu vấn đề tốt hơn hoặc kích thích giải pháp sáng tạo."
+            },
+            {
+              "type": "text",
+              "title": "Concept Modelling, Data Modelling",
+              "body": "Concept: xác định thuật ngữ, ý tưởng chính và quan hệ. Data: hiểu quan hệ giữa các thực thể."
+            },
+            {
+              "type": "text",
+              "title": "Data Mining, Document Analysis",
+              "body": "Data Mining: tìm thông tin, mẫu liên quan. Document Analysis: xem hệ thống, hợp đồng, thủ tục, chính sách, tiêu chuẩn, quy định hiện có."
+            },
+            {
+              "type": "text",
+              "title": "Focus Groups, Interface Analysis",
+              "body": "Focus Groups: hiểu ý tưởng, thái độ của một nhóm. Interface Analysis: tương tác giữa hai thực thể như hai hệ thống, tổ chức, vai trò."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "BA muốn biết đối thủ cung cấp tính năng gì và khách hàng thực sự muốn gì. Technique nào phù hợp?",
+              "options": [
+                "Benchmarking and Market Analysis",
+                "Interface Analysis",
+                "Data Modelling",
+                "Concept Modelling"
+              ],
+              "correct_answer": "Benchmarking and Market Analysis",
+              "prompt_en": "The BA wants to know what competitors offer and what customers really want. Which technique fits?",
+              "options_en": [
+                "Benchmarking and Market Analysis",
+                "Interface Analysis",
+                "Data Modelling",
+                "Concept Modelling"
+              ],
+              "explanation_en": "Market analysis determines what customers want and what competitors provide.",
+              "explanation": "Market analysis is used to determine what customers want and what competitors provide."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Technique nào giúp hiểu tương tác giữa hai hệ thống, hai tổ chức hoặc hai vai trò?",
+              "options": [
+                "Interface Analysis",
+                "Business Rules Analysis",
+                "Data Mining",
+                "Focus Groups"
+              ],
+              "correct_answer": "Interface Analysis",
+              "prompt_en": "Which technique helps understand the interaction between two systems, organizations, or roles?",
+              "options_en": [
+                "Interface Analysis",
+                "Business Rules Analysis",
+                "Data Mining",
+                "Focus Groups"
+              ],
+              "explanation_en": "Interface Analysis is used to understand the interaction between two entities.",
+              "explanation": "Interface Analysis: understand the interaction between two entities, such as two systems, organizations, or roles."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "BA cần tìm các quy tắc chi phối quyết định duyệt tín dụng của ngân hàng. Technique nào phù hợp nhất?",
+              "options": [
+                "Business Rules Analysis",
+                "Mind Mapping",
+                "Collaborative Games",
+                "Benchmarking"
+              ],
+              "correct_answer": "Business Rules Analysis",
+              "prompt_en": "The BA must find the rules governing a bank's credit approval decisions. Which technique fits best?",
+              "options_en": [
+                "Business Rules Analysis",
+                "Mind Mapping",
+                "Collaborative Games",
+                "Benchmarking"
+              ],
+              "explanation_en": "Business Rules Analysis identifies the rules that govern decisions in an organization.",
+              "explanation": "Business Rules Analysis identifies rules that govern decisions and define, constrain, or enable operations."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Technique nào dùng để hiểu ý tưởng và thái độ của một nhóm người?",
+              "options": [
+                "Interface Analysis",
+                "Document Analysis",
+                "Data Modelling",
+                "Focus Groups"
+              ],
+              "correct_answer": "Focus Groups",
+              "prompt_en": "Which technique is used to understand the ideas and attitudes of a group?",
+              "options_en": [
+                "Interface Analysis",
+                "Document Analysis",
+                "Data Modelling",
+                "Focus Groups"
+              ],
+              "explanation_en": "Focus Groups identify and understand ideas and attitudes from a group.",
+              "explanation": "Focus Groups used to identify and understand ideas and attitudes from a group."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Technique nào giúp xác định thuật ngữ, ý tưởng quan trọng và quan hệ giữa chúng?",
+              "options": [
+                "Data Mining",
+                "Concept Modelling",
+                "Focus Groups",
+                "Brainstorming"
+              ],
+              "correct_answer": "Concept Modelling",
+              "prompt_en": "Which technique identifies key terms and ideas and the relationships between them?",
+              "options_en": [
+                "Data Mining",
+                "Concept Modelling",
+                "Focus Groups",
+                "Brainstorming"
+              ],
+              "explanation_en": "Concept Modelling identifies key terms and ideas and defines relationships between them.",
+              "explanation": "Concept Modelling identifies key terms and ideas of importance and defines relationships between them."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_4_2_b4",
+          "node_title": "4.2 Conduct Elicitation – Bài 4: Techniques (phần 2) và Stakeholders",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Interviews, Observation",
+              "body": "Interviews: hỏi để tìm need, vấn đề, cơ hội. Observation: hiểu công việc đang được làm thế nào, ở nhiều nơi, hoàn cảnh."
+            },
+            {
+              "type": "text",
+              "title": "Process Analysis, Process Modelling",
+              "body": "Analysis: hiểu quy trình hiện tại và tìm cơ hội cải tiến. Modelling: elicit quy trình cùng stakeholder."
+            },
+            {
+              "type": "text",
+              "title": "Prototyping",
+              "body": "Elicit và validate nhu cầu qua quá trình lặp tạo mô hình requirement hoặc design."
+            },
+            {
+              "type": "text",
+              "title": "Survey vs Workshop",
+              "body": "Cả hai lấy thông tin về khách hàng, sản phẩm, cách làm việc, thái độ từ một nhóm:",
+              "bullets": [
+                "Survey or Questionnaire: có cấu trúc, trong thời gian tương đối ngắn",
+                "Workshops: cộng tác, có điều phối (facilitated)"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Stakeholder (1)",
+              "body": "Gồm:",
+              "bullets": [
+                "Customer: cung cấp thông tin giá trị",
+                "Domain SME: có chuyên môn, gợi ý nguồn nghiên cứu, giúp sắp xếp thử nghiệm",
+                "End User: người dùng giải pháp hiện tại và tương lai, nên tham gia"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Stakeholder (2)",
+              "body": "Gồm:",
+              "bullets": [
+                "Implementation SME: thiết kế, triển khai; hỏi làm rõ và đưa phương án",
+                "Sponsor: đảm bảo đúng stakeholder tham gia",
+                "Bất kỳ stakeholder nào có kiến thức liên quan"
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "BA cần lấy ý kiến của 2.000 nhân viên ở nhiều chi nhánh trong vài ngày, theo cách có cấu trúc. Technique nào phù hợp?",
+              "options": [
+                "Interviews",
+                "Observation",
+                "Workshops",
+                "Survey or Questionnaire"
+              ],
+              "correct_answer": "Survey or Questionnaire",
+              "prompt_en": "The BA needs input from 2,000 staff across branches within days, in a structured way. Which technique fits?",
+              "options_en": [
+                "Interviews",
+                "Observation",
+                "Workshops",
+                "Survey or Questionnaire"
+              ],
+              "explanation_en": "Surveys elicit information from a group in a structured way in a relatively short time.",
+              "explanation": "Survey elicits information from a group in a structured way and in a relatively short period."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "BA muốn hiểu nhân viên kho thực sự làm việc thế nào trong ca đêm. Technique nào phù hợp nhất?",
+              "options": [
+                "Survey or Questionnaire",
+                "Benchmarking",
+                "Data Modelling",
+                "Observation"
+              ],
+              "correct_answer": "Observation",
+              "prompt_en": "The BA wants to see how warehouse staff actually work on the night shift. Which technique fits best?",
+              "options_en": [
+                "Survey or Questionnaire",
+                "Benchmarking",
+                "Data Modelling",
+                "Observation"
+              ],
+              "explanation_en": "Observation gives insight into how work is currently done in different locations and circumstances.",
+              "explanation": "Observation used to gain insight about how work is currently done, in different locations and circumstances."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Trong Conduct Elicitation, implementation SME tham gia bằng cách nào?",
+              "options": [
+                "Phê duyệt kết quả",
+                "Cung cấp ngân sách",
+                "Đặt câu hỏi làm rõ và đưa ra phương án thay thế",
+                "Ký hợp đồng"
+              ],
+              "correct_answer": "Đặt câu hỏi làm rõ và đưa ra phương án thay thế",
+              "prompt_en": "In Conduct Elicitation, how does the implementation SME participate?",
+              "options_en": [
+                "By approving results",
+                "By providing budget",
+                "By asking clarifying questions and offering alternatives",
+                "By signing contracts"
+              ],
+              "explanation_en": "The implementation SME asks clarifying questions and offers alternatives.",
+              "explanation": "Implementation SME can participate by asking clarifying questions and offering alternatives."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Technique nào elicit và validate nhu cầu qua quá trình lặp tạo mô hình requirement hoặc design?",
+              "options": [
+                "Process Analysis",
+                "Prototyping",
+                "Document Analysis",
+                "Focus Groups"
+              ],
+              "correct_answer": "Prototyping",
+              "prompt_en": "Which technique elicits and validates needs through an iterative process creating a model of requirements or designs?",
+              "options_en": [
+                "Process Analysis",
+                "Prototyping",
+                "Document Analysis",
+                "Focus Groups"
+              ],
+              "explanation_en": "Prototyping elicits and validates needs iteratively by creating a model of requirements or designs.",
+              "explanation": "Prototyping elicits and validates needs through an iterative process that creates a model of requirements or designs."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Khác biệt chính giữa Workshops và Survey or Questionnaire theo BABOK là gì?",
+              "options": [
+                "Workshop chỉ cho một người; survey cho nhóm",
+                "Survey luôn chính xác hơn",
+                "Workshop không lấy được thông tin về thái độ",
+                "Workshop cộng tác, có điều phối; survey có cấu trúc, nhanh"
+              ],
+              "correct_answer": "Workshop cộng tác, có điều phối; survey có cấu trúc, nhanh",
+              "prompt_en": "What is the main difference between Workshops and Surveys per BABOK?",
+              "options_en": [
+                "Workshops are for one person; surveys for groups",
+                "Surveys are always more accurate",
+                "Workshops can't capture attitudes",
+                "Workshops are collaborative and facilitated; surveys are structured and quick"
+              ],
+              "explanation_en": "Workshops are collaborative and facilitated; surveys are structured and relatively quick.",
+              "explanation": "Workshops elicit from a group in a collaborative, facilitated way; surveys in a structured way in a short time."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_4_3_b1",
+          "node_title": "4.3 Confirm Elicitation Results – Bài 1: Purpose, Description, Inputs, Outputs",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Purpose",
+              "body": "Kiểm tra thông tin thu được trong buổi elicitation về độ chính xác và tính nhất quán với thông tin khác."
+            },
+            {
+              "type": "text",
+              "title": "Vì sao xác nhận?",
+              "body": "Để tìm và giải quyết vấn đề TRƯỚC khi dùng nguồn lực cho thông tin đó. Có thể phát hiện lỗi, thiếu sót, xung đột, mơ hồ."
+            },
+            {
+              "type": "text",
+              "title": "Cách xác nhận",
+              "body": "So sánh với nguồn và kết quả elicitation khác. Có thể cần cộng tác với stakeholder để đảm bảo ý họ được ghi đúng."
+            },
+            {
+              "type": "warn",
+              "title": "Rủi ro khi bỏ qua",
+              "body": "Dùng nguồn lực dựa trên kết quả chưa xác nhận có thể khiến kỳ vọng stakeholder không được đáp ứng. Nếu không nhất quán, có thể cần elicit thêm."
+            },
+            {
+              "type": "tip",
+              "title": "Mức độ",
+              "body": "Xác nhận kết quả elicitation ít chặt chẽ và ít chính thức hơn nhiều so với rà soát trong giai đoạn phân tích."
+            },
+            {
+              "type": "text",
+              "title": "Hình 4.3.1",
+              "body": "Input: Elicitation Results (unconfirmed). Guidelines: Elicitation Activity Plan, Existing BA Information. Output dùng cho 6.1 Analyze Current State và 6.3 Assess Risks.",
+              "image": "fig_4_3_1.png"
+            },
+            {
+              "type": "text",
+              "title": "Output: Elicitation Results (confirmed)",
+              "body": "Kết quả tích hợp mà BA và stakeholder đồng ý phản ánh đúng thông tin, phù hợp và hữu ích làm input cho công việc tiếp theo."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Mục đích của Confirm Elicitation Results là gì?",
+              "options": [
+                "Lên kế hoạch elicitation",
+                "Kiểm thử solution",
+                "Kiểm tra thông tin thu được về độ chính xác và tính nhất quán với thông tin khác",
+                "Phê duyệt chính thức requirement"
+              ],
+              "correct_answer": "Kiểm tra thông tin thu được về độ chính xác và tính nhất quán với thông tin khác",
+              "prompt_en": "What is the purpose of Confirm Elicitation Results?",
+              "options_en": [
+                "Plan elicitation",
+                "Test the solution",
+                "Check gathered information for accuracy and consistency with other information",
+                "Formally approve requirements"
+              ],
+              "explanation_en": "The purpose is to check gathered information for accuracy and consistency with other information.",
+              "explanation": "Purpose: check the information gathered during an elicitation session for accuracy and consistency with other information."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "So với rà soát trong giai đoạn phân tích, việc xác nhận kết quả elicitation như thế nào?",
+              "options": [
+                "Chặt chẽ hơn nhiều",
+                "Phải có chữ ký regulator",
+                "Giống hệt nhau",
+                "Ít chặt chẽ và ít chính thức hơn nhiều"
+              ],
+              "correct_answer": "Ít chặt chẽ và ít chính thức hơn nhiều",
+              "prompt_en": "Compared with reviews during analysis, how is confirming elicitation results?",
+              "options_en": [
+                "Much more rigorous",
+                "Requires regulator signature",
+                "Identical",
+                "Much less rigorous and formal"
+              ],
+              "explanation_en": "Confirming elicitation results is a much less rigorous and formal review than during analysis.",
+              "explanation": "Confirming elicitation results is a much less rigorous and formal review than occurs during analysis."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Nhóm bắt đầu thiết kế dựa trên ghi chú phỏng vấn chưa được ai xác nhận. Theo BABOK, rủi ro là gì?",
+              "options": [
+                "Không có rủi ro",
+                "Requirement sẽ tự đúng",
+                "Kỳ vọng của stakeholder có thể không được đáp ứng",
+                "Dự án sẽ nhanh hơn"
+              ],
+              "correct_answer": "Kỳ vọng của stakeholder có thể không được đáp ứng",
+              "prompt_en": "The team starts designing from interview notes nobody has confirmed. Per BABOK, what is the risk?",
+              "options_en": [
+                "No risk",
+                "Requirements will self-correct",
+                "Stakeholder expectations may not be met",
+                "The project will be faster"
+              ],
+              "explanation_en": "Committing resources based on unconfirmed results may mean stakeholder expectations are not met.",
+              "explanation": "Committing resources based on unconfirmed elicitation results may mean stakeholder expectations are not met."
+            },
+            {
+              "type": "multiple_choice",
+              "image": "fig_4_3_1.png",
+              "prompt": "Theo hình 4.3.1, output Elicitation Results (confirmed) được dùng bởi task nào?",
+              "options": [
+                "Analyze Current State và Assess Risks",
+                "Trace Requirements và Approve Requirements",
+                "Conduct Elicitation và Prepare for Elicitation",
+                "Plan BA Approach"
+              ],
+              "correct_answer": "Analyze Current State và Assess Risks",
+              "prompt_en": "According to Figure 4.3.1, which tasks use Elicitation Results (confirmed)?",
+              "options_en": [
+                "Analyze Current State and Assess Risks",
+                "Trace Requirements and Approve Requirements",
+                "Conduct Elicitation and Prepare for Elicitation",
+                "Plan BA Approach"
+              ],
+              "explanation_en": "The output is used by 6.1 Analyze Current State and 6.3 Assess Risks.",
+              "explanation": "Output dùng cho 6.1 Analyze Current State và 6.3 Assess Risks."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Việc xác nhận kết quả elicitation có thể phát hiện những vấn đề nào?",
+              "options": [
+                "Chỉ lỗi phần mềm",
+                "Chỉ vấn đề ngân sách",
+                "Lỗi, thiếu sót, xung đột và sự mơ hồ",
+                "Chỉ lỗi chính tả"
+              ],
+              "correct_answer": "Lỗi, thiếu sót, xung đột và sự mơ hồ",
+              "prompt_en": "What problems can confirming elicitation results uncover?",
+              "options_en": [
+                "Only software bugs",
+                "Only budget issues",
+                "Errors, omissions, conflicts, and ambiguity",
+                "Only typos"
+              ],
+              "explanation_en": "This review may discover errors, omissions, conflicts, and ambiguity.",
+              "explanation": "This review may discover errors, omissions, conflicts, and ambiguity."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_4_3_b2",
+          "node_title": "4.3 Confirm Elicitation Results – Bài 2: Elements, Techniques, Stakeholders",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": ".1 So với nguồn",
+              "body": "BA có thể tổ chức họp tiếp theo để stakeholder sửa kết quả. Stakeholder cũng có thể tự xác nhận độc lập."
+            },
+            {
+              "type": "text",
+              "title": ".2 So với kết quả elicitation khác",
+              "body": "So sánh kết quả từ nhiều hoạt động để đảm bảo nhất quán. Tìm chỗ khác biệt và giải quyết cùng stakeholder. Có thể so với dữ liệu lịch sử."
+            },
+            {
+              "type": "tip",
+              "title": "Model lộ mâu thuẫn",
+              "body": "Mâu thuẫn thường lộ ra khi BA xây đặc tả và model. Model có thể được tạo ngay trong buổi elicitation để cải thiện cộng tác."
+            },
+            {
+              "type": "text",
+              "title": "Guidelines and Tools",
+              "body": "Gồm:",
+              "bullets": [
+                "Elicitation Activity Plan: chọn nguồn và kết quả nào để so sánh",
+                "Existing BA Information: xác nhận kết quả hoặc tạo câu hỏi chi tiết hơn"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Techniques",
+              "body": "Gồm:",
+              "bullets": [
+                "Document Analysis: so với tài liệu nguồn",
+                "Interviews: xác nhận thông tin và việc tích hợp",
+                "Reviews: chính thức hoặc không, tùy rủi ro thông tin sai",
+                "Workshops: rà soát bản nháp bằng agenda, script, scenario test"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Stakeholders",
+              "body": "Gồm:",
+              "bullets": [
+                "Domain SME: xác nhận đúng, tìm thiếu sót, mâu thuẫn; xác nhận đã elicit đúng thông tin",
+                "Bất kỳ stakeholder nào cũng có thể cần tham gia"
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Kết quả phỏng vấn phòng Bán hàng mâu thuẫn với kết quả khảo sát phòng Kho. BA nên làm gì?",
+              "options": [
+                "Chọn kết quả của phòng lớn hơn",
+                "Xác định chỗ khác biệt và giải quyết cùng stakeholder",
+                "Bỏ cả hai kết quả",
+                "Ghi cả hai mà không xử lý"
+              ],
+              "correct_answer": "Xác định chỗ khác biệt và giải quyết cùng stakeholder",
+              "prompt_en": "Sales interview results conflict with Warehouse survey results. What should the BA do?",
+              "options_en": [
+                "Pick the larger department's view",
+                "Identify the variations and resolve them with stakeholders",
+                "Discard both",
+                "Record both without resolving"
+              ],
+              "explanation_en": "BAs identify variations in results and resolve them in collaboration with stakeholders.",
+              "explanation": "BAs identify variations in results and resolve them in collaboration with stakeholders."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Mâu thuẫn trong kết quả elicitation thường được phát hiện khi nào?",
+              "options": [
+                "Khi dự án kết thúc",
+                "Khi BA xây đặc tả và model",
+                "Khi người dùng go-live",
+                "Không bao giờ"
+              ],
+              "correct_answer": "Khi BA xây đặc tả và model",
+              "prompt_en": "When are inconsistencies in elicitation results often uncovered?",
+              "options_en": [
+                "At project end",
+                "When the BA develops specifications and models",
+                "At go-live",
+                "Never"
+              ],
+              "explanation_en": "Inconsistencies are often uncovered when BAs develop specifications and models.",
+              "explanation": "Inconsistencies are often uncovered when BAs develop specifications and models."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, mức chính thức của Reviews dùng để xác nhận kết quả elicitation phụ thuộc vào điều gì?",
+              "options": [
+                "Rủi ro của việc không có thông tin đúng, hữu ích và liên quan",
+                "Số trang tài liệu",
+                "Ngân sách đào tạo",
+                "Sở thích của sponsor"
+              ],
+              "correct_answer": "Rủi ro của việc không có thông tin đúng, hữu ích và liên quan",
+              "prompt_en": "Per BABOK, what does the formality of reviews for confirming elicitation results depend on?",
+              "options_en": [
+                "The risk of not having correct, useful, relevant information",
+                "Page count",
+                "Training budget",
+                "The sponsor's preference"
+              ],
+              "explanation_en": "Reviews may be informal or formal depending on the risks of not having correct, useful, relevant information.",
+              "explanation": "Reviews could be informal or formal depending on the risks of not having correct, useful, and relevant information."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Trong task này, domain SME giúp gì?",
+              "options": [
+                "Viết code",
+                "Lên lịch họp",
+                "Phê duyệt ngân sách",
+                "Xác nhận kết quả đúng, tìm thiếu sót, mâu thuẫn và xác nhận đã elicit đúng thông tin"
+              ],
+              "correct_answer": "Xác nhận kết quả đúng, tìm thiếu sót, mâu thuẫn và xác nhận đã elicit đúng thông tin",
+              "prompt_en": "In this task, how does the domain SME help?",
+              "options_en": [
+                "Write code",
+                "Schedule meetings",
+                "Approve the budget",
+                "Confirm results, find omissions and conflicts, and confirm the right info was elicited"
+              ],
+              "explanation_en": "Domain SMEs confirm correctness, identify omissions and conflicts, and confirm the right information was elicited.",
+              "explanation": "Domain SMEs help confirm results are correct, identify omissions, inconsistencies and conflicts, and confirm the right information was elicited."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_4_4_b1",
+          "node_title": "4.4 Communicate Business Analysis Information – Bài 1: Purpose, Description, Inputs, Outputs",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Purpose",
+              "body": "Đảm bảo stakeholder có hiểu biết chung về thông tin business analysis."
+            },
+            {
+              "type": "text",
+              "title": "Đúng người, đúng lúc, đúng dạng",
+              "body": "BA truyền đạt thông tin phù hợp, đúng thời điểm, định dạng đáp ứng nhu cầu; ngôn ngữ, giọng điệu, phong cách hợp người nghe."
+            },
+            {
+              "type": "text",
+              "title": "Hai chiều và lặp",
+              "body": "Giao tiếp là hai chiều, lặp lại. Gồm xác định người nhận, nội dung, mục đích, context và kết quả mong đợi."
+            },
+            {
+              "type": "warn",
+              "title": "Không chỉ đẩy thông tin đi",
+              "body": "Không phải gửi đi rồi cho rằng đã nhận và hiểu. BA phải đảm bảo stakeholder hiểu và đồng ý; xử lý bất đồng; đổi cách truyền đạt nếu cần; có thể cần nhiều hình thức cho cùng thông tin."
+            },
+            {
+              "type": "text",
+              "title": "Input",
+              "body": "Gồm:",
+              "bullets": [
+                "Business Analysis Information: trở thành input khi cần truyền đạt cho thêm stakeholder",
+                "Stakeholder Engagement Approach: nhóm, vai trò, nhu cầu giao tiếp"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Hình 4.4.1 và Guidelines",
+              "body": "Guidelines:",
+              "bullets": [
+                "BA Approach: cách phổ biến thông tin, mức chi tiết, formality, tần suất, ảnh hưởng của số lượng và phân tán địa lý",
+                "Information Management Approach: cách đóng gói và truyền đạt"
+              ],
+              "image": "fig_4_4_1.png"
+            },
+            {
+              "type": "text",
+              "title": "Output",
+              "body": "BA Information (communicated): thông tin được coi là đã truyền đạt khi stakeholder mục tiêu đã hiểu nội dung và hàm ý của nó."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, khi nào thông tin BA được coi là đã truyền đạt (communicated)?",
+              "options": [
+                "Khi stakeholder mục tiêu đã hiểu nội dung và hàm ý của nó",
+                "Khi email đã được gửi",
+                "Khi tài liệu được lưu vào repository",
+                "Khi sponsor ký"
+              ],
+              "correct_answer": "Khi stakeholder mục tiêu đã hiểu nội dung và hàm ý của nó",
+              "prompt_en": "Per BABOK, when is BA information considered communicated?",
+              "options_en": [
+                "When target stakeholders understand its content and implications",
+                "When the email is sent",
+                "When it is saved in the repository",
+                "When the sponsor signs"
+              ],
+              "explanation_en": "It is communicated when target stakeholders understand its content and implications.",
+              "explanation": "BA information is considered communicated when the target stakeholders have reached an understanding of its content and implications."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "BA gửi tài liệu requirement qua email nhưng stakeholder vẫn hiểu sai. Theo BABOK, BA nên làm gì?",
+              "options": [
+                "Báo cáo họ không đọc",
+                "Gửi lại cùng email",
+                "Cho rằng họ đã hiểu",
+                "Đổi cách truyền đạt và tương tác để đảm bảo họ hiểu"
+              ],
+              "correct_answer": "Đổi cách truyền đạt và tương tác để đảm bảo họ hiểu",
+              "prompt_en": "The BA emailed the requirements but stakeholders still misunderstand. Per BABOK, what should the BA do?",
+              "options_en": [
+                "Report that they didn't read",
+                "Resend the same email",
+                "Assume they understood",
+                "Change the delivery method and engage them to ensure understanding"
+              ],
+              "explanation_en": "The delivery method may need to change; BAs engage stakeholders to ensure they understand.",
+              "explanation": "The method of delivering may need to change if stakeholders are not receiving or understanding it; BAs engage stakeholders to ensure understanding."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Mục đích của Communicate Business Analysis Information là gì?",
+              "options": [
+                "Đảm bảo stakeholder có hiểu biết chung về thông tin BA",
+                "Phê duyệt thay đổi",
+                "Lưu trữ thông tin BA",
+                "Thu thập thông tin mới"
+              ],
+              "correct_answer": "Đảm bảo stakeholder có hiểu biết chung về thông tin BA",
+              "prompt_en": "What is the purpose of Communicate Business Analysis Information?",
+              "options_en": [
+                "Ensure stakeholders share an understanding of BA information",
+                "Approve changes",
+                "Store BA information",
+                "Gather new information"
+              ],
+              "explanation_en": "The purpose is to ensure stakeholders have a shared understanding of BA information.",
+              "explanation": "Purpose: ensure stakeholders have a shared understanding of business analysis information."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, guideline BA Approach trong task này mô tả điều gì?",
+              "options": [
+                "Cách thông tin được phổ biến, không phải nội dung phổ biến",
+                "Nội dung cụ thể của từng thông báo",
+                "Danh sách requirement",
+                "Ngân sách giao tiếp"
+              ],
+              "correct_answer": "Cách thông tin được phổ biến, không phải nội dung phổ biến",
+              "prompt_en": "Per BABOK, what does the BA Approach describe in this task?",
+              "options_en": [
+                "How information will be disseminated, not what",
+                "The content of each message",
+                "The requirements list",
+                "The communication budget"
+              ],
+              "explanation_en": "The BA Approach describes how information will be disseminated rather than what.",
+              "explanation": "BA Approach describes how the various types of information will be disseminated rather than what will be disseminated."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_4_4_b2",
+          "node_title": "4.4 Communicate Business Analysis Information – Bài 2: .1 Mục tiêu và định dạng của gói thông tin",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Vì sao chuẩn bị gói thông tin (1)",
+              "body": "Gồm:",
+              "bullets": [
+                "Truyền đạt requirement, design",
+                "Đánh giá sớm chất lượng và lập kế hoạch",
+                "Đánh giá phương án",
+                "Rà soát, phê duyệt chính thức"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Vì sao chuẩn bị gói thông tin (2)",
+              "body": "Gồm:",
+              "bullets": [
+                "Input cho thiết kế solution",
+                "Tuân thủ nghĩa vụ hợp đồng, pháp lý",
+                "Lưu trữ để tái sử dụng"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Mục tiêu chính",
+              "body": "Truyền đạt rõ ràng, ở định dạng dùng được cho các hoạt động change tiếp theo."
+            },
+            {
+              "type": "text",
+              "title": "Câu hỏi nên đặt",
+              "body": "Gồm:",
+              "bullets": [
+                "Ai là người đọc?",
+                "Mỗi stakeholder hiểu và cần gì?",
+                "Phong cách giao tiếp, học tập ưa thích?",
+                "Thông tin gì quan trọng?",
+                "Định dạng có phù hợp người đọc?",
+                "Gói hỗ trợ hoạt động khác thế nào?",
+                "Có ràng buộc pháp lý, hợp đồng?"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Formal Documentation",
+              "body": "Theo mẫu của tổ chức; có text, ma trận, sơ đồ. Là bản ghi ổn định, dễ dùng, lâu dài."
+            },
+            {
+              "type": "text",
+              "title": "Informal Documentation",
+              "body": "Text, sơ đồ, ma trận dùng trong change nhưng không thuộc quy trình chính thức của tổ chức."
+            },
+            {
+              "type": "text",
+              "title": "Presentations",
+              "body": "Tổng quan mức cao: hiểu mục tiêu change, chức năng solution hoặc hỗ trợ ra quyết định."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "BA cần trình bày tổng quan mục tiêu change cho ban giám đốc để họ ra quyết định. Dạng gói nào phù hợp nhất?",
+              "options": [
+                "Requirements attributes",
+                "Presentation",
+                "Formal documentation",
+                "Informal documentation"
+              ],
+              "correct_answer": "Presentation",
+              "prompt_en": "The BA must give leadership a high-level overview of the change goals for a decision. Which package form fits best?",
+              "options_en": [
+                "Requirements attributes",
+                "Presentation",
+                "Formal documentation",
+                "Informal documentation"
+              ],
+              "explanation_en": "Presentations deliver a high-level overview to understand goals or support decisions.",
+              "explanation": "Presentations deliver a high-level overview for understanding goals, functions, or supporting decision making."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Dạng gói nào cung cấp bản ghi ổn định, dễ dùng và lâu dài, thường theo mẫu của tổ chức?",
+              "options": [
+                "Presentation",
+                "Informal documentation",
+                "Formal documentation",
+                "Email"
+              ],
+              "correct_answer": "Formal documentation",
+              "prompt_en": "Which package form provides a stable, easy-to-use, long-term record, usually on an organizational template?",
+              "options_en": [
+                "Presentation",
+                "Informal documentation",
+                "Formal documentation",
+                "Email"
+              ],
+              "explanation_en": "Formal documentation is template-based and provides a stable, long-term record.",
+              "explanation": "Formal documentation is usually template-based and provides a stable, easy to use, long-term record."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Mục tiêu chính khi xây một gói thông tin BA là gì?",
+              "options": [
+                "Truyền đạt rõ ràng, ở định dạng dùng được cho các hoạt động change tiếp theo",
+                "Giảm số stakeholder đọc",
+                "Đáp ứng sở thích của BA",
+                "Làm tài liệu càng dài càng tốt"
+              ],
+              "correct_answer": "Truyền đạt rõ ràng, ở định dạng dùng được cho các hoạt động change tiếp theo",
+              "prompt_en": "What is the primary goal of building a BA information package?",
+              "options_en": [
+                "Convey information clearly in a usable format for continuing change work",
+                "Reduce readers",
+                "Suit the BA's taste",
+                "Make it as long as possible"
+              ],
+              "explanation_en": "The primary goal is to convey information clearly and in usable format for continuing change activities.",
+              "explanation": "The primary goal is to convey information clearly and in usable format for continuing change activities."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Lý do nào KHÔNG được BABOK nêu cho việc chuẩn bị gói thông tin BA?",
+              "options": [
+                "Tuân thủ nghĩa vụ hợp đồng, pháp lý",
+                "Đánh giá hiệu suất cá nhân của stakeholder",
+                "Rà soát và phê duyệt chính thức",
+                "Lưu trữ để tái sử dụng"
+              ],
+              "correct_answer": "Đánh giá hiệu suất cá nhân của stakeholder",
+              "prompt_en": "Which is NOT a reason BABOK gives for preparing BA information packages?",
+              "options_en": [
+                "Contractual and regulatory conformance",
+                "Appraising stakeholders' personal performance",
+                "Formal reviews and approvals",
+                "Maintenance for reuse"
+              ],
+              "explanation_en": "Reasons include communication, early assessment, evaluating alternatives, reviews/approvals, design input, conformance and reuse.",
+              "explanation": "Lý do gồm truyền đạt, đánh giá sớm, đánh giá phương án, rà soát/phê duyệt, input thiết kế, tuân thủ, tái sử dụng."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Sơ đồ phác thảo trên bảng trắng mà nhóm dùng trong sprint, không thuộc quy trình tài liệu chính thức, là dạng gói nào?",
+              "options": [
+                "Informal documentation",
+                "Formal documentation",
+                "Presentation",
+                "Regulatory filing"
+              ],
+              "correct_answer": "Informal documentation",
+              "prompt_en": "A whiteboard sketch the team uses in a sprint, outside the formal documentation process, is which package form?",
+              "options_en": [
+                "Informal documentation",
+                "Formal documentation",
+                "Presentation",
+                "Regulatory filing"
+              ],
+              "explanation_en": "Informal documentation is used during a change but is not part of a formal organizational process.",
+              "explanation": "Informal documentation: text, diagrams, matrices used during a change but not part of a formal organizational process."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_4_4_b3",
+          "node_title": "4.4 Communicate Business Analysis Information – Bài 3: .2 Communicate Package, Techniques, Stakeholders",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": ".2 Truyền đạt gói",
+              "body": "Cung cấp mức chi tiết phù hợp để stakeholder hiểu. Họ được rà soát, đặt câu hỏi và nêu lo ngại."
+            },
+            {
+              "type": "text",
+              "title": "Group collaboration",
+              "body": "Truyền đạt cho nhóm cùng lúc; cho phép thảo luận ngay về thông tin và vấn đề."
+            },
+            {
+              "type": "text",
+              "title": "Individual collaboration",
+              "body": "Truyền đạt cho từng người; dùng khi nhóm không khả thi, kém hiệu quả hoặc không cho kết quả tốt nhất."
+            },
+            {
+              "type": "text",
+              "title": "E-mail hoặc phi lời nói",
+              "body": "Dùng khi thông tin đã rất trưởng thành, cần ít hoặc không cần giải thích bằng lời."
+            },
+            {
+              "type": "text",
+              "title": "Techniques",
+              "body": "Gồm:",
+              "bullets": [
+                "Interviews: truyền đạt cho từng người",
+                "Reviews: góp ý, yêu cầu chỉnh, đồng ý, phê duyệt; dùng cho nhóm hoặc cá nhân",
+                "Workshops: góp ý, đồng thuận, phê duyệt; thường cho nhóm"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Stakeholders",
+              "body": "Gồm:",
+              "bullets": [
+                "End User, Customer: cần được truyền đạt thường xuyên",
+                "Domain SME: cần hiểu để xác nhận, validate",
+                "Implementation SME: hiểu requirement, design để triển khai",
+                "Tester: hiểu requirement, design để kiểm thử",
+                "Mọi stakeholder đều cần được truyền đạt lúc nào đó"
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Requirement đã rất ổn định và rõ ràng, chỉ cần thông báo cho các bên. Kênh nào phù hợp?",
+              "options": [
+                "Phỏng vấn từng người",
+                "E-mail hoặc phương thức phi lời nói",
+                "Không cần truyền đạt",
+                "Workshop toàn công ty"
+              ],
+              "correct_answer": "E-mail hoặc phương thức phi lời nói",
+              "prompt_en": "The requirements are stable and clear and just need to be shared. Which platform fits?",
+              "options_en": [
+                "One-on-one interviews",
+                "E-mail or other non-verbal methods",
+                "No communication needed",
+                "A company-wide workshop"
+              ],
+              "explanation_en": "E-mail suits highly mature information needing little or no verbal explanation.",
+              "explanation": "E-mail or non-verbal methods are used when information is highly mature and needs little or no verbal explanation."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Một stakeholder cấp cao không thể tham dự buổi nhóm và cần hiểu riêng phần liên quan. Kênh nào phù hợp?",
+              "options": [
+                "Group collaboration",
+                "Individual collaboration",
+                "Không truyền đạt",
+                "Email không kèm giải thích"
+              ],
+              "correct_answer": "Individual collaboration",
+              "prompt_en": "A senior stakeholder can't attend the group session and needs their part explained. Which platform fits?",
+              "options_en": [
+                "Group collaboration",
+                "Individual collaboration",
+                "No communication",
+                "Email without explanation"
+              ],
+              "explanation_en": "Individual collaboration is used when a group setting is not feasible or most productive.",
+              "explanation": "Individual collaboration is used when a group setting is not feasible, most productive, or best for results."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Trong Communicate BA Information, vì sao tester cần hiểu thông tin BA?",
+              "options": [
+                "Để phê duyệt ngân sách",
+                "Để hiểu requirement và design cho mục đích kiểm thử",
+                "Để viết business case",
+                "Để quản lý stakeholder"
+              ],
+              "correct_answer": "Để hiểu requirement và design cho mục đích kiểm thử",
+              "prompt_en": "In Communicate BA Information, why does the tester need to understand BA information?",
+              "options_en": [
+                "To approve the budget",
+                "To understand requirements and designs for testing",
+                "To write the business case",
+                "To manage stakeholders"
+              ],
+              "explanation_en": "Testers need to understand requirements and designs for testing purposes.",
+              "explanation": "Tester needs to understand BA information, particularly requirements and designs, for testing purposes."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Technique nào thường dùng trong group collaboration để lấy góp ý, đạt đồng thuận và phê duyệt?",
+              "options": [
+                "Workshops",
+                "Data Mining",
+                "Estimation",
+                "Interviews"
+              ],
+              "correct_answer": "Workshops",
+              "prompt_en": "Which technique is typically used in group collaboration to gather feedback, reach consensus and approve?",
+              "options_en": [
+                "Workshops",
+                "Data Mining",
+                "Estimation",
+                "Interviews"
+              ],
+              "explanation_en": "Workshops are typically used during group collaboration for feedback, consensus and approvals.",
+              "explanation": "Workshops are useful for gaining consensus and providing approvals; typically used during group collaboration."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Ưu điểm chính của group collaboration là gì?",
+              "options": [
+                "Bảo mật hơn",
+                "Không cần chuẩn bị",
+                "Luôn nhanh hơn email",
+                "Cho phép thảo luận ngay về thông tin và các vấn đề liên quan"
+              ],
+              "correct_answer": "Cho phép thảo luận ngay về thông tin và các vấn đề liên quan",
+              "prompt_en": "What is the main advantage of group collaboration?",
+              "options_en": [
+                "More secure",
+                "No preparation needed",
+                "Always faster than email",
+                "It allows immediate discussion of the information and related issues"
+              ],
+              "explanation_en": "Group collaboration allows immediate discussion about the information and related issues.",
+              "explanation": "Group collaboration allows immediate discussion about the information and related issues."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_4_5_b1",
+          "node_title": "4.5 Manage Stakeholder Collaboration – Bài 1: Purpose, Description, Inputs, Outputs",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Purpose",
+              "body": "Khuyến khích stakeholder cùng làm việc hướng tới mục tiêu chung."
+            },
+            {
+              "type": "text",
+              "title": "Description",
+              "body": "Stakeholder có mức ảnh hưởng, quyền phê duyệt khác nhau và là nguồn need, ràng buộc, giả định. BA xác định, xác nhận vai trò và giao tiếp để đúng người tham gia đúng lúc, đúng vai trò."
+            },
+            {
+              "type": "tip",
+              "title": "Liên tục",
+              "body": "Bắt đầu khi đã xác định, phân tích stakeholder nhưng diễn ra suốt initiative. Stakeholder mới có thể xuất hiện; vai trò, ảnh hưởng, thái độ, quyền của họ có thể thay đổi."
+            },
+            {
+              "type": "text",
+              "title": "Mức chú ý",
+              "body": "Change càng tác động lớn hoặc càng được chú ý trong tổ chức, càng cần quản lý cộng tác kỹ. Tận dụng phản ứng tích cực, giảm nhẹ hoặc tránh phản ứng tiêu cực."
+            },
+            {
+              "type": "warn",
+              "title": "Quan hệ kém gây ra",
+              "body": "Gồm:",
+              "bullets": [
+                "Không cung cấp thông tin chất lượng",
+                "Phản ứng tiêu cực mạnh với trở ngại",
+                "Kháng cự thay đổi",
+                "Không ủng hộ, không tham gia",
+                "Thông tin BA bị phớt lờ"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "BA quản lý quan hệ với stakeholder",
+              "body": "Những người:",
+              "bullets": [
+                "Cung cấp dịch vụ cho BA, như input cho task",
+                "Phụ thuộc vào dịch vụ của BA, như output",
+                "Tham gia thực hiện task BA"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Input",
+              "body": "Gồm:",
+              "bullets": [
+                "Stakeholder Engagement Approach: loại tương tác mong đợi và cách quản lý",
+                "BA Performance Assessment: hiệu quả của task BA, gồm task về engagement"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Hình 4.5.1 và Output",
+              "body": "Output: Stakeholder Engagement, tức sự sẵn lòng của stakeholder tham gia hoạt động BA và tương tác với BA khi cần.",
+              "image": "fig_4_5_1.png"
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Mục đích của Manage Stakeholder Collaboration là gì?",
+              "options": [
+                "Phê duyệt requirement",
+                "Khuyến khích stakeholder cùng làm việc hướng tới mục tiêu chung",
+                "Lưu trữ thông tin stakeholder",
+                "Lập danh sách stakeholder"
+              ],
+              "correct_answer": "Khuyến khích stakeholder cùng làm việc hướng tới mục tiêu chung",
+              "prompt_en": "What is the purpose of Manage Stakeholder Collaboration?",
+              "options_en": [
+                "Approve requirements",
+                "Encourage stakeholders to work towards a common goal",
+                "Store stakeholder info",
+                "List stakeholders"
+              ],
+              "explanation_en": "The purpose is to encourage stakeholders to work towards a common goal.",
+              "explanation": "Purpose: encourage stakeholders to work towards a common goal."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Hậu quả nào KHÔNG được BABOK nêu là tác hại của quan hệ kém với stakeholder?",
+              "options": [
+                "Không cung cấp thông tin chất lượng",
+                "Thông tin BA bị phớt lờ",
+                "Tăng ngân sách dự án tự động",
+                "Kháng cự thay đổi"
+              ],
+              "correct_answer": "Tăng ngân sách dự án tự động",
+              "prompt_en": "Which is NOT a harmful effect of poor stakeholder relationships per BABOK?",
+              "options_en": [
+                "Failure to provide quality information",
+                "BA information being ignored",
+                "Automatic project budget increase",
+                "Resistance to change"
+              ],
+              "explanation_en": "Effects include poor information, strong negative reactions, resistance, lack of support, and information being ignored.",
+              "explanation": "Tác hại gồm thông tin kém, phản ứng mạnh, kháng cự, thiếu ủng hộ, thông tin bị phớt lờ."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Output Stakeholder Engagement được định nghĩa là gì?",
+              "options": [
+                "Kế hoạch giao tiếp",
+                "Danh sách stakeholder và vai trò",
+                "Sự sẵn lòng của stakeholder tham gia hoạt động BA và tương tác với BA khi cần",
+                "Biên bản họp"
+              ],
+              "correct_answer": "Sự sẵn lòng của stakeholder tham gia hoạt động BA và tương tác với BA khi cần",
+              "prompt_en": "How is the Stakeholder Engagement output defined?",
+              "options_en": [
+                "A communication plan",
+                "A stakeholder list with roles",
+                "Stakeholders' willingness to engage in BA activities and interact with the BA",
+                "Meeting minutes"
+              ],
+              "explanation_en": "Stakeholder Engagement is stakeholders' willingness to engage in BA activities and interact with the BA when necessary.",
+              "explanation": "Stakeholder Engagement: willingness from stakeholders to engage in BA activities and interact with the BA when necessary."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Một change ảnh hưởng toàn bộ nhân viên và được ban giám đốc theo dõi sát. Theo BABOK, điều này nghĩa là gì?",
+              "options": [
+                "Chuyển hết cho PM",
+                "Chỉ cần gửi email thông báo",
+                "Cần dành nhiều chú ý hơn cho việc quản lý cộng tác stakeholder",
+                "Không cần quản lý cộng tác"
+              ],
+              "correct_answer": "Cần dành nhiều chú ý hơn cho việc quản lý cộng tác stakeholder",
+              "prompt_en": "A change affects all staff and is closely watched by leadership. Per BABOK, what does this mean?",
+              "options_en": [
+                "Hand it all to the PM",
+                "Just send an email",
+                "More attention must go to managing stakeholder collaboration",
+                "No collaboration management needed"
+              ],
+              "explanation_en": "The more significant the impact or visibility, the more attention to managing stakeholder collaboration.",
+              "explanation": "The more significant the impact or visibility of the change, the more attention is directed to managing stakeholder collaboration."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phát biểu nào đúng về stakeholder trong quá trình quản lý cộng tác?",
+              "options": [
+                "Stakeholder mới có thể xuất hiện bất cứ lúc nào; vai trò và thái độ có thể thay đổi",
+                "Thái độ stakeholder không bao giờ đổi",
+                "Chỉ quản lý stakeholder nội bộ",
+                "Danh sách stakeholder cố định sau khi lập"
+              ],
+              "correct_answer": "Stakeholder mới có thể xuất hiện bất cứ lúc nào; vai trò và thái độ có thể thay đổi",
+              "prompt_en": "Which statement about stakeholders during collaboration management is correct?",
+              "options_en": [
+                "New stakeholders may appear anytime; roles and attitudes may change",
+                "Attitudes never change",
+                "Only internal stakeholders are managed",
+                "The list is fixed once made"
+              ],
+              "explanation_en": "New stakeholders may be identified at any point, and roles, attitudes and authority may change over time.",
+              "explanation": "New stakeholders may be identified at any point; each stakeholder's role, influence, attitude, and authority may change over time."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_4_5_b2",
+          "node_title": "4.5 Manage Stakeholder Collaboration – Bài 2: Elements – Commitments, Monitor, Collaboration",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": ".1 Gain Agreement on Commitments",
+              "body": "Stakeholder cần cam kết thời gian, nguồn lực. BA và stakeholder thống nhất cam kết càng sớm càng tốt; có thể chính thức hoặc không, miễn kỳ vọng rõ ràng."
+            },
+            {
+              "type": "tip",
+              "title": "Kỹ năng cần",
+              "body": "Có thể phải đàm phán điều khoản cam kết. Cần kỹ năng đàm phán, giao tiếp và giải quyết xung đột."
+            },
+            {
+              "type": "text",
+              "title": ".2 Monitor Engagement – đảm bảo",
+              "body": "Gồm:",
+              "bullets": [
+                "Đúng SME và stakeholder tham gia hiệu quả",
+                "Thái độ, mức quan tâm giữ nguyên hoặc tốt lên",
+                "Kết quả elicitation được xác nhận kịp thời",
+                "Thỏa thuận, cam kết được duy trì"
+              ]
+            },
+            {
+              "type": "warn",
+              "title": "Rủi ro cần theo dõi",
+              "body": "Gồm:",
+              "bullets": [
+                "Stakeholder bị điều sang việc khác",
+                "Elicitation không cho thông tin đủ chất lượng",
+                "Phê duyệt bị chậm"
+              ]
+            },
+            {
+              "type": "text",
+              "title": ".3 Collaboration",
+              "body": "Stakeholder dễ ủng hộ change hơn nếu BA cộng tác và khuyến khích thông tin, ý tưởng lưu thông tự do."
+            },
+            {
+              "type": "text",
+              "title": "Gắn kết thật sự",
+              "body": "Mọi stakeholder cảm thấy được lắng nghe, ý kiến có giá trị, đóng góp được ghi nhận. Cộng tác gồm giao tiếp đều đặn, thường xuyên, hai chiều."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Chuyên gia nghiệp vụ chính liên tục bị điều sang dự án khác và vắng các buổi elicitation. BA đang thấy rủi ro nào?",
+              "options": [
+                "Thiếu ngân sách",
+                "Phê duyệt bị chậm",
+                "Thông tin quá chi tiết",
+                "Stakeholder bị điều sang việc khác"
+              ],
+              "correct_answer": "Stakeholder bị điều sang việc khác",
+              "prompt_en": "The key domain expert keeps getting pulled onto other projects and misses elicitation sessions. Which risk is this?",
+              "options_en": [
+                "Lack of budget",
+                "Delayed approvals",
+                "Overly detailed information",
+                "Stakeholders being diverted to other work"
+              ],
+              "explanation_en": "BAs monitor risks such as stakeholders being diverted to other work.",
+              "explanation": "BAs monitor risks such as stakeholders being diverted to other work."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, cam kết của stakeholder về thời gian và nguồn lực nên được thống nhất khi nào?",
+              "options": [
+                "Càng sớm càng tốt trong initiative",
+                "Không cần thống nhất",
+                "Chỉ khi có vấn đề",
+                "Khi dự án gần kết thúc"
+              ],
+              "correct_answer": "Càng sớm càng tốt trong initiative",
+              "prompt_en": "Per BABOK, when should stakeholders' time and resource commitments be agreed?",
+              "options_en": [
+                "As early in the initiative as possible",
+                "Never",
+                "Only when problems arise",
+                "Near project end"
+              ],
+              "explanation_en": "Commitments are identified and agreed as early in the initiative as possible.",
+              "explanation": "The BA and stakeholders identify and agree upon commitments as early in the initiative as possible."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Điều gì cần có để stakeholder gắn kết thật sự?",
+              "options": [
+                "Họ có quyền phê duyệt mọi thứ",
+                "Họ cảm thấy được lắng nghe, ý kiến có giá trị và đóng góp được ghi nhận",
+                "Họ được miễn họp",
+                "Họ được trả thêm tiền"
+              ],
+              "correct_answer": "Họ cảm thấy được lắng nghe, ý kiến có giá trị và đóng góp được ghi nhận",
+              "prompt_en": "What is needed for genuine stakeholder engagement?",
+              "options_en": [
+                "They approve everything",
+                "They feel heard, their opinions matter, and contributions are recognized",
+                "They skip meetings",
+                "They get extra pay"
+              ],
+              "explanation_en": "Genuine engagement requires stakeholders to feel heard, valued, and recognized.",
+              "explanation": "Genuine engagement requires that stakeholders feel heard, their opinions matter, and contributions are recognized."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Cam kết của stakeholder có thể được truyền đạt thế nào theo BABOK?",
+              "options": [
+                "Chính thức hoặc không chính thức, miễn kỳ vọng và kết quả mong muốn được hiểu rõ",
+                "Chỉ qua sponsor",
+                "Bắt buộc bằng hợp đồng",
+                "Chỉ bằng lời nói"
+              ],
+              "correct_answer": "Chính thức hoặc không chính thức, miễn kỳ vọng và kết quả mong muốn được hiểu rõ",
+              "prompt_en": "Per BABOK, how can stakeholder commitments be communicated?",
+              "options_en": [
+                "Formally or informally, as long as expectations are explicitly understood",
+                "Only through the sponsor",
+                "Only via contract",
+                "Only verbally"
+              ],
+              "explanation_en": "Commitments may be formal or informal as long as expectations and outcomes are explicitly understood.",
+              "explanation": "Commitments can be communicated formally or informally, as long as there is explicit understanding of expectations and outcomes."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Điều nào KHÔNG thuộc những gì BA theo dõi khi giám sát engagement?",
+              "options": [
+                "Mức lương của stakeholder",
+                "Cam kết được duy trì",
+                "Kết quả elicitation được xác nhận kịp thời",
+                "Đúng SME tham gia hiệu quả"
+              ],
+              "correct_answer": "Mức lương của stakeholder",
+              "prompt_en": "Which is NOT something the BA monitors in stakeholder engagement?",
+              "options_en": [
+                "Stakeholders' salaries",
+                "Commitments maintained",
+                "Timely confirmation of results",
+                "Right SMEs participating effectively"
+              ],
+              "explanation_en": "The BA monitors participation, attitudes, timely confirmation and commitments.",
+              "explanation": "BA monitors participation, attitudes, timely confirmation, and maintained commitments."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_4_5_b3",
+          "node_title": "4.5 Manage Stakeholder Collaboration – Bài 3: Guidelines, Techniques, Stakeholders",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Guidelines and Tools (1)",
+              "body": "Gồm:",
+              "bullets": [
+                "BA Approach: bản chất và mức cộng tác cần từ mỗi nhóm",
+                "Business Objectives: hướng stakeholder về tầm nhìn chung",
+                "Future State Description: trạng thái tương lai và giá trị kỳ vọng để tập trung mục tiêu chung"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Guidelines and Tools (2)",
+              "body": "Gồm:",
+              "bullets": [
+                "Recommended Actions: điều nên làm để tăng giá trị solution, giúp tạo ủng hộ",
+                "Risk Analysis Results: rủi ro liên quan stakeholder cần xử lý"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Collaborative Games",
+              "body": "Thúc đẩy làm việc nhóm bằng tình huống an toàn, vui để chia sẻ kiến thức, tìm giả định ẩn."
+            },
+            {
+              "type": "text",
+              "title": "Technique khác",
+              "body": "Gồm:",
+              "bullets": [
+                "Lessons Learned: hiểu mức hài lòng, cơ hội cải thiện quan hệ",
+                "Risk Analysis and Management: rủi ro về tham gia, gắn kết",
+                "Stakeholder List, Map, or Personas: ai sẵn sàng, quan hệ không chính thức, ai cần hỏi về loại thông tin nào"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Stakeholders",
+              "body": "Tất cả stakeholder có thể tham gia cộng tác trong change."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Technique nào tạo tình huống an toàn, vui để stakeholder chia sẻ kiến thức và tìm ra giả định ẩn?",
+              "options": [
+                "Collaborative Games",
+                "Estimation",
+                "Lessons Learned",
+                "Document Analysis"
+              ],
+              "correct_answer": "Collaborative Games",
+              "prompt_en": "Which technique creates a safe, fun setting for stakeholders to share knowledge and surface hidden assumptions?",
+              "options_en": [
+                "Collaborative Games",
+                "Estimation",
+                "Lessons Learned",
+                "Document Analysis"
+              ],
+              "explanation_en": "Collaborative Games immerse participants in a safe, fun situation to share knowledge and find hidden assumptions.",
+              "explanation": "Collaborative Games immerse participants in a safe and fun situation to share knowledge and identify hidden assumptions."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Guideline nào giúp tập trung các stakeholder khác nhau vào mục tiêu chung bằng cách mô tả trạng thái tương lai và giá trị kỳ vọng?",
+              "options": [
+                "Risk Analysis Results",
+                "Elicitation Activity Plan",
+                "Future State Description",
+                "Business Analysis Approach"
+              ],
+              "correct_answer": "Future State Description",
+              "prompt_en": "Which guideline focuses diverse stakeholders on a common goal by describing the desired future state and its value?",
+              "options_en": [
+                "Risk Analysis Results",
+                "Elicitation Activity Plan",
+                "Future State Description",
+                "Business Analysis Approach"
+              ],
+              "explanation_en": "Future State Description defines the desired future state and expected value to focus stakeholders.",
+              "explanation": "Future State Description defines the desired future state and expected value to focus stakeholders on the common goal."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Technique nào giúp cho thấy quan hệ không chính thức giữa các stakeholder?",
+              "options": [
+                "Stakeholder List, Map, or Personas",
+                "Collaborative Games",
+                "Data Mining",
+                "Lessons Learned"
+              ],
+              "correct_answer": "Stakeholder List, Map, or Personas",
+              "prompt_en": "Which technique shows the informal relationships between stakeholders?",
+              "options_en": [
+                "Stakeholder List, Map, or Personas",
+                "Collaborative Games",
+                "Data Mining",
+                "Lessons Learned"
+              ],
+              "explanation_en": "Stakeholder List, Map, or Personas show informal relationships and who to consult.",
+              "explanation": "Stakeholder List, Map, or Personas show informal relationships between stakeholders and who to consult."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Lessons Learned được dùng thế nào trong Manage Stakeholder Collaboration?",
+              "options": [
+                "Ước tính chi phí",
+                "Mô hình hóa dữ liệu",
+                "Hiểu mức hài lòng của stakeholder và cho họ cơ hội cải thiện quan hệ làm việc",
+                "Phê duyệt requirement"
+              ],
+              "correct_answer": "Hiểu mức hài lòng của stakeholder và cho họ cơ hội cải thiện quan hệ làm việc",
+              "prompt_en": "How is Lessons Learned used in Manage Stakeholder Collaboration?",
+              "options_en": [
+                "To estimate cost",
+                "To model data",
+                "To understand stakeholder satisfaction and let them help improve relationships",
+                "To approve requirements"
+              ],
+              "explanation_en": "Lessons Learned is used to understand satisfaction and offer a chance to improve working relationships.",
+              "explanation": "Lessons Learned used to understand stakeholders' satisfaction and offer them an opportunity to help improve working relationships."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Elicitation",
+      "def": "Rút ra hoặc nhận thông tin từ stakeholder hay nguồn khác; con đường chính để khám phá requirement và design.",
+      "cmd": "Chương 4",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Collaboration",
+      "def": "Hai người trở lên cùng làm việc vì một mục tiêu chung.",
+      "cmd": "Chương 4",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Planned elicitation",
+      "def": "Hoạt động có cấu trúc, tổ chức trước như workshop, thử nghiệm, khảo sát.",
+      "cmd": "Chương 4",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Unplanned elicitation",
+      "def": "Trao đổi tức thời, just in time; kết quả có thể cần khám phá thêm bằng hoạt động có kế hoạch.",
+      "cmd": "Chương 4",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Elicitation Activity Plan",
+      "def": "Output của 4.1: logistics, phạm vi, technique và tài liệu hỗ trợ cho từng hoạt động elicitation.",
+      "cmd": "Mục 4.1",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Logistics",
+      "def": "Mục tiêu, người tham gia, nguồn lực, địa điểm, kênh, technique, ngôn ngữ của hoạt động elicitation.",
+      "cmd": "Mục 4.1.4",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Supporting materials",
+      "def": "Người, hệ thống, dữ liệu lịch sử, tài liệu, bản nháp model cần cho elicitation.",
+      "cmd": "Mục 4.1.4",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Potential Value",
+      "def": "Giá trị sẽ đạt khi triển khai future state; dùng để định hình sự kiện elicitation.",
+      "cmd": "Mục 4.1.5",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Collaborative elicitation",
+      "def": "Tương tác trực tiếp với stakeholder, dựa vào kinh nghiệm, chuyên môn, đánh giá của họ.",
+      "cmd": "Mục 4.2.2",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Research",
+      "def": "Khám phá có hệ thống thông tin từ nguồn stakeholder không trực tiếp biết, gồm phân tích dữ liệu lịch sử.",
+      "cmd": "Mục 4.2.2",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Experiments",
+      "def": "Thử nghiệm có kiểm soát để tìm thông tin chưa ai biết: quan sát, proof of concept, prototype.",
+      "cmd": "Mục 4.2.2",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Elicitation Results (unconfirmed)",
+      "def": "Output của 4.2: thông tin ghi nhận ở định dạng riêng của hoạt động elicitation.",
+      "cmd": "Mục 4.2",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Elicitation Results (confirmed)",
+      "def": "Output của 4.3: kết quả tích hợp mà BA và stakeholder đồng ý là đúng, hữu ích.",
+      "cmd": "Mục 4.3",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Business analysis package",
+      "def": "Gói thông tin BA được chuẩn bị để truyền đạt: formal, informal documentation hoặc presentation.",
+      "cmd": "Mục 4.4.4",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Formal documentation",
+      "def": "Tài liệu theo mẫu tổ chức; bản ghi ổn định, dễ dùng, lâu dài.",
+      "cmd": "Mục 4.4.4",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Informal documentation",
+      "def": "Text, sơ đồ, ma trận dùng trong change nhưng ngoài quy trình chính thức.",
+      "cmd": "Mục 4.4.4",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Presentation",
+      "def": "Tổng quan mức cao để hiểu mục tiêu, chức năng hoặc hỗ trợ ra quyết định.",
+      "cmd": "Mục 4.4.4",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Group collaboration",
+      "def": "Truyền đạt cho nhóm cùng lúc, cho phép thảo luận ngay.",
+      "cmd": "Mục 4.4.4",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Individual collaboration",
+      "def": "Truyền đạt cho từng người khi nhóm không khả thi hoặc kém hiệu quả.",
+      "cmd": "Mục 4.4.4",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Business Analysis Information (communicated)",
+      "def": "Output của 4.4: thông tin mà stakeholder mục tiêu đã hiểu nội dung và hàm ý.",
+      "cmd": "Mục 4.4",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Stakeholder Engagement",
+      "def": "Output của 4.5: sự sẵn lòng của stakeholder tham gia hoạt động BA và tương tác với BA.",
+      "cmd": "Mục 4.5",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Commitment",
+      "def": "Cam kết thời gian, nguồn lực của stakeholder; nên thống nhất càng sớm càng tốt.",
+      "cmd": "Mục 4.5.4",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Future State Description",
+      "def": "Mô tả trạng thái tương lai mong muốn và giá trị kỳ vọng; giúp tập trung stakeholder.",
+      "cmd": "Mục 4.5.5",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Recommended Actions",
+      "def": "Điều nên làm để tăng giá trị solution; giúp tạo ủng hộ từ stakeholder.",
+      "cmd": "Mục 4.5.5",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Benchmarking and Market Analysis",
+      "def": "So sánh với chuẩn bên ngoài; tìm điều khách hàng muốn và đối thủ cung cấp.",
+      "cmd": "Mục 4.2.6",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Interface Analysis",
+      "def": "Hiểu tương tác giữa hai thực thể như hai hệ thống, tổ chức, vai trò.",
+      "cmd": "Mục 4.2.6",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Focus Groups",
+      "def": "Hiểu ý tưởng và thái độ của một nhóm.",
+      "cmd": "Mục 4.2.6",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Prototyping",
+      "def": "Elicit và validate nhu cầu qua quá trình lặp tạo mô hình requirement hoặc design.",
+      "cmd": "Mục 4.2.6",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Collaborative Games",
+      "def": "Tình huống an toàn, vui để hiểu vấn đề, kích thích sáng tạo, tìm giả định ẩn.",
+      "cmd": "Mục 4.2.6, 4.5.6",
+      "tag": "BABOK Ch4"
+    },
+    {
+      "term": "Observation",
+      "def": "Quan sát để hiểu công việc đang được làm thế nào.",
+      "cmd": "Mục 4.2.6",
+      "tag": "BABOK Ch4"
+    }
+  ]
+}

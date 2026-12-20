@@ -1,0 +1,4230 @@
+{
+  "course_id": "babok_v3_appB",
+  "course_title": "BABOK® Guide v3 - Appendix B: Techniques to Task Mapping",
+  "chapters": [
+    {
+      "chapter_id": "babok_appB",
+      "chapter_title": "Appendix B: Techniques to Task Mapping (Kỹ thuật theo task)",
+      "nodes": [
+        {
+          "node_id": "babok_B_0_b1",
+          "node_title": "Appendix B: Techniques to Task Mapping – Tổng quan",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Appendix B là gì",
+              "body": "Bảng cho biết mỗi kỹ thuật của chương 10 được liệt kê trong những task nào (chương 3–8) của BABOK."
+            },
+            {
+              "type": "warn",
+              "title": "Chỉ để tham khảo",
+              "body": "Mapping KHÔNG cấm dùng sáng tạo một kỹ thuật trong task mà nó không được liệt kê."
+            },
+            {
+              "type": "text",
+              "title": "Cấu trúc bảng",
+              "body": "Cột đầu là 50 kỹ thuật (10.1–10.50); 6 cột còn lại là 6 Knowledge Area: 3. Planning & Monitoring, 4. Elicitation & Collaboration, 5. RLCM, 6. Strategy Analysis, 7. RADD, 8. Solution Evaluation."
+            },
+            {
+              "type": "text",
+              "title": "Kỹ thuật có mặt ở cả 6 KA",
+              "body": "Gồm:",
+              "bullets": [
+                "Document Analysis",
+                "Interviews",
+                "Process Modelling",
+                "Risk Analysis and Management",
+                "Workshops"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Dùng nhiều task nhất",
+              "body": "Interviews (21 task), Workshops (19), Survey or Questionnaire (15), Risk Analysis and Management (14), Brainstorming và Lessons Learned (13)."
+            },
+            {
+              "type": "text",
+              "title": "Chỉ dùng 1 task",
+              "body": "Data Dictionary, Glossary, Sequence Diagrams, State Modelling (7.1 Specify and Model Requirements); Roles and Permissions Matrix (8.4 Assess Enterprise Limitations)."
+            },
+            {
+              "type": "tip",
+              "title": "Mẹo nhớ",
+              "body": "Kỹ thuật mô hình chi tiết (data, sequence, state) gần như chỉ ở 7.1. Kỹ thuật elicitation tổng quát (interviews, workshops, survey) trải khắp các KA."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Nhận định nào đúng về Appendix B?",
+              "options": [
+                "Mapping liệt kê task theo thứ tự ưu tiên",
+                "Chỉ được dùng kỹ thuật ở đúng task được liệt kê",
+                "Mapping chỉ áp dụng cho agile",
+                "Mapping chỉ để tham khảo, không cấm dùng kỹ thuật ở task khác"
+              ],
+              "correct_answer": "Mapping chỉ để tham khảo, không cấm dùng kỹ thuật ở task khác",
+              "prompt_en": "Which is true about Appendix B?",
+              "options_en": [
+                "Tasks are priority-ordered",
+                "Techniques only in listed tasks",
+                "Agile only",
+                "It is for reference; techniques may be used in other tasks"
+              ],
+              "explanation_en": "Reference only.",
+              "explanation": "The mapping is for reference and does not preclude creative use of any technique in other tasks."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê ở cả 6 Knowledge Area?",
+              "options": [
+                "Sequence Diagrams",
+                "Backlog Management",
+                "Data Dictionary",
+                "Workshops"
+              ],
+              "correct_answer": "Workshops",
+              "prompt_en": "Which technique is listed in all six knowledge areas?",
+              "options_en": [
+                "Sequence Diagrams",
+                "Backlog Management",
+                "Data Dictionary",
+                "Workshops"
+              ],
+              "explanation_en": "Workshops.",
+              "explanation": "Document Analysis, Interviews, Process Modelling, Risk Analysis and Management, and Workshops appear in all six KAs."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được map vào nhiều task nhất?",
+              "options": [
+                "Data Modelling",
+                "Prototyping",
+                "SWOT Analysis",
+                "Interviews"
+              ],
+              "correct_answer": "Interviews",
+              "prompt_en": "Which technique is mapped to the most tasks?",
+              "options_en": [
+                "Data Modelling",
+                "Prototyping",
+                "SWOT Analysis",
+                "Interviews"
+              ],
+              "explanation_en": "Interviews.",
+              "explanation": "Interviews is mapped to 21 tasks, the most of any technique."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Roles and Permissions Matrix chỉ được map vào task nào?",
+              "options": [
+                "7.1 Specify and Model Requirements",
+                "4.2 Conduct Elicitation",
+                "8.4 Assess Enterprise Limitations",
+                "3.3 Plan Business Analysis Governance"
+              ],
+              "correct_answer": "8.4 Assess Enterprise Limitations",
+              "prompt_en": "To which single task is the Roles and Permissions Matrix mapped?",
+              "options_en": [
+                "7.1 Specify and Model Requirements",
+                "4.2 Conduct Elicitation",
+                "8.4 Assess Enterprise Limitations",
+                "3.3 Plan BA Governance"
+              ],
+              "explanation_en": "8.4.",
+              "explanation": "Roles and Permissions Matrix is mapped only to 8.4 Assess Enterprise Limitations."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_B_1_b1",
+          "node_title": "Appendix B: Techniques to Task Mapping – Bài 1: Theo kỹ thuật 10.1–10.10",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "10.1 Acceptance and Evaluation Criteria",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 5: 5.5",
+                "KA 6: 6.2",
+                "KA 7: 7.1, 7.2, 7.3, 7.6",
+                "KA 8: 8.1, 8.2, 8.3"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.2 Backlog Management",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 5: 5.3",
+                "KA 7: 7.6"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.3 Balanced Scorecard",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 6: 6.2, 6.4"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.4 Benchmarking and Market Analysis",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 4: 4.2",
+                "KA 6: 6.1, 6.2, 6.4",
+                "KA 7: 7.5",
+                "KA 8: 8.1, 8.2, 8.3, 8.4"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.5 Brainstorming",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 3: 3.1, 3.2, 3.3, 3.4, 3.5",
+                "KA 4: 4.1, 4.2",
+                "KA 6: 6.2, 6.3, 6.4",
+                "KA 7: 7.5, 7.6",
+                "KA 8: 8.4"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.6 Business Capability Analysis",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 6: 6.1, 6.2, 6.4",
+                "KA 7: 7.1"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.7 Business Cases",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 3: 3.1",
+                "KA 5: 5.3, 5.4",
+                "KA 6: 6.1, 6.2, 6.3, 6.4",
+                "KA 7: 7.6",
+                "KA 8: 8.1"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.8 Business Model Canvas",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 6: 6.1, 6.2, 6.4",
+                "KA 7: 7.1, 7.6"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.9 Business Rules Analysis",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 3: 3.2",
+                "KA 4: 4.2",
+                "KA 5: 5.2, 5.4",
+                "KA 7: 7.1",
+                "KA 8: 8.3"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.10 Collaborative Games",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 4: 4.2, 4.5"
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Acceptance and Evaluation Criteria được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "8.1 Measure Solution Performance",
+                "5.3 Prioritize Requirements",
+                "3.5 Identify Business Analysis Performance Improvements",
+                "3.1 Plan Business Analysis Approach"
+              ],
+              "correct_answer": "8.1 Measure Solution Performance",
+              "prompt_en": "In which task is Acceptance and Evaluation Criteria listed?",
+              "options_en": [
+                "8.1 Measure Solution Performance",
+                "5.3 Prioritize Requirements",
+                "3.5 Identify Business Analysis Performance Improvements",
+                "3.1 Plan Business Analysis Approach"
+              ],
+              "explanation_en": "8.1 Measure Solution Performance.",
+              "explanation": "Acceptance and Evaluation Criteria is mapped to: 5.5, 6.2, 7.1, 7.2, 7.3, 7.6, 8.1, 8.2, 8.3."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Acceptance and Evaluation Criteria?",
+              "options": [
+                "7.3 Validate Requirements",
+                "6.2 Define Future State",
+                "7.6 Analyze Potential Value and Recommend Solution",
+                "5.3 Prioritize Requirements"
+              ],
+              "correct_answer": "5.3 Prioritize Requirements",
+              "prompt_en": "Which task does NOT list Acceptance and Evaluation Criteria?",
+              "options_en": [
+                "7.3 Validate Requirements",
+                "6.2 Define Future State",
+                "7.6 Analyze Potential Value and Recommend Solution",
+                "5.3 Prioritize Requirements"
+              ],
+              "explanation_en": "5.3 Prioritize Requirements.",
+              "explanation": "Acceptance and Evaluation Criteria is mapped to: 5.5, 6.2, 7.1, 7.2, 7.3, 7.6, 8.1, 8.2, 8.3; not to 5.3."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Backlog Management được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "7.6 Analyze Potential Value and Recommend Solution",
+                "6.2 Define Future State",
+                "8.4 Assess Enterprise Limitations",
+                "3.1 Plan Business Analysis Approach"
+              ],
+              "correct_answer": "7.6 Analyze Potential Value and Recommend Solution",
+              "prompt_en": "In which task is Backlog Management listed?",
+              "options_en": [
+                "7.6 Analyze Potential Value and Recommend Solution",
+                "6.2 Define Future State",
+                "8.4 Assess Enterprise Limitations",
+                "3.1 Plan Business Analysis Approach"
+              ],
+              "explanation_en": "7.6 Analyze Potential Value and Recommend Solution.",
+              "explanation": "Backlog Management is mapped to: 5.3, 7.6."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Balanced Scorecard được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "6.2 Define Future State",
+                "3.5 Identify Business Analysis Performance Improvements",
+                "8.2 Analyze Performance Measures",
+                "7.2 Verify Requirements"
+              ],
+              "correct_answer": "6.2 Define Future State",
+              "prompt_en": "In which task is Balanced Scorecard listed?",
+              "options_en": [
+                "6.2 Define Future State",
+                "3.5 Identify Business Analysis Performance Improvements",
+                "8.2 Analyze Performance Measures",
+                "7.2 Verify Requirements"
+              ],
+              "explanation_en": "6.2 Define Future State.",
+              "explanation": "Balanced Scorecard is mapped to: 6.2, 6.4."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Benchmarking and Market Analysis được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "3.1 Plan Business Analysis Approach",
+                "3.5 Identify Business Analysis Performance Improvements",
+                "3.4 Plan Business Analysis Information Management",
+                "8.3 Assess Solution Limitations"
+              ],
+              "correct_answer": "8.3 Assess Solution Limitations",
+              "prompt_en": "In which task is Benchmarking and Market Analysis listed?",
+              "options_en": [
+                "3.1 Plan Business Analysis Approach",
+                "3.5 Identify Business Analysis Performance Improvements",
+                "3.4 Plan Business Analysis Information Management",
+                "8.3 Assess Solution Limitations"
+              ],
+              "explanation_en": "8.3 Assess Solution Limitations.",
+              "explanation": "Benchmarking and Market Analysis is mapped to: 4.2, 6.1, 6.2, 6.4, 7.5, 8.1, 8.2, 8.3, 8.4."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Benchmarking and Market Analysis?",
+              "options": [
+                "7.2 Verify Requirements",
+                "8.3 Assess Solution Limitations",
+                "6.2 Define Future State",
+                "8.4 Assess Enterprise Limitations"
+              ],
+              "correct_answer": "7.2 Verify Requirements",
+              "prompt_en": "Which task does NOT list Benchmarking and Market Analysis?",
+              "options_en": [
+                "7.2 Verify Requirements",
+                "8.3 Assess Solution Limitations",
+                "6.2 Define Future State",
+                "8.4 Assess Enterprise Limitations"
+              ],
+              "explanation_en": "7.2 Verify Requirements.",
+              "explanation": "Benchmarking and Market Analysis is mapped to: 4.2, 6.1, 6.2, 6.4, 7.5, 8.1, 8.2, 8.3, 8.4; not to 7.2."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Brainstorming được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "8.1 Measure Solution Performance",
+                "5.3 Prioritize Requirements",
+                "5.5 Approve Requirements",
+                "3.2 Plan Stakeholder Engagement"
+              ],
+              "correct_answer": "3.2 Plan Stakeholder Engagement",
+              "prompt_en": "In which task is Brainstorming listed?",
+              "options_en": [
+                "8.1 Measure Solution Performance",
+                "5.3 Prioritize Requirements",
+                "5.5 Approve Requirements",
+                "3.2 Plan Stakeholder Engagement"
+              ],
+              "explanation_en": "3.2 Plan Stakeholder Engagement.",
+              "explanation": "Brainstorming is mapped to: 3.1, 3.2, 3.3, 3.4, 3.5, 4.1, 4.2, 6.2, 6.3, 6.4, 7.5, 7.6, 8.4."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Brainstorming?",
+              "options": [
+                "5.5 Approve Requirements",
+                "3.5 Identify Business Analysis Performance Improvements",
+                "6.2 Define Future State",
+                "3.1 Plan Business Analysis Approach"
+              ],
+              "correct_answer": "5.5 Approve Requirements",
+              "prompt_en": "Which task does NOT list Brainstorming?",
+              "options_en": [
+                "5.5 Approve Requirements",
+                "3.5 Identify Business Analysis Performance Improvements",
+                "6.2 Define Future State",
+                "3.1 Plan Business Analysis Approach"
+              ],
+              "explanation_en": "5.5 Approve Requirements.",
+              "explanation": "Brainstorming is mapped to: 3.1, 3.2, 3.3, 3.4, 3.5, 4.1, 4.2, 6.2, 6.3, 6.4, 7.5, 7.6, 8.4; not to 5.5."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Business Capability Analysis được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "3.1 Plan Business Analysis Approach",
+                "6.4 Define Change Strategy",
+                "5.1 Trace Requirements",
+                "4.1 Prepare for Elicitation"
+              ],
+              "correct_answer": "6.4 Define Change Strategy",
+              "prompt_en": "In which task is Business Capability Analysis listed?",
+              "options_en": [
+                "3.1 Plan Business Analysis Approach",
+                "6.4 Define Change Strategy",
+                "5.1 Trace Requirements",
+                "4.1 Prepare for Elicitation"
+              ],
+              "explanation_en": "6.4 Define Change Strategy.",
+              "explanation": "Business Capability Analysis is mapped to: 6.1, 6.2, 6.4, 7.1."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Business Capability Analysis?",
+              "options": [
+                "6.2 Define Future State",
+                "7.1 Specify and Model Requirements",
+                "6.4 Define Change Strategy",
+                "7.2 Verify Requirements"
+              ],
+              "correct_answer": "7.2 Verify Requirements",
+              "prompt_en": "Which task does NOT list Business Capability Analysis?",
+              "options_en": [
+                "6.2 Define Future State",
+                "7.1 Specify and Model Requirements",
+                "6.4 Define Change Strategy",
+                "7.2 Verify Requirements"
+              ],
+              "explanation_en": "7.2 Verify Requirements.",
+              "explanation": "Business Capability Analysis is mapped to: 6.1, 6.2, 6.4, 7.1; not to 7.2."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Business Cases được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "6.4 Define Change Strategy",
+                "5.2 Maintain Requirements",
+                "7.1 Specify and Model Requirements",
+                "5.1 Trace Requirements"
+              ],
+              "correct_answer": "6.4 Define Change Strategy",
+              "prompt_en": "In which task is Business Cases listed?",
+              "options_en": [
+                "6.4 Define Change Strategy",
+                "5.2 Maintain Requirements",
+                "7.1 Specify and Model Requirements",
+                "5.1 Trace Requirements"
+              ],
+              "explanation_en": "6.4 Define Change Strategy.",
+              "explanation": "Business Cases is mapped to: 3.1, 5.3, 5.4, 6.1, 6.2, 6.3, 6.4, 7.6, 8.1."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Business Cases?",
+              "options": [
+                "6.3 Assess Risks",
+                "5.4 Assess Requirements Changes",
+                "7.6 Analyze Potential Value and Recommend Solution",
+                "4.2 Conduct Elicitation"
+              ],
+              "correct_answer": "4.2 Conduct Elicitation",
+              "prompt_en": "Which task does NOT list Business Cases?",
+              "options_en": [
+                "6.3 Assess Risks",
+                "5.4 Assess Requirements Changes",
+                "7.6 Analyze Potential Value and Recommend Solution",
+                "4.2 Conduct Elicitation"
+              ],
+              "explanation_en": "4.2 Conduct Elicitation.",
+              "explanation": "Business Cases is mapped to: 3.1, 5.3, 5.4, 6.1, 6.2, 6.3, 6.4, 7.6, 8.1; not to 4.2."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Business Model Canvas được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "6.3 Assess Risks",
+                "8.4 Assess Enterprise Limitations",
+                "7.1 Specify and Model Requirements",
+                "3.3 Plan Business Analysis Governance"
+              ],
+              "correct_answer": "7.1 Specify and Model Requirements",
+              "prompt_en": "In which task is Business Model Canvas listed?",
+              "options_en": [
+                "6.3 Assess Risks",
+                "8.4 Assess Enterprise Limitations",
+                "7.1 Specify and Model Requirements",
+                "3.3 Plan Business Analysis Governance"
+              ],
+              "explanation_en": "7.1 Specify and Model Requirements.",
+              "explanation": "Business Model Canvas is mapped to: 6.1, 6.2, 6.4, 7.1, 7.6."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Business Model Canvas?",
+              "options": [
+                "6.2 Define Future State",
+                "7.1 Specify and Model Requirements",
+                "4.4 Communicate Business Analysis Information",
+                "7.6 Analyze Potential Value and Recommend Solution"
+              ],
+              "correct_answer": "4.4 Communicate Business Analysis Information",
+              "prompt_en": "Which task does NOT list Business Model Canvas?",
+              "options_en": [
+                "6.2 Define Future State",
+                "7.1 Specify and Model Requirements",
+                "4.4 Communicate Business Analysis Information",
+                "7.6 Analyze Potential Value and Recommend Solution"
+              ],
+              "explanation_en": "4.4 Communicate Business Analysis Information.",
+              "explanation": "Business Model Canvas is mapped to: 6.1, 6.2, 6.4, 7.1, 7.6; not to 4.4."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Business Rules Analysis được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "5.4 Assess Requirements Changes",
+                "3.5 Identify Business Analysis Performance Improvements",
+                "3.4 Plan Business Analysis Information Management",
+                "5.1 Trace Requirements"
+              ],
+              "correct_answer": "5.4 Assess Requirements Changes",
+              "prompt_en": "In which task is Business Rules Analysis listed?",
+              "options_en": [
+                "5.4 Assess Requirements Changes",
+                "3.5 Identify Business Analysis Performance Improvements",
+                "3.4 Plan Business Analysis Information Management",
+                "5.1 Trace Requirements"
+              ],
+              "explanation_en": "5.4 Assess Requirements Changes.",
+              "explanation": "Business Rules Analysis is mapped to: 3.2, 4.2, 5.2, 5.4, 7.1, 8.3."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Business Rules Analysis?",
+              "options": [
+                "5.4 Assess Requirements Changes",
+                "7.1 Specify and Model Requirements",
+                "8.5 Recommend Actions to Increase Solution Value",
+                "8.3 Assess Solution Limitations"
+              ],
+              "correct_answer": "8.5 Recommend Actions to Increase Solution Value",
+              "prompt_en": "Which task does NOT list Business Rules Analysis?",
+              "options_en": [
+                "5.4 Assess Requirements Changes",
+                "7.1 Specify and Model Requirements",
+                "8.5 Recommend Actions to Increase Solution Value",
+                "8.3 Assess Solution Limitations"
+              ],
+              "explanation_en": "8.5 Recommend Actions to Increase Solution Value.",
+              "explanation": "Business Rules Analysis is mapped to: 3.2, 4.2, 5.2, 5.4, 7.1, 8.3; not to 8.5."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Collaborative Games được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "4.4 Communicate Business Analysis Information",
+                "6.3 Assess Risks",
+                "3.4 Plan Business Analysis Information Management",
+                "4.5 Manage Stakeholder Collaboration"
+              ],
+              "correct_answer": "4.5 Manage Stakeholder Collaboration",
+              "prompt_en": "In which task is Collaborative Games listed?",
+              "options_en": [
+                "4.4 Communicate Business Analysis Information",
+                "6.3 Assess Risks",
+                "3.4 Plan Business Analysis Information Management",
+                "4.5 Manage Stakeholder Collaboration"
+              ],
+              "explanation_en": "4.5 Manage Stakeholder Collaboration.",
+              "explanation": "Collaborative Games is mapped to: 4.2, 4.5."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_B_1_b2",
+          "node_title": "Appendix B: Techniques to Task Mapping – Bài 2: Theo kỹ thuật 10.11–10.20",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "10.11 Concept Modelling",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 4: 4.2",
+                "KA 6: 6.1",
+                "KA 7: 7.1"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.12 Data Dictionary",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 7: 7.1"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.13 Data Flow Diagrams",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 5: 5.2",
+                "KA 7: 7.1"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.14 Data Mining",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 4: 4.1, 4.2",
+                "KA 6: 6.1",
+                "KA 8: 8.1, 8.2, 8.3, 8.4, 8.5"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.15 Data Modelling",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 4: 4.2",
+                "KA 5: 5.2",
+                "KA 7: 7.1, 7.4"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.16 Decision Analysis",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 5: 5.3, 5.4, 5.5",
+                "KA 6: 6.2, 6.3, 6.4",
+                "KA 7: 7.6",
+                "KA 8: 8.1, 8.3, 8.4, 8.5"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.17 Decision Modelling",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 6: 6.2",
+                "KA 7: 7.1"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.18 Document Analysis",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 3: 3.1, 3.2, 3.3",
+                "KA 4: 4.1, 4.2, 4.3",
+                "KA 5: 5.2, 5.4",
+                "KA 6: 6.1, 6.3",
+                "KA 7: 7.3, 7.5",
+                "KA 8: 8.4"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.19 Estimation",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 3: 3.1",
+                "KA 4: 4.1",
+                "KA 5: 5.3, 5.4",
+                "KA 6: 6.4",
+                "KA 7: 7.6"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.20 Financial Analysis",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 3: 3.1",
+                "KA 5: 5.3, 5.4",
+                "KA 6: 6.1, 6.2, 6.3, 6.4",
+                "KA 7: 7.3, 7.6",
+                "KA 8: 8.5"
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Concept Modelling được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "7.1 Specify and Model Requirements",
+                "7.2 Verify Requirements",
+                "6.2 Define Future State",
+                "5.5 Approve Requirements"
+              ],
+              "correct_answer": "7.1 Specify and Model Requirements",
+              "prompt_en": "In which task is Concept Modelling listed?",
+              "options_en": [
+                "7.1 Specify and Model Requirements",
+                "7.2 Verify Requirements",
+                "6.2 Define Future State",
+                "5.5 Approve Requirements"
+              ],
+              "explanation_en": "7.1 Specify and Model Requirements.",
+              "explanation": "Concept Modelling is mapped to: 4.2, 6.1, 7.1."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Concept Modelling?",
+              "options": [
+                "4.2 Conduct Elicitation",
+                "7.1 Specify and Model Requirements",
+                "5.5 Approve Requirements",
+                "6.1 Analyze Current State"
+              ],
+              "correct_answer": "5.5 Approve Requirements",
+              "prompt_en": "Which task does NOT list Concept Modelling?",
+              "options_en": [
+                "4.2 Conduct Elicitation",
+                "7.1 Specify and Model Requirements",
+                "5.5 Approve Requirements",
+                "6.1 Analyze Current State"
+              ],
+              "explanation_en": "5.5 Approve Requirements.",
+              "explanation": "Concept Modelling is mapped to: 4.2, 6.1, 7.1; not to 5.5."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Data Dictionary được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "6.2 Define Future State",
+                "5.3 Prioritize Requirements",
+                "3.3 Plan Business Analysis Governance",
+                "7.1 Specify and Model Requirements"
+              ],
+              "correct_answer": "7.1 Specify and Model Requirements",
+              "prompt_en": "In which task is Data Dictionary listed?",
+              "options_en": [
+                "6.2 Define Future State",
+                "5.3 Prioritize Requirements",
+                "3.3 Plan Business Analysis Governance",
+                "7.1 Specify and Model Requirements"
+              ],
+              "explanation_en": "7.1 Specify and Model Requirements.",
+              "explanation": "Data Dictionary is mapped to: 7.1."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Data Flow Diagrams được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "6.4 Define Change Strategy",
+                "3.2 Plan Stakeholder Engagement",
+                "8.3 Assess Solution Limitations",
+                "7.1 Specify and Model Requirements"
+              ],
+              "correct_answer": "7.1 Specify and Model Requirements",
+              "prompt_en": "In which task is Data Flow Diagrams listed?",
+              "options_en": [
+                "6.4 Define Change Strategy",
+                "3.2 Plan Stakeholder Engagement",
+                "8.3 Assess Solution Limitations",
+                "7.1 Specify and Model Requirements"
+              ],
+              "explanation_en": "7.1 Specify and Model Requirements.",
+              "explanation": "Data Flow Diagrams is mapped to: 5.2, 7.1."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Data Mining được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "8.1 Measure Solution Performance",
+                "6.2 Define Future State",
+                "3.4 Plan Business Analysis Information Management",
+                "3.1 Plan Business Analysis Approach"
+              ],
+              "correct_answer": "8.1 Measure Solution Performance",
+              "prompt_en": "In which task is Data Mining listed?",
+              "options_en": [
+                "8.1 Measure Solution Performance",
+                "6.2 Define Future State",
+                "3.4 Plan Business Analysis Information Management",
+                "3.1 Plan Business Analysis Approach"
+              ],
+              "explanation_en": "8.1 Measure Solution Performance.",
+              "explanation": "Data Mining is mapped to: 4.1, 4.2, 6.1, 8.1, 8.2, 8.3, 8.4, 8.5."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Data Mining?",
+              "options": [
+                "3.1 Plan Business Analysis Approach",
+                "8.2 Analyze Performance Measures",
+                "8.4 Assess Enterprise Limitations",
+                "8.3 Assess Solution Limitations"
+              ],
+              "correct_answer": "3.1 Plan Business Analysis Approach",
+              "prompt_en": "Which task does NOT list Data Mining?",
+              "options_en": [
+                "3.1 Plan Business Analysis Approach",
+                "8.2 Analyze Performance Measures",
+                "8.4 Assess Enterprise Limitations",
+                "8.3 Assess Solution Limitations"
+              ],
+              "explanation_en": "3.1 Plan Business Analysis Approach.",
+              "explanation": "Data Mining is mapped to: 4.1, 4.2, 6.1, 8.1, 8.2, 8.3, 8.4, 8.5; not to 3.1."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Data Modelling được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "4.5 Manage Stakeholder Collaboration",
+                "8.2 Analyze Performance Measures",
+                "8.5 Recommend Actions to Increase Solution Value",
+                "5.2 Maintain Requirements"
+              ],
+              "correct_answer": "5.2 Maintain Requirements",
+              "prompt_en": "In which task is Data Modelling listed?",
+              "options_en": [
+                "4.5 Manage Stakeholder Collaboration",
+                "8.2 Analyze Performance Measures",
+                "8.5 Recommend Actions to Increase Solution Value",
+                "5.2 Maintain Requirements"
+              ],
+              "explanation_en": "5.2 Maintain Requirements.",
+              "explanation": "Data Modelling is mapped to: 4.2, 5.2, 7.1, 7.4."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Data Modelling?",
+              "options": [
+                "7.4 Define Requirements Architecture",
+                "6.1 Analyze Current State",
+                "5.2 Maintain Requirements",
+                "4.2 Conduct Elicitation"
+              ],
+              "correct_answer": "6.1 Analyze Current State",
+              "prompt_en": "Which task does NOT list Data Modelling?",
+              "options_en": [
+                "7.4 Define Requirements Architecture",
+                "6.1 Analyze Current State",
+                "5.2 Maintain Requirements",
+                "4.2 Conduct Elicitation"
+              ],
+              "explanation_en": "6.1 Analyze Current State.",
+              "explanation": "Data Modelling is mapped to: 4.2, 5.2, 7.1, 7.4; not to 6.1."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Decision Analysis được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "6.4 Define Change Strategy",
+                "4.1 Prepare for Elicitation",
+                "7.1 Specify and Model Requirements",
+                "4.3 Confirm Elicitation Results"
+              ],
+              "correct_answer": "6.4 Define Change Strategy",
+              "prompt_en": "In which task is Decision Analysis listed?",
+              "options_en": [
+                "6.4 Define Change Strategy",
+                "4.1 Prepare for Elicitation",
+                "7.1 Specify and Model Requirements",
+                "4.3 Confirm Elicitation Results"
+              ],
+              "explanation_en": "6.4 Define Change Strategy.",
+              "explanation": "Decision Analysis is mapped to: 5.3, 5.4, 5.5, 6.2, 6.3, 6.4, 7.6, 8.1, 8.3, 8.4, 8.5."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Decision Analysis?",
+              "options": [
+                "5.3 Prioritize Requirements",
+                "7.6 Analyze Potential Value and Recommend Solution",
+                "7.4 Define Requirements Architecture",
+                "8.3 Assess Solution Limitations"
+              ],
+              "correct_answer": "7.4 Define Requirements Architecture",
+              "prompt_en": "Which task does NOT list Decision Analysis?",
+              "options_en": [
+                "5.3 Prioritize Requirements",
+                "7.6 Analyze Potential Value and Recommend Solution",
+                "7.4 Define Requirements Architecture",
+                "8.3 Assess Solution Limitations"
+              ],
+              "explanation_en": "7.4 Define Requirements Architecture.",
+              "explanation": "Decision Analysis is mapped to: 5.3, 5.4, 5.5, 6.2, 6.3, 6.4, 7.6, 8.1, 8.3, 8.4, 8.5; not to 7.4."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Decision Modelling được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "8.3 Assess Solution Limitations",
+                "6.2 Define Future State",
+                "6.1 Analyze Current State",
+                "8.5 Recommend Actions to Increase Solution Value"
+              ],
+              "correct_answer": "6.2 Define Future State",
+              "prompt_en": "In which task is Decision Modelling listed?",
+              "options_en": [
+                "8.3 Assess Solution Limitations",
+                "6.2 Define Future State",
+                "6.1 Analyze Current State",
+                "8.5 Recommend Actions to Increase Solution Value"
+              ],
+              "explanation_en": "6.2 Define Future State.",
+              "explanation": "Decision Modelling is mapped to: 6.2, 7.1."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Document Analysis được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "5.3 Prioritize Requirements",
+                "6.3 Assess Risks",
+                "6.2 Define Future State",
+                "8.2 Analyze Performance Measures"
+              ],
+              "correct_answer": "6.3 Assess Risks",
+              "prompt_en": "In which task is Document Analysis listed?",
+              "options_en": [
+                "5.3 Prioritize Requirements",
+                "6.3 Assess Risks",
+                "6.2 Define Future State",
+                "8.2 Analyze Performance Measures"
+              ],
+              "explanation_en": "6.3 Assess Risks.",
+              "explanation": "Document Analysis is mapped to: 3.1, 3.2, 3.3, 4.1, 4.2, 4.3, 5.2, 5.4, 6.1, 6.3, 7.3, 7.5, 8.4."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Document Analysis?",
+              "options": [
+                "3.2 Plan Stakeholder Engagement",
+                "6.1 Analyze Current State",
+                "7.1 Specify and Model Requirements",
+                "7.5 Define Design Options"
+              ],
+              "correct_answer": "7.1 Specify and Model Requirements",
+              "prompt_en": "Which task does NOT list Document Analysis?",
+              "options_en": [
+                "3.2 Plan Stakeholder Engagement",
+                "6.1 Analyze Current State",
+                "7.1 Specify and Model Requirements",
+                "7.5 Define Design Options"
+              ],
+              "explanation_en": "7.1 Specify and Model Requirements.",
+              "explanation": "Document Analysis is mapped to: 3.1, 3.2, 3.3, 4.1, 4.2, 4.3, 5.2, 5.4, 6.1, 6.3, 7.3, 7.5, 8.4; not to 7.1."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Estimation được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "3.2 Plan Stakeholder Engagement",
+                "7.6 Analyze Potential Value and Recommend Solution",
+                "4.3 Confirm Elicitation Results",
+                "4.2 Conduct Elicitation"
+              ],
+              "correct_answer": "7.6 Analyze Potential Value and Recommend Solution",
+              "prompt_en": "In which task is Estimation listed?",
+              "options_en": [
+                "3.2 Plan Stakeholder Engagement",
+                "7.6 Analyze Potential Value and Recommend Solution",
+                "4.3 Confirm Elicitation Results",
+                "4.2 Conduct Elicitation"
+              ],
+              "explanation_en": "7.6 Analyze Potential Value and Recommend Solution.",
+              "explanation": "Estimation is mapped to: 3.1, 4.1, 5.3, 5.4, 6.4, 7.6."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Estimation?",
+              "options": [
+                "6.4 Define Change Strategy",
+                "3.3 Plan Business Analysis Governance",
+                "5.4 Assess Requirements Changes",
+                "4.1 Prepare for Elicitation"
+              ],
+              "correct_answer": "3.3 Plan Business Analysis Governance",
+              "prompt_en": "Which task does NOT list Estimation?",
+              "options_en": [
+                "6.4 Define Change Strategy",
+                "3.3 Plan Business Analysis Governance",
+                "5.4 Assess Requirements Changes",
+                "4.1 Prepare for Elicitation"
+              ],
+              "explanation_en": "3.3 Plan Business Analysis Governance.",
+              "explanation": "Estimation is mapped to: 3.1, 4.1, 5.3, 5.4, 6.4, 7.6; not to 3.3."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Financial Analysis được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "5.2 Maintain Requirements",
+                "6.1 Analyze Current State",
+                "4.4 Communicate Business Analysis Information",
+                "5.5 Approve Requirements"
+              ],
+              "correct_answer": "6.1 Analyze Current State",
+              "prompt_en": "In which task is Financial Analysis listed?",
+              "options_en": [
+                "5.2 Maintain Requirements",
+                "6.1 Analyze Current State",
+                "4.4 Communicate Business Analysis Information",
+                "5.5 Approve Requirements"
+              ],
+              "explanation_en": "6.1 Analyze Current State.",
+              "explanation": "Financial Analysis is mapped to: 3.1, 5.3, 5.4, 6.1, 6.2, 6.3, 6.4, 7.3, 7.6, 8.5."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Financial Analysis?",
+              "options": [
+                "6.1 Analyze Current State",
+                "4.1 Prepare for Elicitation",
+                "6.3 Assess Risks",
+                "5.3 Prioritize Requirements"
+              ],
+              "correct_answer": "4.1 Prepare for Elicitation",
+              "prompt_en": "Which task does NOT list Financial Analysis?",
+              "options_en": [
+                "6.1 Analyze Current State",
+                "4.1 Prepare for Elicitation",
+                "6.3 Assess Risks",
+                "5.3 Prioritize Requirements"
+              ],
+              "explanation_en": "4.1 Prepare for Elicitation.",
+              "explanation": "Financial Analysis is mapped to: 3.1, 5.3, 5.4, 6.1, 6.2, 6.3, 6.4, 7.3, 7.6, 8.5; not to 4.1."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_B_1_b3",
+          "node_title": "Appendix B: Techniques to Task Mapping – Bài 3: Theo kỹ thuật 10.21–10.30",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "10.21 Focus Groups",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 4: 4.2",
+                "KA 6: 6.1, 6.4",
+                "KA 7: 7.6",
+                "KA 8: 8.1, 8.5"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.22 Functional Decomposition",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 3: 3.1",
+                "KA 5: 5.1, 5.2",
+                "KA 6: 6.1, 6.2, 6.4",
+                "KA 7: 7.1, 7.4"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.23 Glossary",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 7: 7.1"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.24 Interface Analysis",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 4: 4.2",
+                "KA 5: 5.4",
+                "KA 7: 7.1"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.25 Interviews",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 3: 3.1, 3.2, 3.3, 3.4, 3.5",
+                "KA 4: 4.1, 4.2, 4.3, 4.4",
+                "KA 5: 5.3, 5.4",
+                "KA 6: 6.1, 6.2, 6.3, 6.4",
+                "KA 7: 7.4, 7.5, 7.6",
+                "KA 8: 8.2, 8.3, 8.4"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.26 Item Tracking",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 3: 3.1, 3.2, 3.3, 3.4, 3.5",
+                "KA 5: 5.3, 5.4, 5.5",
+                "KA 6: 6.1",
+                "KA 7: 7.2, 7.3",
+                "KA 8: 8.3, 8.4"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.27 Lessons Learned",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 3: 3.1, 3.2, 3.3, 3.4, 3.5",
+                "KA 4: 4.5",
+                "KA 6: 6.1, 6.2, 6.3, 6.4",
+                "KA 7: 7.5",
+                "KA 8: 8.3, 8.4"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.28 Metrics and Key Performance Indicators (KPIs)",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 3: 3.5",
+                "KA 6: 6.1, 6.2",
+                "KA 7: 7.2, 7.3, 7.6",
+                "KA 8: 8.1, 8.2"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.29 Mind Mapping",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 3: 3.2, 3.4",
+                "KA 4: 4.1, 4.2",
+                "KA 6: 6.1, 6.2, 6.3, 6.4",
+                "KA 7: 7.5"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.30 Non-Functional Requirements Analysis",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 7: 7.1",
+                "KA 8: 8.1"
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Focus Groups được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "6.2 Define Future State",
+                "7.4 Define Requirements Architecture",
+                "3.1 Plan Business Analysis Approach",
+                "7.6 Analyze Potential Value and Recommend Solution"
+              ],
+              "correct_answer": "7.6 Analyze Potential Value and Recommend Solution",
+              "prompt_en": "In which task is Focus Groups listed?",
+              "options_en": [
+                "6.2 Define Future State",
+                "7.4 Define Requirements Architecture",
+                "3.1 Plan Business Analysis Approach",
+                "7.6 Analyze Potential Value and Recommend Solution"
+              ],
+              "explanation_en": "7.6 Analyze Potential Value and Recommend Solution.",
+              "explanation": "Focus Groups is mapped to: 4.2, 6.1, 6.4, 7.6, 8.1, 8.5."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Focus Groups?",
+              "options": [
+                "5.1 Trace Requirements",
+                "8.5 Recommend Actions to Increase Solution Value",
+                "6.1 Analyze Current State",
+                "6.4 Define Change Strategy"
+              ],
+              "correct_answer": "5.1 Trace Requirements",
+              "prompt_en": "Which task does NOT list Focus Groups?",
+              "options_en": [
+                "5.1 Trace Requirements",
+                "8.5 Recommend Actions to Increase Solution Value",
+                "6.1 Analyze Current State",
+                "6.4 Define Change Strategy"
+              ],
+              "explanation_en": "5.1 Trace Requirements.",
+              "explanation": "Focus Groups is mapped to: 4.2, 6.1, 6.4, 7.6, 8.1, 8.5; not to 5.1."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Functional Decomposition được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "8.2 Analyze Performance Measures",
+                "4.2 Conduct Elicitation",
+                "8.5 Recommend Actions to Increase Solution Value",
+                "5.1 Trace Requirements"
+              ],
+              "correct_answer": "5.1 Trace Requirements",
+              "prompt_en": "In which task is Functional Decomposition listed?",
+              "options_en": [
+                "8.2 Analyze Performance Measures",
+                "4.2 Conduct Elicitation",
+                "8.5 Recommend Actions to Increase Solution Value",
+                "5.1 Trace Requirements"
+              ],
+              "explanation_en": "5.1 Trace Requirements.",
+              "explanation": "Functional Decomposition is mapped to: 3.1, 5.1, 5.2, 6.1, 6.2, 6.4, 7.1, 7.4."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Functional Decomposition?",
+              "options": [
+                "5.2 Maintain Requirements",
+                "4.1 Prepare for Elicitation",
+                "6.4 Define Change Strategy",
+                "3.1 Plan Business Analysis Approach"
+              ],
+              "correct_answer": "4.1 Prepare for Elicitation",
+              "prompt_en": "Which task does NOT list Functional Decomposition?",
+              "options_en": [
+                "5.2 Maintain Requirements",
+                "4.1 Prepare for Elicitation",
+                "6.4 Define Change Strategy",
+                "3.1 Plan Business Analysis Approach"
+              ],
+              "explanation_en": "4.1 Prepare for Elicitation.",
+              "explanation": "Functional Decomposition is mapped to: 3.1, 5.1, 5.2, 6.1, 6.2, 6.4, 7.1, 7.4; not to 4.1."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Glossary được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "7.1 Specify and Model Requirements",
+                "3.3 Plan Business Analysis Governance",
+                "5.2 Maintain Requirements",
+                "6.4 Define Change Strategy"
+              ],
+              "correct_answer": "7.1 Specify and Model Requirements",
+              "prompt_en": "In which task is Glossary listed?",
+              "options_en": [
+                "7.1 Specify and Model Requirements",
+                "3.3 Plan Business Analysis Governance",
+                "5.2 Maintain Requirements",
+                "6.4 Define Change Strategy"
+              ],
+              "explanation_en": "7.1 Specify and Model Requirements.",
+              "explanation": "Glossary is mapped to: 7.1."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Interface Analysis được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "6.2 Define Future State",
+                "4.2 Conduct Elicitation",
+                "8.2 Analyze Performance Measures",
+                "3.1 Plan Business Analysis Approach"
+              ],
+              "correct_answer": "4.2 Conduct Elicitation",
+              "prompt_en": "In which task is Interface Analysis listed?",
+              "options_en": [
+                "6.2 Define Future State",
+                "4.2 Conduct Elicitation",
+                "8.2 Analyze Performance Measures",
+                "3.1 Plan Business Analysis Approach"
+              ],
+              "explanation_en": "4.2 Conduct Elicitation.",
+              "explanation": "Interface Analysis is mapped to: 4.2, 5.4, 7.1."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Interface Analysis?",
+              "options": [
+                "4.2 Conduct Elicitation",
+                "7.1 Specify and Model Requirements",
+                "5.4 Assess Requirements Changes",
+                "4.1 Prepare for Elicitation"
+              ],
+              "correct_answer": "4.1 Prepare for Elicitation",
+              "prompt_en": "Which task does NOT list Interface Analysis?",
+              "options_en": [
+                "4.2 Conduct Elicitation",
+                "7.1 Specify and Model Requirements",
+                "5.4 Assess Requirements Changes",
+                "4.1 Prepare for Elicitation"
+              ],
+              "explanation_en": "4.1 Prepare for Elicitation.",
+              "explanation": "Interface Analysis is mapped to: 4.2, 5.4, 7.1; not to 4.1."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Interviews được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "5.5 Approve Requirements",
+                "7.6 Analyze Potential Value and Recommend Solution",
+                "7.3 Validate Requirements",
+                "5.2 Maintain Requirements"
+              ],
+              "correct_answer": "7.6 Analyze Potential Value and Recommend Solution",
+              "prompt_en": "In which task is Interviews listed?",
+              "options_en": [
+                "5.5 Approve Requirements",
+                "7.6 Analyze Potential Value and Recommend Solution",
+                "7.3 Validate Requirements",
+                "5.2 Maintain Requirements"
+              ],
+              "explanation_en": "7.6 Analyze Potential Value and Recommend Solution.",
+              "explanation": "Interviews is mapped to: 3.1, 3.2, 3.3, 3.4, 3.5, 4.1, 4.2, 4.3, 4.4, 5.3, 5.4, 6.1, 6.2, 6.3, 6.4, 7.4, 7.5, 7.6, 8.2, 8.3, 8.4."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Interviews?",
+              "options": [
+                "8.5 Recommend Actions to Increase Solution Value",
+                "8.2 Analyze Performance Measures",
+                "6.4 Define Change Strategy",
+                "6.2 Define Future State"
+              ],
+              "correct_answer": "8.5 Recommend Actions to Increase Solution Value",
+              "prompt_en": "Which task does NOT list Interviews?",
+              "options_en": [
+                "8.5 Recommend Actions to Increase Solution Value",
+                "8.2 Analyze Performance Measures",
+                "6.4 Define Change Strategy",
+                "6.2 Define Future State"
+              ],
+              "explanation_en": "8.5 Recommend Actions to Increase Solution Value.",
+              "explanation": "Interviews is mapped to: 3.1, 3.2, 3.3, 3.4, 3.5, 4.1, 4.2, 4.3, 4.4, 5.3, 5.4, 6.1, 6.2, 6.3, 6.4, 7.4, 7.5, 7.6, 8.2, 8.3, 8.4; not to 8.5."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Item Tracking được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "4.4 Communicate Business Analysis Information",
+                "8.2 Analyze Performance Measures",
+                "7.6 Analyze Potential Value and Recommend Solution",
+                "3.3 Plan Business Analysis Governance"
+              ],
+              "correct_answer": "3.3 Plan Business Analysis Governance",
+              "prompt_en": "In which task is Item Tracking listed?",
+              "options_en": [
+                "4.4 Communicate Business Analysis Information",
+                "8.2 Analyze Performance Measures",
+                "7.6 Analyze Potential Value and Recommend Solution",
+                "3.3 Plan Business Analysis Governance"
+              ],
+              "explanation_en": "3.3 Plan Business Analysis Governance.",
+              "explanation": "Item Tracking is mapped to: 3.1, 3.2, 3.3, 3.4, 3.5, 5.3, 5.4, 5.5, 6.1, 7.2, 7.3, 8.3, 8.4."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Item Tracking?",
+              "options": [
+                "6.1 Analyze Current State",
+                "3.4 Plan Business Analysis Information Management",
+                "4.4 Communicate Business Analysis Information",
+                "3.5 Identify Business Analysis Performance Improvements"
+              ],
+              "correct_answer": "4.4 Communicate Business Analysis Information",
+              "prompt_en": "Which task does NOT list Item Tracking?",
+              "options_en": [
+                "6.1 Analyze Current State",
+                "3.4 Plan Business Analysis Information Management",
+                "4.4 Communicate Business Analysis Information",
+                "3.5 Identify Business Analysis Performance Improvements"
+              ],
+              "explanation_en": "4.4 Communicate Business Analysis Information.",
+              "explanation": "Item Tracking is mapped to: 3.1, 3.2, 3.3, 3.4, 3.5, 5.3, 5.4, 5.5, 6.1, 7.2, 7.3, 8.3, 8.4; not to 4.4."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Lessons Learned được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "8.1 Measure Solution Performance",
+                "4.2 Conduct Elicitation",
+                "6.1 Analyze Current State",
+                "7.1 Specify and Model Requirements"
+              ],
+              "correct_answer": "6.1 Analyze Current State",
+              "prompt_en": "In which task is Lessons Learned listed?",
+              "options_en": [
+                "8.1 Measure Solution Performance",
+                "4.2 Conduct Elicitation",
+                "6.1 Analyze Current State",
+                "7.1 Specify and Model Requirements"
+              ],
+              "explanation_en": "6.1 Analyze Current State.",
+              "explanation": "Lessons Learned is mapped to: 3.1, 3.2, 3.3, 3.4, 3.5, 4.5, 6.1, 6.2, 6.3, 6.4, 7.5, 8.3, 8.4."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Lessons Learned?",
+              "options": [
+                "7.4 Define Requirements Architecture",
+                "6.4 Define Change Strategy",
+                "3.3 Plan Business Analysis Governance",
+                "6.1 Analyze Current State"
+              ],
+              "correct_answer": "7.4 Define Requirements Architecture",
+              "prompt_en": "Which task does NOT list Lessons Learned?",
+              "options_en": [
+                "7.4 Define Requirements Architecture",
+                "6.4 Define Change Strategy",
+                "3.3 Plan Business Analysis Governance",
+                "6.1 Analyze Current State"
+              ],
+              "explanation_en": "7.4 Define Requirements Architecture.",
+              "explanation": "Lessons Learned is mapped to: 3.1, 3.2, 3.3, 3.4, 3.5, 4.5, 6.1, 6.2, 6.3, 6.4, 7.5, 8.3, 8.4; not to 7.4."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Metrics and Key Performance Indicators (KPIs) được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "8.4 Assess Enterprise Limitations",
+                "4.1 Prepare for Elicitation",
+                "3.1 Plan Business Analysis Approach",
+                "7.3 Validate Requirements"
+              ],
+              "correct_answer": "7.3 Validate Requirements",
+              "prompt_en": "In which task is Metrics and Key Performance Indicators (KPIs) listed?",
+              "options_en": [
+                "8.4 Assess Enterprise Limitations",
+                "4.1 Prepare for Elicitation",
+                "3.1 Plan Business Analysis Approach",
+                "7.3 Validate Requirements"
+              ],
+              "explanation_en": "7.3 Validate Requirements.",
+              "explanation": "Metrics and Key Performance Indicators (KPIs) is mapped to: 3.5, 6.1, 6.2, 7.2, 7.3, 7.6, 8.1, 8.2."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Metrics and Key Performance Indicators (KPIs)?",
+              "options": [
+                "6.2 Define Future State",
+                "6.4 Define Change Strategy",
+                "7.2 Verify Requirements",
+                "3.5 Identify Business Analysis Performance Improvements"
+              ],
+              "correct_answer": "6.4 Define Change Strategy",
+              "prompt_en": "Which task does NOT list Metrics and Key Performance Indicators (KPIs)?",
+              "options_en": [
+                "6.2 Define Future State",
+                "6.4 Define Change Strategy",
+                "7.2 Verify Requirements",
+                "3.5 Identify Business Analysis Performance Improvements"
+              ],
+              "explanation_en": "6.4 Define Change Strategy.",
+              "explanation": "Metrics and Key Performance Indicators (KPIs) is mapped to: 3.5, 6.1, 6.2, 7.2, 7.3, 7.6, 8.1, 8.2; not to 6.4."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Mind Mapping được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "4.5 Manage Stakeholder Collaboration",
+                "7.2 Verify Requirements",
+                "7.5 Define Design Options",
+                "4.4 Communicate Business Analysis Information"
+              ],
+              "correct_answer": "7.5 Define Design Options",
+              "prompt_en": "In which task is Mind Mapping listed?",
+              "options_en": [
+                "4.5 Manage Stakeholder Collaboration",
+                "7.2 Verify Requirements",
+                "7.5 Define Design Options",
+                "4.4 Communicate Business Analysis Information"
+              ],
+              "explanation_en": "7.5 Define Design Options.",
+              "explanation": "Mind Mapping is mapped to: 3.2, 3.4, 4.1, 4.2, 6.1, 6.2, 6.3, 6.4, 7.5."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Mind Mapping?",
+              "options": [
+                "6.2 Define Future State",
+                "6.3 Assess Risks",
+                "7.5 Define Design Options",
+                "4.4 Communicate Business Analysis Information"
+              ],
+              "correct_answer": "4.4 Communicate Business Analysis Information",
+              "prompt_en": "Which task does NOT list Mind Mapping?",
+              "options_en": [
+                "6.2 Define Future State",
+                "6.3 Assess Risks",
+                "7.5 Define Design Options",
+                "4.4 Communicate Business Analysis Information"
+              ],
+              "explanation_en": "4.4 Communicate Business Analysis Information.",
+              "explanation": "Mind Mapping is mapped to: 3.2, 3.4, 4.1, 4.2, 6.1, 6.2, 6.3, 6.4, 7.5; not to 4.4."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Non-Functional Requirements Analysis được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "4.3 Confirm Elicitation Results",
+                "5.2 Maintain Requirements",
+                "7.1 Specify and Model Requirements",
+                "7.4 Define Requirements Architecture"
+              ],
+              "correct_answer": "7.1 Specify and Model Requirements",
+              "prompt_en": "In which task is Non-Functional Requirements Analysis listed?",
+              "options_en": [
+                "4.3 Confirm Elicitation Results",
+                "5.2 Maintain Requirements",
+                "7.1 Specify and Model Requirements",
+                "7.4 Define Requirements Architecture"
+              ],
+              "explanation_en": "7.1 Specify and Model Requirements.",
+              "explanation": "Non-Functional Requirements Analysis is mapped to: 7.1, 8.1."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_B_1_b4",
+          "node_title": "Appendix B: Techniques to Task Mapping – Bài 4: Theo kỹ thuật 10.31–10.40",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "10.31 Observation",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 3: 3.5",
+                "KA 4: 4.2",
+                "KA 6: 6.1",
+                "KA 8: 8.1, 8.2, 8.4"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.32 Organizational Modelling",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 3: 3.3",
+                "KA 6: 6.1, 6.2, 6.4",
+                "KA 7: 7.1, 7.4",
+                "KA 8: 8.4, 8.5"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.33 Prioritization",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 5: 5.3",
+                "KA 8: 8.5"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.34 Process Analysis",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 3: 3.5",
+                "KA 4: 4.2",
+                "KA 6: 6.1",
+                "KA 8: 8.4, 8.5"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.35 Process Modelling",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 3: 3.1, 3.2, 3.3, 3.4, 3.5",
+                "KA 4: 4.2",
+                "KA 5: 5.2",
+                "KA 6: 6.2, 6.4",
+                "KA 7: 7.1",
+                "KA 8: 8.4"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.36 Prototyping",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 4: 4.2",
+                "KA 6: 6.2",
+                "KA 7: 7.1",
+                "KA 8: 8.1"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.37 Reviews",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 3: 3.2, 3.3, 3.5",
+                "KA 4: 4.3, 4.4",
+                "KA 5: 5.5",
+                "KA 7: 7.2, 7.3"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.38 Risk Analysis and Management",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 3: 3.2, 3.5",
+                "KA 4: 4.1, 4.5",
+                "KA 5: 5.3, 5.4",
+                "KA 6: 6.1, 6.3",
+                "KA 7: 7.3, 7.6",
+                "KA 8: 8.2, 8.3, 8.4, 8.5"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.39 Roles and Permissions Matrix",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 8: 8.4"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.40 Root Cause Analysis",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 3: 3.5",
+                "KA 6: 6.1, 6.3",
+                "KA 7: 7.1, 7.5",
+                "KA 8: 8.2, 8.3, 8.4"
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Observation được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "7.1 Specify and Model Requirements",
+                "3.4 Plan Business Analysis Information Management",
+                "5.2 Maintain Requirements",
+                "8.1 Measure Solution Performance"
+              ],
+              "correct_answer": "8.1 Measure Solution Performance",
+              "prompt_en": "In which task is Observation listed?",
+              "options_en": [
+                "7.1 Specify and Model Requirements",
+                "3.4 Plan Business Analysis Information Management",
+                "5.2 Maintain Requirements",
+                "8.1 Measure Solution Performance"
+              ],
+              "explanation_en": "8.1 Measure Solution Performance.",
+              "explanation": "Observation is mapped to: 3.5, 4.2, 6.1, 8.1, 8.2, 8.4."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Observation?",
+              "options": [
+                "8.4 Assess Enterprise Limitations",
+                "6.1 Analyze Current State",
+                "7.6 Analyze Potential Value and Recommend Solution",
+                "4.2 Conduct Elicitation"
+              ],
+              "correct_answer": "7.6 Analyze Potential Value and Recommend Solution",
+              "prompt_en": "Which task does NOT list Observation?",
+              "options_en": [
+                "8.4 Assess Enterprise Limitations",
+                "6.1 Analyze Current State",
+                "7.6 Analyze Potential Value and Recommend Solution",
+                "4.2 Conduct Elicitation"
+              ],
+              "explanation_en": "7.6 Analyze Potential Value and Recommend Solution.",
+              "explanation": "Observation is mapped to: 3.5, 4.2, 6.1, 8.1, 8.2, 8.4; not to 7.6."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Organizational Modelling được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "4.2 Conduct Elicitation",
+                "6.3 Assess Risks",
+                "3.2 Plan Stakeholder Engagement",
+                "7.1 Specify and Model Requirements"
+              ],
+              "correct_answer": "7.1 Specify and Model Requirements",
+              "prompt_en": "In which task is Organizational Modelling listed?",
+              "options_en": [
+                "4.2 Conduct Elicitation",
+                "6.3 Assess Risks",
+                "3.2 Plan Stakeholder Engagement",
+                "7.1 Specify and Model Requirements"
+              ],
+              "explanation_en": "7.1 Specify and Model Requirements.",
+              "explanation": "Organizational Modelling is mapped to: 3.3, 6.1, 6.2, 6.4, 7.1, 7.4, 8.4, 8.5."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Organizational Modelling?",
+              "options": [
+                "3.4 Plan Business Analysis Information Management",
+                "8.5 Recommend Actions to Increase Solution Value",
+                "7.4 Define Requirements Architecture",
+                "6.4 Define Change Strategy"
+              ],
+              "correct_answer": "3.4 Plan Business Analysis Information Management",
+              "prompt_en": "Which task does NOT list Organizational Modelling?",
+              "options_en": [
+                "3.4 Plan Business Analysis Information Management",
+                "8.5 Recommend Actions to Increase Solution Value",
+                "7.4 Define Requirements Architecture",
+                "6.4 Define Change Strategy"
+              ],
+              "explanation_en": "3.4 Plan Business Analysis Information Management.",
+              "explanation": "Organizational Modelling is mapped to: 3.3, 6.1, 6.2, 6.4, 7.1, 7.4, 8.4, 8.5; not to 3.4."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Prioritization được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "7.5 Define Design Options",
+                "3.3 Plan Business Analysis Governance",
+                "5.1 Trace Requirements",
+                "5.3 Prioritize Requirements"
+              ],
+              "correct_answer": "5.3 Prioritize Requirements",
+              "prompt_en": "In which task is Prioritization listed?",
+              "options_en": [
+                "7.5 Define Design Options",
+                "3.3 Plan Business Analysis Governance",
+                "5.1 Trace Requirements",
+                "5.3 Prioritize Requirements"
+              ],
+              "explanation_en": "5.3 Prioritize Requirements.",
+              "explanation": "Prioritization is mapped to: 5.3, 8.5."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Process Analysis được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "3.5 Identify Business Analysis Performance Improvements",
+                "4.1 Prepare for Elicitation",
+                "3.4 Plan Business Analysis Information Management",
+                "7.5 Define Design Options"
+              ],
+              "correct_answer": "3.5 Identify Business Analysis Performance Improvements",
+              "prompt_en": "In which task is Process Analysis listed?",
+              "options_en": [
+                "3.5 Identify Business Analysis Performance Improvements",
+                "4.1 Prepare for Elicitation",
+                "3.4 Plan Business Analysis Information Management",
+                "7.5 Define Design Options"
+              ],
+              "explanation_en": "3.5 Identify Business Analysis Performance Improvements.",
+              "explanation": "Process Analysis is mapped to: 3.5, 4.2, 6.1, 8.4, 8.5."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Process Analysis?",
+              "options": [
+                "4.2 Conduct Elicitation",
+                "6.1 Analyze Current State",
+                "8.5 Recommend Actions to Increase Solution Value",
+                "4.5 Manage Stakeholder Collaboration"
+              ],
+              "correct_answer": "4.5 Manage Stakeholder Collaboration",
+              "prompt_en": "Which task does NOT list Process Analysis?",
+              "options_en": [
+                "4.2 Conduct Elicitation",
+                "6.1 Analyze Current State",
+                "8.5 Recommend Actions to Increase Solution Value",
+                "4.5 Manage Stakeholder Collaboration"
+              ],
+              "explanation_en": "4.5 Manage Stakeholder Collaboration.",
+              "explanation": "Process Analysis is mapped to: 3.5, 4.2, 6.1, 8.4, 8.5; not to 4.5."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Process Modelling được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "4.1 Prepare for Elicitation",
+                "3.1 Plan Business Analysis Approach",
+                "8.1 Measure Solution Performance",
+                "7.2 Verify Requirements"
+              ],
+              "correct_answer": "3.1 Plan Business Analysis Approach",
+              "prompt_en": "In which task is Process Modelling listed?",
+              "options_en": [
+                "4.1 Prepare for Elicitation",
+                "3.1 Plan Business Analysis Approach",
+                "8.1 Measure Solution Performance",
+                "7.2 Verify Requirements"
+              ],
+              "explanation_en": "3.1 Plan Business Analysis Approach.",
+              "explanation": "Process Modelling is mapped to: 3.1, 3.2, 3.3, 3.4, 3.5, 4.2, 5.2, 6.2, 6.4, 7.1, 8.4."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Process Modelling?",
+              "options": [
+                "6.4 Define Change Strategy",
+                "3.3 Plan Business Analysis Governance",
+                "7.5 Define Design Options",
+                "5.2 Maintain Requirements"
+              ],
+              "correct_answer": "7.5 Define Design Options",
+              "prompt_en": "Which task does NOT list Process Modelling?",
+              "options_en": [
+                "6.4 Define Change Strategy",
+                "3.3 Plan Business Analysis Governance",
+                "7.5 Define Design Options",
+                "5.2 Maintain Requirements"
+              ],
+              "explanation_en": "7.5 Define Design Options.",
+              "explanation": "Process Modelling is mapped to: 3.1, 3.2, 3.3, 3.4, 3.5, 4.2, 5.2, 6.2, 6.4, 7.1, 8.4; not to 7.5."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Prototyping được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "7.3 Validate Requirements",
+                "3.2 Plan Stakeholder Engagement",
+                "6.4 Define Change Strategy",
+                "7.1 Specify and Model Requirements"
+              ],
+              "correct_answer": "7.1 Specify and Model Requirements",
+              "prompt_en": "In which task is Prototyping listed?",
+              "options_en": [
+                "7.3 Validate Requirements",
+                "3.2 Plan Stakeholder Engagement",
+                "6.4 Define Change Strategy",
+                "7.1 Specify and Model Requirements"
+              ],
+              "explanation_en": "7.1 Specify and Model Requirements.",
+              "explanation": "Prototyping is mapped to: 4.2, 6.2, 7.1, 8.1."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Prototyping?",
+              "options": [
+                "4.2 Conduct Elicitation",
+                "6.1 Analyze Current State",
+                "7.1 Specify and Model Requirements",
+                "8.1 Measure Solution Performance"
+              ],
+              "correct_answer": "6.1 Analyze Current State",
+              "prompt_en": "Which task does NOT list Prototyping?",
+              "options_en": [
+                "4.2 Conduct Elicitation",
+                "6.1 Analyze Current State",
+                "7.1 Specify and Model Requirements",
+                "8.1 Measure Solution Performance"
+              ],
+              "explanation_en": "6.1 Analyze Current State.",
+              "explanation": "Prototyping is mapped to: 4.2, 6.2, 7.1, 8.1; not to 6.1."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Reviews được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "7.4 Define Requirements Architecture",
+                "6.1 Analyze Current State",
+                "5.2 Maintain Requirements",
+                "3.5 Identify Business Analysis Performance Improvements"
+              ],
+              "correct_answer": "3.5 Identify Business Analysis Performance Improvements",
+              "prompt_en": "In which task is Reviews listed?",
+              "options_en": [
+                "7.4 Define Requirements Architecture",
+                "6.1 Analyze Current State",
+                "5.2 Maintain Requirements",
+                "3.5 Identify Business Analysis Performance Improvements"
+              ],
+              "explanation_en": "3.5 Identify Business Analysis Performance Improvements.",
+              "explanation": "Reviews is mapped to: 3.2, 3.3, 3.5, 4.3, 4.4, 5.5, 7.2, 7.3."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Reviews?",
+              "options": [
+                "5.4 Assess Requirements Changes",
+                "3.3 Plan Business Analysis Governance",
+                "5.5 Approve Requirements",
+                "4.4 Communicate Business Analysis Information"
+              ],
+              "correct_answer": "5.4 Assess Requirements Changes",
+              "prompt_en": "Which task does NOT list Reviews?",
+              "options_en": [
+                "5.4 Assess Requirements Changes",
+                "3.3 Plan Business Analysis Governance",
+                "5.5 Approve Requirements",
+                "4.4 Communicate Business Analysis Information"
+              ],
+              "explanation_en": "5.4 Assess Requirements Changes.",
+              "explanation": "Reviews is mapped to: 3.2, 3.3, 3.5, 4.3, 4.4, 5.5, 7.2, 7.3; not to 5.4."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Risk Analysis and Management được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "4.3 Confirm Elicitation Results",
+                "6.1 Analyze Current State",
+                "5.5 Approve Requirements",
+                "7.4 Define Requirements Architecture"
+              ],
+              "correct_answer": "6.1 Analyze Current State",
+              "prompt_en": "In which task is Risk Analysis and Management listed?",
+              "options_en": [
+                "4.3 Confirm Elicitation Results",
+                "6.1 Analyze Current State",
+                "5.5 Approve Requirements",
+                "7.4 Define Requirements Architecture"
+              ],
+              "explanation_en": "6.1 Analyze Current State.",
+              "explanation": "Risk Analysis and Management is mapped to: 3.2, 3.5, 4.1, 4.5, 5.3, 5.4, 6.1, 6.3, 7.3, 7.6, 8.2, 8.3, 8.4, 8.5."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Risk Analysis and Management?",
+              "options": [
+                "6.1 Analyze Current State",
+                "5.3 Prioritize Requirements",
+                "3.1 Plan Business Analysis Approach",
+                "4.5 Manage Stakeholder Collaboration"
+              ],
+              "correct_answer": "3.1 Plan Business Analysis Approach",
+              "prompt_en": "Which task does NOT list Risk Analysis and Management?",
+              "options_en": [
+                "6.1 Analyze Current State",
+                "5.3 Prioritize Requirements",
+                "3.1 Plan Business Analysis Approach",
+                "4.5 Manage Stakeholder Collaboration"
+              ],
+              "explanation_en": "3.1 Plan Business Analysis Approach.",
+              "explanation": "Risk Analysis and Management is mapped to: 3.2, 3.5, 4.1, 4.5, 5.3, 5.4, 6.1, 6.3, 7.3, 7.6, 8.2, 8.3, 8.4, 8.5; not to 3.1."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Roles and Permissions Matrix được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "7.3 Validate Requirements",
+                "8.4 Assess Enterprise Limitations",
+                "6.1 Analyze Current State",
+                "6.4 Define Change Strategy"
+              ],
+              "correct_answer": "8.4 Assess Enterprise Limitations",
+              "prompt_en": "In which task is Roles and Permissions Matrix listed?",
+              "options_en": [
+                "7.3 Validate Requirements",
+                "8.4 Assess Enterprise Limitations",
+                "6.1 Analyze Current State",
+                "6.4 Define Change Strategy"
+              ],
+              "explanation_en": "8.4 Assess Enterprise Limitations.",
+              "explanation": "Roles and Permissions Matrix is mapped to: 8.4."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Root Cause Analysis được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "8.5 Recommend Actions to Increase Solution Value",
+                "5.2 Maintain Requirements",
+                "3.1 Plan Business Analysis Approach",
+                "8.4 Assess Enterprise Limitations"
+              ],
+              "correct_answer": "8.4 Assess Enterprise Limitations",
+              "prompt_en": "In which task is Root Cause Analysis listed?",
+              "options_en": [
+                "8.5 Recommend Actions to Increase Solution Value",
+                "5.2 Maintain Requirements",
+                "3.1 Plan Business Analysis Approach",
+                "8.4 Assess Enterprise Limitations"
+              ],
+              "explanation_en": "8.4 Assess Enterprise Limitations.",
+              "explanation": "Root Cause Analysis is mapped to: 3.5, 6.1, 6.3, 7.1, 7.5, 8.2, 8.3, 8.4."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Root Cause Analysis?",
+              "options": [
+                "7.5 Define Design Options",
+                "6.3 Assess Risks",
+                "4.5 Manage Stakeholder Collaboration",
+                "6.1 Analyze Current State"
+              ],
+              "correct_answer": "4.5 Manage Stakeholder Collaboration",
+              "prompt_en": "Which task does NOT list Root Cause Analysis?",
+              "options_en": [
+                "7.5 Define Design Options",
+                "6.3 Assess Risks",
+                "4.5 Manage Stakeholder Collaboration",
+                "6.1 Analyze Current State"
+              ],
+              "explanation_en": "4.5 Manage Stakeholder Collaboration.",
+              "explanation": "Root Cause Analysis is mapped to: 3.5, 6.1, 6.3, 7.1, 7.5, 8.2, 8.3, 8.4; not to 4.5."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_B_1_b5",
+          "node_title": "Appendix B: Techniques to Task Mapping – Bài 5: Theo kỹ thuật 10.41–10.50",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "10.41 Scope Modelling",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 3: 3.2",
+                "KA 6: 6.1, 6.2, 6.4",
+                "KA 7: 7.1, 7.4"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.42 Sequence Diagrams",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 7: 7.1"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.43 Stakeholder List, Map, or Personas",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 4: 4.1, 4.5",
+                "KA 7: 7.1"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.44 State Modelling",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 7: 7.1"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.45 Survey or Questionnaire",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 3: 3.2, 3.3, 3.4, 3.5",
+                "KA 4: 4.2",
+                "KA 6: 6.1, 6.2, 6.3",
+                "KA 7: 7.5, 7.6",
+                "KA 8: 8.1, 8.2, 8.3, 8.4, 8.5"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.46 SWOT Analysis",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 6: 6.1, 6.2, 6.4",
+                "KA 7: 7.6",
+                "KA 8: 8.4"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.47 Use Cases and Scenarios",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 5: 5.2",
+                "KA 7: 7.1",
+                "KA 8: 8.1"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.48 User Stories",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 5: 5.2",
+                "KA 7: 7.1"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.49 Vendor Assessment",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 6: 6.1, 6.2, 6.4",
+                "KA 7: 7.5",
+                "KA 8: 8.1"
+              ]
+            },
+            {
+              "type": "text",
+              "title": "10.50 Workshops",
+              "body": "Được liệt kê trong:",
+              "bullets": [
+                "KA 3: 3.1, 3.2, 3.3, 3.4, 3.5",
+                "KA 4: 4.2, 4.3, 4.4",
+                "KA 5: 5.3, 5.4, 5.5",
+                "KA 6: 6.1, 6.2, 6.3, 6.4",
+                "KA 7: 7.4, 7.5, 7.6",
+                "KA 8: 8.4"
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Scope Modelling được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "6.3 Assess Risks",
+                "6.4 Define Change Strategy",
+                "5.2 Maintain Requirements",
+                "3.3 Plan Business Analysis Governance"
+              ],
+              "correct_answer": "6.4 Define Change Strategy",
+              "prompt_en": "In which task is Scope Modelling listed?",
+              "options_en": [
+                "6.3 Assess Risks",
+                "6.4 Define Change Strategy",
+                "5.2 Maintain Requirements",
+                "3.3 Plan Business Analysis Governance"
+              ],
+              "explanation_en": "6.4 Define Change Strategy.",
+              "explanation": "Scope Modelling is mapped to: 3.2, 6.1, 6.2, 6.4, 7.1, 7.4."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Scope Modelling?",
+              "options": [
+                "6.4 Define Change Strategy",
+                "7.2 Verify Requirements",
+                "6.2 Define Future State",
+                "7.4 Define Requirements Architecture"
+              ],
+              "correct_answer": "7.2 Verify Requirements",
+              "prompt_en": "Which task does NOT list Scope Modelling?",
+              "options_en": [
+                "6.4 Define Change Strategy",
+                "7.2 Verify Requirements",
+                "6.2 Define Future State",
+                "7.4 Define Requirements Architecture"
+              ],
+              "explanation_en": "7.2 Verify Requirements.",
+              "explanation": "Scope Modelling is mapped to: 3.2, 6.1, 6.2, 6.4, 7.1, 7.4; not to 7.2."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Sequence Diagrams được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "8.5 Recommend Actions to Increase Solution Value",
+                "4.1 Prepare for Elicitation",
+                "7.1 Specify and Model Requirements",
+                "7.4 Define Requirements Architecture"
+              ],
+              "correct_answer": "7.1 Specify and Model Requirements",
+              "prompt_en": "In which task is Sequence Diagrams listed?",
+              "options_en": [
+                "8.5 Recommend Actions to Increase Solution Value",
+                "4.1 Prepare for Elicitation",
+                "7.1 Specify and Model Requirements",
+                "7.4 Define Requirements Architecture"
+              ],
+              "explanation_en": "7.1 Specify and Model Requirements.",
+              "explanation": "Sequence Diagrams is mapped to: 7.1."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Stakeholder List, Map, or Personas được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "4.1 Prepare for Elicitation",
+                "7.6 Analyze Potential Value and Recommend Solution",
+                "7.5 Define Design Options",
+                "5.1 Trace Requirements"
+              ],
+              "correct_answer": "4.1 Prepare for Elicitation",
+              "prompt_en": "In which task is Stakeholder List, Map, or Personas listed?",
+              "options_en": [
+                "4.1 Prepare for Elicitation",
+                "7.6 Analyze Potential Value and Recommend Solution",
+                "7.5 Define Design Options",
+                "5.1 Trace Requirements"
+              ],
+              "explanation_en": "4.1 Prepare for Elicitation.",
+              "explanation": "Stakeholder List, Map, or Personas is mapped to: 4.1, 4.5, 7.1."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Stakeholder List, Map, or Personas?",
+              "options": [
+                "4.5 Manage Stakeholder Collaboration",
+                "7.1 Specify and Model Requirements",
+                "7.3 Validate Requirements",
+                "4.1 Prepare for Elicitation"
+              ],
+              "correct_answer": "7.3 Validate Requirements",
+              "prompt_en": "Which task does NOT list Stakeholder List, Map, or Personas?",
+              "options_en": [
+                "4.5 Manage Stakeholder Collaboration",
+                "7.1 Specify and Model Requirements",
+                "7.3 Validate Requirements",
+                "4.1 Prepare for Elicitation"
+              ],
+              "explanation_en": "7.3 Validate Requirements.",
+              "explanation": "Stakeholder List, Map, or Personas is mapped to: 4.1, 4.5, 7.1; not to 7.3."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật State Modelling được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "7.1 Specify and Model Requirements",
+                "4.4 Communicate Business Analysis Information",
+                "3.3 Plan Business Analysis Governance",
+                "6.4 Define Change Strategy"
+              ],
+              "correct_answer": "7.1 Specify and Model Requirements",
+              "prompt_en": "In which task is State Modelling listed?",
+              "options_en": [
+                "7.1 Specify and Model Requirements",
+                "4.4 Communicate Business Analysis Information",
+                "3.3 Plan Business Analysis Governance",
+                "6.4 Define Change Strategy"
+              ],
+              "explanation_en": "7.1 Specify and Model Requirements.",
+              "explanation": "State Modelling is mapped to: 7.1."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Survey or Questionnaire được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "5.2 Maintain Requirements",
+                "4.1 Prepare for Elicitation",
+                "8.4 Assess Enterprise Limitations",
+                "7.1 Specify and Model Requirements"
+              ],
+              "correct_answer": "8.4 Assess Enterprise Limitations",
+              "prompt_en": "In which task is Survey or Questionnaire listed?",
+              "options_en": [
+                "5.2 Maintain Requirements",
+                "4.1 Prepare for Elicitation",
+                "8.4 Assess Enterprise Limitations",
+                "7.1 Specify and Model Requirements"
+              ],
+              "explanation_en": "8.4 Assess Enterprise Limitations.",
+              "explanation": "Survey or Questionnaire is mapped to: 3.2, 3.3, 3.4, 3.5, 4.2, 6.1, 6.2, 6.3, 7.5, 7.6, 8.1, 8.2, 8.3, 8.4, 8.5."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Survey or Questionnaire?",
+              "options": [
+                "4.2 Conduct Elicitation",
+                "7.5 Define Design Options",
+                "3.4 Plan Business Analysis Information Management",
+                "4.3 Confirm Elicitation Results"
+              ],
+              "correct_answer": "4.3 Confirm Elicitation Results",
+              "prompt_en": "Which task does NOT list Survey or Questionnaire?",
+              "options_en": [
+                "4.2 Conduct Elicitation",
+                "7.5 Define Design Options",
+                "3.4 Plan Business Analysis Information Management",
+                "4.3 Confirm Elicitation Results"
+              ],
+              "explanation_en": "4.3 Confirm Elicitation Results.",
+              "explanation": "Survey or Questionnaire is mapped to: 3.2, 3.3, 3.4, 3.5, 4.2, 6.1, 6.2, 6.3, 7.5, 7.6, 8.1, 8.2, 8.3, 8.4, 8.5; not to 4.3."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật SWOT Analysis được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "4.1 Prepare for Elicitation",
+                "8.4 Assess Enterprise Limitations",
+                "8.1 Measure Solution Performance",
+                "3.3 Plan Business Analysis Governance"
+              ],
+              "correct_answer": "8.4 Assess Enterprise Limitations",
+              "prompt_en": "In which task is SWOT Analysis listed?",
+              "options_en": [
+                "4.1 Prepare for Elicitation",
+                "8.4 Assess Enterprise Limitations",
+                "8.1 Measure Solution Performance",
+                "3.3 Plan Business Analysis Governance"
+              ],
+              "explanation_en": "8.4 Assess Enterprise Limitations.",
+              "explanation": "SWOT Analysis is mapped to: 6.1, 6.2, 6.4, 7.6, 8.4."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật SWOT Analysis?",
+              "options": [
+                "7.6 Analyze Potential Value and Recommend Solution",
+                "6.4 Define Change Strategy",
+                "3.4 Plan Business Analysis Information Management",
+                "6.2 Define Future State"
+              ],
+              "correct_answer": "3.4 Plan Business Analysis Information Management",
+              "prompt_en": "Which task does NOT list SWOT Analysis?",
+              "options_en": [
+                "7.6 Analyze Potential Value and Recommend Solution",
+                "6.4 Define Change Strategy",
+                "3.4 Plan Business Analysis Information Management",
+                "6.2 Define Future State"
+              ],
+              "explanation_en": "3.4 Plan Business Analysis Information Management.",
+              "explanation": "SWOT Analysis is mapped to: 6.1, 6.2, 6.4, 7.6, 8.4; not to 3.4."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Use Cases and Scenarios được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "7.1 Specify and Model Requirements",
+                "7.6 Analyze Potential Value and Recommend Solution",
+                "3.1 Plan Business Analysis Approach",
+                "7.4 Define Requirements Architecture"
+              ],
+              "correct_answer": "7.1 Specify and Model Requirements",
+              "prompt_en": "In which task is Use Cases and Scenarios listed?",
+              "options_en": [
+                "7.1 Specify and Model Requirements",
+                "7.6 Analyze Potential Value and Recommend Solution",
+                "3.1 Plan Business Analysis Approach",
+                "7.4 Define Requirements Architecture"
+              ],
+              "explanation_en": "7.1 Specify and Model Requirements.",
+              "explanation": "Use Cases and Scenarios is mapped to: 5.2, 7.1, 8.1."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Use Cases and Scenarios?",
+              "options": [
+                "5.2 Maintain Requirements",
+                "8.5 Recommend Actions to Increase Solution Value",
+                "8.1 Measure Solution Performance",
+                "7.1 Specify and Model Requirements"
+              ],
+              "correct_answer": "8.5 Recommend Actions to Increase Solution Value",
+              "prompt_en": "Which task does NOT list Use Cases and Scenarios?",
+              "options_en": [
+                "5.2 Maintain Requirements",
+                "8.5 Recommend Actions to Increase Solution Value",
+                "8.1 Measure Solution Performance",
+                "7.1 Specify and Model Requirements"
+              ],
+              "explanation_en": "8.5 Recommend Actions to Increase Solution Value.",
+              "explanation": "Use Cases and Scenarios is mapped to: 5.2, 7.1, 8.1; not to 8.5."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật User Stories được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "8.4 Assess Enterprise Limitations",
+                "7.6 Analyze Potential Value and Recommend Solution",
+                "5.2 Maintain Requirements",
+                "6.4 Define Change Strategy"
+              ],
+              "correct_answer": "5.2 Maintain Requirements",
+              "prompt_en": "In which task is User Stories listed?",
+              "options_en": [
+                "8.4 Assess Enterprise Limitations",
+                "7.6 Analyze Potential Value and Recommend Solution",
+                "5.2 Maintain Requirements",
+                "6.4 Define Change Strategy"
+              ],
+              "explanation_en": "5.2 Maintain Requirements.",
+              "explanation": "User Stories is mapped to: 5.2, 7.1."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Vendor Assessment được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "4.3 Confirm Elicitation Results",
+                "7.2 Verify Requirements",
+                "6.1 Analyze Current State",
+                "5.5 Approve Requirements"
+              ],
+              "correct_answer": "6.1 Analyze Current State",
+              "prompt_en": "In which task is Vendor Assessment listed?",
+              "options_en": [
+                "4.3 Confirm Elicitation Results",
+                "7.2 Verify Requirements",
+                "6.1 Analyze Current State",
+                "5.5 Approve Requirements"
+              ],
+              "explanation_en": "6.1 Analyze Current State.",
+              "explanation": "Vendor Assessment is mapped to: 6.1, 6.2, 6.4, 7.5, 8.1."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Vendor Assessment?",
+              "options": [
+                "5.5 Approve Requirements",
+                "7.5 Define Design Options",
+                "6.4 Define Change Strategy",
+                "6.2 Define Future State"
+              ],
+              "correct_answer": "5.5 Approve Requirements",
+              "prompt_en": "Which task does NOT list Vendor Assessment?",
+              "options_en": [
+                "5.5 Approve Requirements",
+                "7.5 Define Design Options",
+                "6.4 Define Change Strategy",
+                "6.2 Define Future State"
+              ],
+              "explanation_en": "5.5 Approve Requirements.",
+              "explanation": "Vendor Assessment is mapped to: 6.1, 6.2, 6.4, 7.5, 8.1; not to 5.5."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật Workshops được BABOK liệt kê trong task nào sau đây?",
+              "options": [
+                "8.2 Analyze Performance Measures",
+                "3.3 Plan Business Analysis Governance",
+                "5.2 Maintain Requirements",
+                "8.5 Recommend Actions to Increase Solution Value"
+              ],
+              "correct_answer": "3.3 Plan Business Analysis Governance",
+              "prompt_en": "In which task is Workshops listed?",
+              "options_en": [
+                "8.2 Analyze Performance Measures",
+                "3.3 Plan Business Analysis Governance",
+                "5.2 Maintain Requirements",
+                "8.5 Recommend Actions to Increase Solution Value"
+              ],
+              "explanation_en": "3.3 Plan Business Analysis Governance.",
+              "explanation": "Workshops is mapped to: 3.1, 3.2, 3.3, 3.4, 3.5, 4.2, 4.3, 4.4, 5.3, 5.4, 5.5, 6.1, 6.2, 6.3, 6.4, 7.4, 7.5, 7.6, 8.4."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Task nào KHÔNG liệt kê kỹ thuật Workshops?",
+              "options": [
+                "4.5 Manage Stakeholder Collaboration",
+                "4.3 Confirm Elicitation Results",
+                "4.4 Communicate Business Analysis Information",
+                "6.4 Define Change Strategy"
+              ],
+              "correct_answer": "4.5 Manage Stakeholder Collaboration",
+              "prompt_en": "Which task does NOT list Workshops?",
+              "options_en": [
+                "4.5 Manage Stakeholder Collaboration",
+                "4.3 Confirm Elicitation Results",
+                "4.4 Communicate Business Analysis Information",
+                "6.4 Define Change Strategy"
+              ],
+              "explanation_en": "4.5 Manage Stakeholder Collaboration.",
+              "explanation": "Workshops is mapped to: 3.1, 3.2, 3.3, 3.4, 3.5, 4.2, 4.3, 4.4, 5.3, 5.4, 5.5, 6.1, 6.2, 6.3, 6.4, 7.4, 7.5, 7.6, 8.4; not to 4.5."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_B_2_b1",
+          "node_title": "Appendix B: Techniques to Task Mapping – Bài 6: Theo KA 3. Business Analysis Planning and Monitoring",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "KA 3: Business Analysis Planning and Monitoring",
+              "body": "Các task: 3.1 Plan Business Analysis Approach; 3.2 Plan Stakeholder Engagement; 3.3 Plan Business Analysis Governance; 3.4 Plan Business Analysis Information Management; 3.5 Identify Business Analysis Performance Improvements"
+            },
+            {
+              "type": "text",
+              "title": "3.1 Plan Business Analysis Approach",
+              "body": "11 kỹ thuật: Brainstorming, Business Cases, Document Analysis, Estimation, Financial Analysis, Functional Decomposition, Interviews, Item Tracking, Lessons Learned, Process Modelling, Workshops"
+            },
+            {
+              "type": "text",
+              "title": "3.2 Plan Stakeholder Engagement",
+              "body": "13 kỹ thuật: Brainstorming, Business Rules Analysis, Document Analysis, Interviews, Item Tracking, Lessons Learned, Mind Mapping, Process Modelling, Reviews, Risk Analysis and Management, Scope Modelling, Survey or Questionnaire, Workshops"
+            },
+            {
+              "type": "text",
+              "title": "3.3 Plan Business Analysis Governance",
+              "body": "10 kỹ thuật: Brainstorming, Document Analysis, Interviews, Item Tracking, Lessons Learned, Organizational Modelling, Process Modelling, Reviews, Survey or Questionnaire, Workshops"
+            },
+            {
+              "type": "text",
+              "title": "3.4 Plan Business Analysis Information Management",
+              "body": "8 kỹ thuật: Brainstorming, Interviews, Item Tracking, Lessons Learned, Mind Mapping, Process Modelling, Survey or Questionnaire, Workshops"
+            },
+            {
+              "type": "text",
+              "title": "3.5 Identify Business Analysis Performance Improvements (1)",
+              "body": "13 kỹ thuật: Brainstorming, Interviews, Item Tracking, Lessons Learned, Metrics and Key Performance Indicators (KPIs), Observation, Process Analysis, Process Modelling, Reviews, Risk Analysis and Management, Root Cause Analysis"
+            },
+            {
+              "type": "text",
+              "title": "3.5 Identify Business Analysis Performance Improvements (2)",
+              "body": "Survey or Questionnaire, Workshops"
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 3.1 Plan Business Analysis Approach?",
+              "options": [
+                "Functional Decomposition",
+                "Estimation",
+                "Data Dictionary",
+                "Workshops"
+              ],
+              "correct_answer": "Data Dictionary",
+              "prompt_en": "Which technique is NOT listed for 3.1 Plan Business Analysis Approach?",
+              "options_en": [
+                "Functional Decomposition",
+                "Estimation",
+                "Data Dictionary",
+                "Workshops"
+              ],
+              "explanation_en": "Data Dictionary.",
+              "explanation": "3.1 lists: Brainstorming, Business Cases, Document Analysis, Estimation, Financial Analysis, Functional Decomposition, Interviews, Item Tracking, Lessons Learned, Process Modelling, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 3.1 Plan Business Analysis Approach?",
+              "options": [
+                "Glossary",
+                "User Stories",
+                "Functional Decomposition",
+                "Acceptance and Evaluation Criteria"
+              ],
+              "correct_answer": "Functional Decomposition",
+              "prompt_en": "Which technique is listed for 3.1 Plan Business Analysis Approach?",
+              "options_en": [
+                "Glossary",
+                "User Stories",
+                "Functional Decomposition",
+                "Acceptance and Evaluation Criteria"
+              ],
+              "explanation_en": "Functional Decomposition.",
+              "explanation": "3.1 lists: Brainstorming, Business Cases, Document Analysis, Estimation, Financial Analysis, Functional Decomposition, Interviews, Item Tracking, Lessons Learned, Process Modelling, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 3.2 Plan Stakeholder Engagement?",
+              "options": [
+                "Data Modelling",
+                "Process Modelling",
+                "Survey or Questionnaire",
+                "Document Analysis"
+              ],
+              "correct_answer": "Data Modelling",
+              "prompt_en": "Which technique is NOT listed for 3.2 Plan Stakeholder Engagement?",
+              "options_en": [
+                "Data Modelling",
+                "Process Modelling",
+                "Survey or Questionnaire",
+                "Document Analysis"
+              ],
+              "explanation_en": "Data Modelling.",
+              "explanation": "3.2 lists: Brainstorming, Business Rules Analysis, Document Analysis, Interviews, Item Tracking, Lessons Learned, Mind Mapping, Process Modelling, Reviews, Risk Analysis and Management, Scope Modelling, Survey or Questionnaire, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 3.2 Plan Stakeholder Engagement?",
+              "options": [
+                "Survey or Questionnaire",
+                "Data Mining",
+                "Interface Analysis",
+                "Metrics and Key Performance Indicators (KPIs)"
+              ],
+              "correct_answer": "Survey or Questionnaire",
+              "prompt_en": "Which technique is listed for 3.2 Plan Stakeholder Engagement?",
+              "options_en": [
+                "Survey or Questionnaire",
+                "Data Mining",
+                "Interface Analysis",
+                "Metrics and Key Performance Indicators (KPIs)"
+              ],
+              "explanation_en": "Survey or Questionnaire.",
+              "explanation": "3.2 lists: Brainstorming, Business Rules Analysis, Document Analysis, Interviews, Item Tracking, Lessons Learned, Mind Mapping, Process Modelling, Reviews, Risk Analysis and Management, Scope Modelling, Survey or Questionnaire, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 3.3 Plan Business Analysis Governance?",
+              "options": [
+                "Item Tracking",
+                "Brainstorming",
+                "Business Model Canvas",
+                "Survey or Questionnaire"
+              ],
+              "correct_answer": "Business Model Canvas",
+              "prompt_en": "Which technique is NOT listed for 3.3 Plan Business Analysis Governance?",
+              "options_en": [
+                "Item Tracking",
+                "Brainstorming",
+                "Business Model Canvas",
+                "Survey or Questionnaire"
+              ],
+              "explanation_en": "Business Model Canvas.",
+              "explanation": "3.3 lists: Brainstorming, Document Analysis, Interviews, Item Tracking, Lessons Learned, Organizational Modelling, Process Modelling, Reviews, Survey or Questionnaire, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 3.3 Plan Business Analysis Governance?",
+              "options": [
+                "Prototyping",
+                "Business Cases",
+                "Reviews",
+                "Business Rules Analysis"
+              ],
+              "correct_answer": "Reviews",
+              "prompt_en": "Which technique is listed for 3.3 Plan Business Analysis Governance?",
+              "options_en": [
+                "Prototyping",
+                "Business Cases",
+                "Reviews",
+                "Business Rules Analysis"
+              ],
+              "explanation_en": "Reviews.",
+              "explanation": "3.3 lists: Brainstorming, Document Analysis, Interviews, Item Tracking, Lessons Learned, Organizational Modelling, Process Modelling, Reviews, Survey or Questionnaire, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 3.4 Plan Business Analysis Information Management?",
+              "options": [
+                "Lessons Learned",
+                "Process Modelling",
+                "Item Tracking",
+                "Acceptance and Evaluation Criteria"
+              ],
+              "correct_answer": "Acceptance and Evaluation Criteria",
+              "prompt_en": "Which technique is NOT listed for 3.4 Plan Business Analysis Information Management?",
+              "options_en": [
+                "Lessons Learned",
+                "Process Modelling",
+                "Item Tracking",
+                "Acceptance and Evaluation Criteria"
+              ],
+              "explanation_en": "Acceptance and Evaluation Criteria.",
+              "explanation": "3.4 lists: Brainstorming, Interviews, Item Tracking, Lessons Learned, Mind Mapping, Process Modelling, Survey or Questionnaire, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 3.4 Plan Business Analysis Information Management?",
+              "options": [
+                "Decision Analysis",
+                "Prototyping",
+                "Brainstorming",
+                "Glossary"
+              ],
+              "correct_answer": "Brainstorming",
+              "prompt_en": "Which technique is listed for 3.4 Plan Business Analysis Information Management?",
+              "options_en": [
+                "Decision Analysis",
+                "Prototyping",
+                "Brainstorming",
+                "Glossary"
+              ],
+              "explanation_en": "Brainstorming.",
+              "explanation": "3.4 lists: Brainstorming, Interviews, Item Tracking, Lessons Learned, Mind Mapping, Process Modelling, Survey or Questionnaire, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 3.5 Identify Business Analysis Performance Improvements?",
+              "options": [
+                "Metrics and Key Performance Indicators (KPIs)",
+                "Process Analysis",
+                "Root Cause Analysis",
+                "Interface Analysis"
+              ],
+              "correct_answer": "Interface Analysis",
+              "prompt_en": "Which technique is NOT listed for 3.5 Identify Business Analysis Performance Improvements?",
+              "options_en": [
+                "Metrics and Key Performance Indicators (KPIs)",
+                "Process Analysis",
+                "Root Cause Analysis",
+                "Interface Analysis"
+              ],
+              "explanation_en": "Interface Analysis.",
+              "explanation": "3.5 lists: Brainstorming, Interviews, Item Tracking, Lessons Learned, Metrics and Key Performance Indicators (KPIs), Observation, Process Analysis, Process Modelling, Reviews, Risk Analysis and Management, Root Cause Analysis, Survey or Questionnaire, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 3.5 Identify Business Analysis Performance Improvements?",
+              "options": [
+                "Decision Analysis",
+                "Workshops",
+                "Business Rules Analysis",
+                "Scope Modelling"
+              ],
+              "correct_answer": "Workshops",
+              "prompt_en": "Which technique is listed for 3.5 Identify Business Analysis Performance Improvements?",
+              "options_en": [
+                "Decision Analysis",
+                "Workshops",
+                "Business Rules Analysis",
+                "Scope Modelling"
+              ],
+              "explanation_en": "Workshops.",
+              "explanation": "3.5 lists: Brainstorming, Interviews, Item Tracking, Lessons Learned, Metrics and Key Performance Indicators (KPIs), Observation, Process Analysis, Process Modelling, Reviews, Risk Analysis and Management, Root Cause Analysis, Survey or Questionnaire, Workshops."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_B_2_b2",
+          "node_title": "Appendix B: Techniques to Task Mapping – Bài 7: Theo KA 4. Elicitation and Collaboration",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "KA 4: Elicitation and Collaboration",
+              "body": "Các task: 4.1 Prepare for Elicitation; 4.2 Conduct Elicitation; 4.3 Confirm Elicitation Results; 4.4 Communicate Business Analysis Information; 4.5 Manage Stakeholder Collaboration"
+            },
+            {
+              "type": "text",
+              "title": "4.1 Prepare for Elicitation",
+              "body": "8 kỹ thuật: Brainstorming, Data Mining, Document Analysis, Estimation, Interviews, Mind Mapping, Risk Analysis and Management, Stakeholder List, Map, or Personas"
+            },
+            {
+              "type": "text",
+              "title": "4.2 Conduct Elicitation (1)",
+              "body": "18 kỹ thuật: Benchmarking and Market Analysis, Brainstorming, Business Rules Analysis, Collaborative Games, Concept Modelling, Data Mining, Data Modelling, Document Analysis, Focus Groups, Interface Analysis, Interviews, Mind Mapping"
+            },
+            {
+              "type": "text",
+              "title": "4.2 Conduct Elicitation (2)",
+              "body": "Observation, Process Analysis, Process Modelling, Prototyping, Survey or Questionnaire, Workshops"
+            },
+            {
+              "type": "text",
+              "title": "4.3 Confirm Elicitation Results",
+              "body": "4 kỹ thuật: Document Analysis, Interviews, Reviews, Workshops"
+            },
+            {
+              "type": "text",
+              "title": "4.4 Communicate Business Analysis Information",
+              "body": "3 kỹ thuật: Interviews, Reviews, Workshops"
+            },
+            {
+              "type": "text",
+              "title": "4.5 Manage Stakeholder Collaboration",
+              "body": "4 kỹ thuật: Collaborative Games, Lessons Learned, Risk Analysis and Management, Stakeholder List, Map, or Personas"
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 4.1 Prepare for Elicitation?",
+              "options": [
+                "Stakeholder List, Map, or Personas",
+                "Document Analysis",
+                "Estimation",
+                "User Stories"
+              ],
+              "correct_answer": "User Stories",
+              "prompt_en": "Which technique is NOT listed for 4.1 Prepare for Elicitation?",
+              "options_en": [
+                "Stakeholder List, Map, or Personas",
+                "Document Analysis",
+                "Estimation",
+                "User Stories"
+              ],
+              "explanation_en": "User Stories.",
+              "explanation": "4.1 lists: Brainstorming, Data Mining, Document Analysis, Estimation, Interviews, Mind Mapping, Risk Analysis and Management, Stakeholder List, Map, or Personas."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 4.1 Prepare for Elicitation?",
+              "options": [
+                "Stakeholder List, Map, or Personas",
+                "Workshops",
+                "Roles and Permissions Matrix",
+                "Item Tracking"
+              ],
+              "correct_answer": "Stakeholder List, Map, or Personas",
+              "prompt_en": "Which technique is listed for 4.1 Prepare for Elicitation?",
+              "options_en": [
+                "Stakeholder List, Map, or Personas",
+                "Workshops",
+                "Roles and Permissions Matrix",
+                "Item Tracking"
+              ],
+              "explanation_en": "Stakeholder List, Map, or Personas.",
+              "explanation": "4.1 lists: Brainstorming, Data Mining, Document Analysis, Estimation, Interviews, Mind Mapping, Risk Analysis and Management, Stakeholder List, Map, or Personas."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 4.2 Conduct Elicitation?",
+              "options": [
+                "State Modelling",
+                "Business Rules Analysis",
+                "Interface Analysis",
+                "Process Modelling"
+              ],
+              "correct_answer": "State Modelling",
+              "prompt_en": "Which technique is NOT listed for 4.2 Conduct Elicitation?",
+              "options_en": [
+                "State Modelling",
+                "Business Rules Analysis",
+                "Interface Analysis",
+                "Process Modelling"
+              ],
+              "explanation_en": "State Modelling.",
+              "explanation": "4.2 lists: Benchmarking and Market Analysis, Brainstorming, Business Rules Analysis, Collaborative Games, Concept Modelling, Data Mining, Data Modelling, Document Analysis, Focus Groups, Interface Analysis, Interviews, Mind Mapping, Observation, Process Analysis, Process Modelling, Prototyping, Survey or Questionnaire, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 4.2 Conduct Elicitation?",
+              "options": [
+                "Business Rules Analysis",
+                "Stakeholder List, Map, or Personas",
+                "Vendor Assessment",
+                "Estimation"
+              ],
+              "correct_answer": "Business Rules Analysis",
+              "prompt_en": "Which technique is listed for 4.2 Conduct Elicitation?",
+              "options_en": [
+                "Business Rules Analysis",
+                "Stakeholder List, Map, or Personas",
+                "Vendor Assessment",
+                "Estimation"
+              ],
+              "explanation_en": "Business Rules Analysis.",
+              "explanation": "4.2 lists: Benchmarking and Market Analysis, Brainstorming, Business Rules Analysis, Collaborative Games, Concept Modelling, Data Mining, Data Modelling, Document Analysis, Focus Groups, Interface Analysis, Interviews, Mind Mapping, Observation, Process Analysis, Process Modelling, Prototyping, Survey or Questionnaire, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 4.3 Confirm Elicitation Results?",
+              "options": [
+                "Survey or Questionnaire",
+                "Reviews",
+                "Document Analysis",
+                "Workshops"
+              ],
+              "correct_answer": "Survey or Questionnaire",
+              "prompt_en": "Which technique is NOT listed for 4.3 Confirm Elicitation Results?",
+              "options_en": [
+                "Survey or Questionnaire",
+                "Reviews",
+                "Document Analysis",
+                "Workshops"
+              ],
+              "explanation_en": "Survey or Questionnaire.",
+              "explanation": "4.3 lists: Document Analysis, Interviews, Reviews, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 4.3 Confirm Elicitation Results?",
+              "options": [
+                "Business Cases",
+                "Business Rules Analysis",
+                "Reviews",
+                "Sequence Diagrams"
+              ],
+              "correct_answer": "Reviews",
+              "prompt_en": "Which technique is listed for 4.3 Confirm Elicitation Results?",
+              "options_en": [
+                "Business Cases",
+                "Business Rules Analysis",
+                "Reviews",
+                "Sequence Diagrams"
+              ],
+              "explanation_en": "Reviews.",
+              "explanation": "4.3 lists: Document Analysis, Interviews, Reviews, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 4.4 Communicate Business Analysis Information?",
+              "options": [
+                "Interface Analysis",
+                "Reviews",
+                "Workshops",
+                "Interviews"
+              ],
+              "correct_answer": "Interface Analysis",
+              "prompt_en": "Which technique is NOT listed for 4.4 Communicate Business Analysis Information?",
+              "options_en": [
+                "Interface Analysis",
+                "Reviews",
+                "Workshops",
+                "Interviews"
+              ],
+              "explanation_en": "Interface Analysis.",
+              "explanation": "4.4 lists: Interviews, Reviews, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 4.4 Communicate Business Analysis Information?",
+              "options": [
+                "Reviews",
+                "Metrics and Key Performance Indicators (KPIs)",
+                "Business Model Canvas",
+                "Prioritization"
+              ],
+              "correct_answer": "Reviews",
+              "prompt_en": "Which technique is listed for 4.4 Communicate Business Analysis Information?",
+              "options_en": [
+                "Reviews",
+                "Metrics and Key Performance Indicators (KPIs)",
+                "Business Model Canvas",
+                "Prioritization"
+              ],
+              "explanation_en": "Reviews.",
+              "explanation": "4.4 lists: Interviews, Reviews, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 4.5 Manage Stakeholder Collaboration?",
+              "options": [
+                "Risk Analysis and Management",
+                "Collaborative Games",
+                "Sequence Diagrams",
+                "Lessons Learned"
+              ],
+              "correct_answer": "Sequence Diagrams",
+              "prompt_en": "Which technique is NOT listed for 4.5 Manage Stakeholder Collaboration?",
+              "options_en": [
+                "Risk Analysis and Management",
+                "Collaborative Games",
+                "Sequence Diagrams",
+                "Lessons Learned"
+              ],
+              "explanation_en": "Sequence Diagrams.",
+              "explanation": "4.5 lists: Collaborative Games, Lessons Learned, Risk Analysis and Management, Stakeholder List, Map, or Personas."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 4.5 Manage Stakeholder Collaboration?",
+              "options": [
+                "Collaborative Games",
+                "Reviews",
+                "Metrics and Key Performance Indicators (KPIs)",
+                "Focus Groups"
+              ],
+              "correct_answer": "Collaborative Games",
+              "prompt_en": "Which technique is listed for 4.5 Manage Stakeholder Collaboration?",
+              "options_en": [
+                "Collaborative Games",
+                "Reviews",
+                "Metrics and Key Performance Indicators (KPIs)",
+                "Focus Groups"
+              ],
+              "explanation_en": "Collaborative Games.",
+              "explanation": "4.5 lists: Collaborative Games, Lessons Learned, Risk Analysis and Management, Stakeholder List, Map, or Personas."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_B_2_b3",
+          "node_title": "Appendix B: Techniques to Task Mapping – Bài 8: Theo KA 5. Requirements Life Cycle Management",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "KA 5: Requirements Life Cycle Management",
+              "body": "Các task: 5.1 Trace Requirements; 5.2 Maintain Requirements; 5.3 Prioritize Requirements; 5.4 Assess Requirements Changes; 5.5 Approve Requirements"
+            },
+            {
+              "type": "text",
+              "title": "5.1 Trace Requirements",
+              "body": "1 kỹ thuật: Functional Decomposition"
+            },
+            {
+              "type": "text",
+              "title": "5.2 Maintain Requirements",
+              "body": "8 kỹ thuật: Business Rules Analysis, Data Flow Diagrams, Data Modelling, Document Analysis, Functional Decomposition, Process Modelling, Use Cases and Scenarios, User Stories"
+            },
+            {
+              "type": "text",
+              "title": "5.3 Prioritize Requirements",
+              "body": "10 kỹ thuật: Backlog Management, Business Cases, Decision Analysis, Estimation, Financial Analysis, Interviews, Item Tracking, Prioritization, Risk Analysis and Management, Workshops"
+            },
+            {
+              "type": "text",
+              "title": "5.4 Assess Requirements Changes",
+              "body": "11 kỹ thuật: Business Cases, Business Rules Analysis, Decision Analysis, Document Analysis, Estimation, Financial Analysis, Interface Analysis, Interviews, Item Tracking, Risk Analysis and Management, Workshops"
+            },
+            {
+              "type": "text",
+              "title": "5.5 Approve Requirements",
+              "body": "5 kỹ thuật: Acceptance and Evaluation Criteria, Decision Analysis, Item Tracking, Reviews, Workshops"
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 5.1 Trace Requirements?",
+              "options": [
+                "Functional Decomposition",
+                "Document Analysis",
+                "Stakeholder List, Map, or Personas",
+                "Use Cases and Scenarios"
+              ],
+              "correct_answer": "Functional Decomposition",
+              "prompt_en": "Which technique is listed for 5.1 Trace Requirements?",
+              "options_en": [
+                "Functional Decomposition",
+                "Document Analysis",
+                "Stakeholder List, Map, or Personas",
+                "Use Cases and Scenarios"
+              ],
+              "explanation_en": "Functional Decomposition.",
+              "explanation": "5.1 lists: Functional Decomposition."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 5.2 Maintain Requirements?",
+              "options": [
+                "Process Modelling",
+                "Interviews",
+                "Document Analysis",
+                "Functional Decomposition"
+              ],
+              "correct_answer": "Interviews",
+              "prompt_en": "Which technique is NOT listed for 5.2 Maintain Requirements?",
+              "options_en": [
+                "Process Modelling",
+                "Interviews",
+                "Document Analysis",
+                "Functional Decomposition"
+              ],
+              "explanation_en": "Interviews.",
+              "explanation": "5.2 lists: Business Rules Analysis, Data Flow Diagrams, Data Modelling, Document Analysis, Functional Decomposition, Process Modelling, Use Cases and Scenarios, User Stories."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 5.2 Maintain Requirements?",
+              "options": [
+                "Document Analysis",
+                "Scope Modelling",
+                "Process Analysis",
+                "Business Cases"
+              ],
+              "correct_answer": "Document Analysis",
+              "prompt_en": "Which technique is listed for 5.2 Maintain Requirements?",
+              "options_en": [
+                "Document Analysis",
+                "Scope Modelling",
+                "Process Analysis",
+                "Business Cases"
+              ],
+              "explanation_en": "Document Analysis.",
+              "explanation": "5.2 lists: Business Rules Analysis, Data Flow Diagrams, Data Modelling, Document Analysis, Functional Decomposition, Process Modelling, Use Cases and Scenarios, User Stories."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 5.3 Prioritize Requirements?",
+              "options": [
+                "Brainstorming",
+                "Item Tracking",
+                "Backlog Management",
+                "Business Cases"
+              ],
+              "correct_answer": "Brainstorming",
+              "prompt_en": "Which technique is NOT listed for 5.3 Prioritize Requirements?",
+              "options_en": [
+                "Brainstorming",
+                "Item Tracking",
+                "Backlog Management",
+                "Business Cases"
+              ],
+              "explanation_en": "Brainstorming.",
+              "explanation": "5.3 lists: Backlog Management, Business Cases, Decision Analysis, Estimation, Financial Analysis, Interviews, Item Tracking, Prioritization, Risk Analysis and Management, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 5.3 Prioritize Requirements?",
+              "options": [
+                "Scope Modelling",
+                "Benchmarking and Market Analysis",
+                "Workshops",
+                "Decision Modelling"
+              ],
+              "correct_answer": "Workshops",
+              "prompt_en": "Which technique is listed for 5.3 Prioritize Requirements?",
+              "options_en": [
+                "Scope Modelling",
+                "Benchmarking and Market Analysis",
+                "Workshops",
+                "Decision Modelling"
+              ],
+              "explanation_en": "Workshops.",
+              "explanation": "5.3 lists: Backlog Management, Business Cases, Decision Analysis, Estimation, Financial Analysis, Interviews, Item Tracking, Prioritization, Risk Analysis and Management, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 5.4 Assess Requirements Changes?",
+              "options": [
+                "Organizational Modelling",
+                "Document Analysis",
+                "Decision Analysis",
+                "Interface Analysis"
+              ],
+              "correct_answer": "Organizational Modelling",
+              "prompt_en": "Which technique is NOT listed for 5.4 Assess Requirements Changes?",
+              "options_en": [
+                "Organizational Modelling",
+                "Document Analysis",
+                "Decision Analysis",
+                "Interface Analysis"
+              ],
+              "explanation_en": "Organizational Modelling.",
+              "explanation": "5.4 lists: Business Cases, Business Rules Analysis, Decision Analysis, Document Analysis, Estimation, Financial Analysis, Interface Analysis, Interviews, Item Tracking, Risk Analysis and Management, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 5.4 Assess Requirements Changes?",
+              "options": [
+                "Business Rules Analysis",
+                "Functional Decomposition",
+                "Balanced Scorecard",
+                "Data Flow Diagrams"
+              ],
+              "correct_answer": "Business Rules Analysis",
+              "prompt_en": "Which technique is listed for 5.4 Assess Requirements Changes?",
+              "options_en": [
+                "Business Rules Analysis",
+                "Functional Decomposition",
+                "Balanced Scorecard",
+                "Data Flow Diagrams"
+              ],
+              "explanation_en": "Business Rules Analysis.",
+              "explanation": "5.4 lists: Business Cases, Business Rules Analysis, Decision Analysis, Document Analysis, Estimation, Financial Analysis, Interface Analysis, Interviews, Item Tracking, Risk Analysis and Management, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 5.5 Approve Requirements?",
+              "options": [
+                "Interviews",
+                "Item Tracking",
+                "Reviews",
+                "Workshops"
+              ],
+              "correct_answer": "Interviews",
+              "prompt_en": "Which technique is NOT listed for 5.5 Approve Requirements?",
+              "options_en": [
+                "Interviews",
+                "Item Tracking",
+                "Reviews",
+                "Workshops"
+              ],
+              "explanation_en": "Interviews.",
+              "explanation": "5.5 lists: Acceptance and Evaluation Criteria, Decision Analysis, Item Tracking, Reviews, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 5.5 Approve Requirements?",
+              "options": [
+                "Item Tracking",
+                "Prototyping",
+                "Business Cases",
+                "Vendor Assessment"
+              ],
+              "correct_answer": "Item Tracking",
+              "prompt_en": "Which technique is listed for 5.5 Approve Requirements?",
+              "options_en": [
+                "Item Tracking",
+                "Prototyping",
+                "Business Cases",
+                "Vendor Assessment"
+              ],
+              "explanation_en": "Item Tracking.",
+              "explanation": "5.5 lists: Acceptance and Evaluation Criteria, Decision Analysis, Item Tracking, Reviews, Workshops."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_B_2_b4",
+          "node_title": "Appendix B: Techniques to Task Mapping – Bài 9: Theo KA 6. Strategy Analysis",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "KA 6: Strategy Analysis",
+              "body": "Các task: 6.1 Analyze Current State; 6.2 Define Future State; 6.3 Assess Risks; 6.4 Define Change Strategy"
+            },
+            {
+              "type": "text",
+              "title": "6.1 Analyze Current State (1)",
+              "body": "25 kỹ thuật: Benchmarking and Market Analysis, Business Capability Analysis, Business Cases, Business Model Canvas, Concept Modelling, Data Mining, Document Analysis, Financial Analysis, Focus Groups, Functional Decomposition, Interviews"
+            },
+            {
+              "type": "text",
+              "title": "6.1 Analyze Current State (2)",
+              "body": "Item Tracking, Lessons Learned, Metrics and Key Performance Indicators (KPIs), Mind Mapping, Observation, Organizational Modelling, Process Analysis, Risk Analysis and Management, Root Cause Analysis, Scope Modelling"
+            },
+            {
+              "type": "text",
+              "title": "6.1 Analyze Current State (3)",
+              "body": "Survey or Questionnaire, SWOT Analysis, Vendor Assessment, Workshops"
+            },
+            {
+              "type": "text",
+              "title": "6.2 Define Future State (1)",
+              "body": "23 kỹ thuật: Acceptance and Evaluation Criteria, Balanced Scorecard, Benchmarking and Market Analysis, Brainstorming, Business Capability Analysis, Business Cases, Business Model Canvas, Decision Analysis, Decision Modelling"
+            },
+            {
+              "type": "text",
+              "title": "6.2 Define Future State (2)",
+              "body": "Financial Analysis, Functional Decomposition, Interviews, Lessons Learned, Metrics and Key Performance Indicators (KPIs), Mind Mapping, Organizational Modelling, Process Modelling, Prototyping, Scope Modelling"
+            },
+            {
+              "type": "text",
+              "title": "6.2 Define Future State (3)",
+              "body": "Survey or Questionnaire, SWOT Analysis, Vendor Assessment, Workshops"
+            },
+            {
+              "type": "text",
+              "title": "6.3 Assess Risks",
+              "body": "12 kỹ thuật: Brainstorming, Business Cases, Decision Analysis, Document Analysis, Financial Analysis, Interviews, Lessons Learned, Mind Mapping, Risk Analysis and Management, Root Cause Analysis, Survey or Questionnaire, Workshops"
+            },
+            {
+              "type": "text",
+              "title": "6.4 Define Change Strategy (1)",
+              "body": "20 kỹ thuật: Balanced Scorecard, Benchmarking and Market Analysis, Brainstorming, Business Capability Analysis, Business Cases, Business Model Canvas, Decision Analysis, Estimation, Financial Analysis, Focus Groups, Functional Decomposition"
+            },
+            {
+              "type": "text",
+              "title": "6.4 Define Change Strategy (2)",
+              "body": "Interviews, Lessons Learned, Mind Mapping, Organizational Modelling, Process Modelling, Scope Modelling, SWOT Analysis, Vendor Assessment, Workshops"
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 6.1 Analyze Current State?",
+              "options": [
+                "Data Modelling",
+                "Observation",
+                "Organizational Modelling",
+                "Financial Analysis"
+              ],
+              "correct_answer": "Data Modelling",
+              "prompt_en": "Which technique is NOT listed for 6.1 Analyze Current State?",
+              "options_en": [
+                "Data Modelling",
+                "Observation",
+                "Organizational Modelling",
+                "Financial Analysis"
+              ],
+              "explanation_en": "Data Modelling.",
+              "explanation": "6.1 lists: Benchmarking and Market Analysis, Business Capability Analysis, Business Cases, Business Model Canvas, Concept Modelling, Data Mining, Document Analysis, Financial Analysis, Focus Groups, Functional Decomposition, Interviews, Item Tracking, Lessons Learned, Metrics and Key Performance Indicators (KPIs), Mind Mapping, Observation, Organizational Modelling, Process Analysis, Risk Analysis and Management, Root Cause Analysis, Scope Modelling, Survey or Questionnaire, SWOT Analysis, Vendor Assessment, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 6.1 Analyze Current State?",
+              "options": [
+                "Metrics and Key Performance Indicators (KPIs)",
+                "Brainstorming",
+                "Backlog Management",
+                "State Modelling"
+              ],
+              "correct_answer": "Metrics and Key Performance Indicators (KPIs)",
+              "prompt_en": "Which technique is listed for 6.1 Analyze Current State?",
+              "options_en": [
+                "Metrics and Key Performance Indicators (KPIs)",
+                "Brainstorming",
+                "Backlog Management",
+                "State Modelling"
+              ],
+              "explanation_en": "Metrics and Key Performance Indicators (KPIs).",
+              "explanation": "6.1 lists: Benchmarking and Market Analysis, Business Capability Analysis, Business Cases, Business Model Canvas, Concept Modelling, Data Mining, Document Analysis, Financial Analysis, Focus Groups, Functional Decomposition, Interviews, Item Tracking, Lessons Learned, Metrics and Key Performance Indicators (KPIs), Mind Mapping, Observation, Organizational Modelling, Process Analysis, Risk Analysis and Management, Root Cause Analysis, Scope Modelling, Survey or Questionnaire, SWOT Analysis, Vendor Assessment, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 6.2 Define Future State?",
+              "options": [
+                "Interviews",
+                "Survey or Questionnaire",
+                "Data Dictionary",
+                "Decision Modelling"
+              ],
+              "correct_answer": "Data Dictionary",
+              "prompt_en": "Which technique is NOT listed for 6.2 Define Future State?",
+              "options_en": [
+                "Interviews",
+                "Survey or Questionnaire",
+                "Data Dictionary",
+                "Decision Modelling"
+              ],
+              "explanation_en": "Data Dictionary.",
+              "explanation": "6.2 lists: Acceptance and Evaluation Criteria, Balanced Scorecard, Benchmarking and Market Analysis, Brainstorming, Business Capability Analysis, Business Cases, Business Model Canvas, Decision Analysis, Decision Modelling, Financial Analysis, Functional Decomposition, Interviews, Lessons Learned, Metrics and Key Performance Indicators (KPIs), Mind Mapping, Organizational Modelling, Process Modelling, Prototyping, Scope Modelling, Survey or Questionnaire, SWOT Analysis, Vendor Assessment, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 6.2 Define Future State?",
+              "options": [
+                "Concept Modelling",
+                "Roles and Permissions Matrix",
+                "Business Rules Analysis",
+                "Decision Modelling"
+              ],
+              "correct_answer": "Decision Modelling",
+              "prompt_en": "Which technique is listed for 6.2 Define Future State?",
+              "options_en": [
+                "Concept Modelling",
+                "Roles and Permissions Matrix",
+                "Business Rules Analysis",
+                "Decision Modelling"
+              ],
+              "explanation_en": "Decision Modelling.",
+              "explanation": "6.2 lists: Acceptance and Evaluation Criteria, Balanced Scorecard, Benchmarking and Market Analysis, Brainstorming, Business Capability Analysis, Business Cases, Business Model Canvas, Decision Analysis, Decision Modelling, Financial Analysis, Functional Decomposition, Interviews, Lessons Learned, Metrics and Key Performance Indicators (KPIs), Mind Mapping, Organizational Modelling, Process Modelling, Prototyping, Scope Modelling, Survey or Questionnaire, SWOT Analysis, Vendor Assessment, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 6.3 Assess Risks?",
+              "options": [
+                "Organizational Modelling",
+                "Decision Analysis",
+                "Risk Analysis and Management",
+                "Interviews"
+              ],
+              "correct_answer": "Organizational Modelling",
+              "prompt_en": "Which technique is NOT listed for 6.3 Assess Risks?",
+              "options_en": [
+                "Organizational Modelling",
+                "Decision Analysis",
+                "Risk Analysis and Management",
+                "Interviews"
+              ],
+              "explanation_en": "Organizational Modelling.",
+              "explanation": "6.3 lists: Brainstorming, Business Cases, Decision Analysis, Document Analysis, Financial Analysis, Interviews, Lessons Learned, Mind Mapping, Risk Analysis and Management, Root Cause Analysis, Survey or Questionnaire, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 6.3 Assess Risks?",
+              "options": [
+                "Non-Functional Requirements Analysis",
+                "Lessons Learned",
+                "Data Flow Diagrams",
+                "Backlog Management"
+              ],
+              "correct_answer": "Lessons Learned",
+              "prompt_en": "Which technique is listed for 6.3 Assess Risks?",
+              "options_en": [
+                "Non-Functional Requirements Analysis",
+                "Lessons Learned",
+                "Data Flow Diagrams",
+                "Backlog Management"
+              ],
+              "explanation_en": "Lessons Learned.",
+              "explanation": "6.3 lists: Brainstorming, Business Cases, Decision Analysis, Document Analysis, Financial Analysis, Interviews, Lessons Learned, Mind Mapping, Risk Analysis and Management, Root Cause Analysis, Survey or Questionnaire, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 6.4 Define Change Strategy?",
+              "options": [
+                "Collaborative Games",
+                "Mind Mapping",
+                "Estimation",
+                "Decision Analysis"
+              ],
+              "correct_answer": "Collaborative Games",
+              "prompt_en": "Which technique is NOT listed for 6.4 Define Change Strategy?",
+              "options_en": [
+                "Collaborative Games",
+                "Mind Mapping",
+                "Estimation",
+                "Decision Analysis"
+              ],
+              "explanation_en": "Collaborative Games.",
+              "explanation": "6.4 lists: Balanced Scorecard, Benchmarking and Market Analysis, Brainstorming, Business Capability Analysis, Business Cases, Business Model Canvas, Decision Analysis, Estimation, Financial Analysis, Focus Groups, Functional Decomposition, Interviews, Lessons Learned, Mind Mapping, Organizational Modelling, Process Modelling, Scope Modelling, SWOT Analysis, Vendor Assessment, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 6.4 Define Change Strategy?",
+              "options": [
+                "Business Rules Analysis",
+                "Data Modelling",
+                "Non-Functional Requirements Analysis",
+                "Organizational Modelling"
+              ],
+              "correct_answer": "Organizational Modelling",
+              "prompt_en": "Which technique is listed for 6.4 Define Change Strategy?",
+              "options_en": [
+                "Business Rules Analysis",
+                "Data Modelling",
+                "Non-Functional Requirements Analysis",
+                "Organizational Modelling"
+              ],
+              "explanation_en": "Organizational Modelling.",
+              "explanation": "6.4 lists: Balanced Scorecard, Benchmarking and Market Analysis, Brainstorming, Business Capability Analysis, Business Cases, Business Model Canvas, Decision Analysis, Estimation, Financial Analysis, Focus Groups, Functional Decomposition, Interviews, Lessons Learned, Mind Mapping, Organizational Modelling, Process Modelling, Scope Modelling, SWOT Analysis, Vendor Assessment, Workshops."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_B_2_b5",
+          "node_title": "Appendix B: Techniques to Task Mapping – Bài 10: Theo KA 7. Requirements Analysis and Design Definition",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "KA 7: Requirements Analysis and Design Definition",
+              "body": "Các task: 7.1 Specify and Model Requirements; 7.2 Verify Requirements; 7.3 Validate Requirements; 7.4 Define Requirements Architecture; 7.5 Define Design Options; 7.6 Analyze Potential Value and Recommend Solution"
+            },
+            {
+              "type": "text",
+              "title": "7.1 Specify and Model Requirements (1)",
+              "body": "23 kỹ thuật: Acceptance and Evaluation Criteria, Business Capability Analysis, Business Model Canvas, Business Rules Analysis, Concept Modelling, Data Dictionary, Data Flow Diagrams, Data Modelling, Decision Modelling, Functional Decomposition"
+            },
+            {
+              "type": "text",
+              "title": "7.1 Specify and Model Requirements (2)",
+              "body": "Glossary, Interface Analysis, Non-Functional Requirements Analysis, Organizational Modelling, Process Modelling, Prototyping, Root Cause Analysis, Scope Modelling, Sequence Diagrams, Stakeholder List, Map, or Personas"
+            },
+            {
+              "type": "text",
+              "title": "7.1 Specify and Model Requirements (3)",
+              "body": "State Modelling, Use Cases and Scenarios, User Stories"
+            },
+            {
+              "type": "text",
+              "title": "7.2 Verify Requirements",
+              "body": "4 kỹ thuật: Acceptance and Evaluation Criteria, Item Tracking, Metrics and Key Performance Indicators (KPIs), Reviews"
+            },
+            {
+              "type": "text",
+              "title": "7.3 Validate Requirements",
+              "body": "7 kỹ thuật: Acceptance and Evaluation Criteria, Document Analysis, Financial Analysis, Item Tracking, Metrics and Key Performance Indicators (KPIs), Reviews, Risk Analysis and Management"
+            },
+            {
+              "type": "text",
+              "title": "7.4 Define Requirements Architecture",
+              "body": "6 kỹ thuật: Data Modelling, Functional Decomposition, Interviews, Organizational Modelling, Scope Modelling, Workshops"
+            },
+            {
+              "type": "text",
+              "title": "7.5 Define Design Options",
+              "body": "10 kỹ thuật: Benchmarking and Market Analysis, Brainstorming, Document Analysis, Interviews, Lessons Learned, Mind Mapping, Root Cause Analysis, Survey or Questionnaire, Vendor Assessment, Workshops"
+            },
+            {
+              "type": "text",
+              "title": "7.6 Analyze Potential Value and Recommend Solution (1)",
+              "body": "15 kỹ thuật: Acceptance and Evaluation Criteria, Backlog Management, Brainstorming, Business Cases, Business Model Canvas, Decision Analysis, Estimation, Financial Analysis, Focus Groups, Interviews"
+            },
+            {
+              "type": "text",
+              "title": "7.6 Analyze Potential Value and Recommend Solution (2)",
+              "body": "Metrics and Key Performance Indicators (KPIs), Risk Analysis and Management, Survey or Questionnaire, SWOT Analysis, Workshops"
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 7.1 Specify and Model Requirements?",
+              "options": [
+                "Stakeholder List, Map, or Personas",
+                "Roles and Permissions Matrix",
+                "Business Capability Analysis",
+                "Concept Modelling"
+              ],
+              "correct_answer": "Roles and Permissions Matrix",
+              "prompt_en": "Which technique is NOT listed for 7.1 Specify and Model Requirements?",
+              "options_en": [
+                "Stakeholder List, Map, or Personas",
+                "Roles and Permissions Matrix",
+                "Business Capability Analysis",
+                "Concept Modelling"
+              ],
+              "explanation_en": "Roles and Permissions Matrix.",
+              "explanation": "7.1 lists: Acceptance and Evaluation Criteria, Business Capability Analysis, Business Model Canvas, Business Rules Analysis, Concept Modelling, Data Dictionary, Data Flow Diagrams, Data Modelling, Decision Modelling, Functional Decomposition, Glossary, Interface Analysis, Non-Functional Requirements Analysis, Organizational Modelling, Process Modelling, Prototyping, Root Cause Analysis, Scope Modelling, Sequence Diagrams, Stakeholder List, Map, or Personas, State Modelling, Use Cases and Scenarios, User Stories."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 7.1 Specify and Model Requirements?",
+              "options": [
+                "Reviews",
+                "SWOT Analysis",
+                "Business Model Canvas",
+                "Metrics and Key Performance Indicators (KPIs)"
+              ],
+              "correct_answer": "Business Model Canvas",
+              "prompt_en": "Which technique is listed for 7.1 Specify and Model Requirements?",
+              "options_en": [
+                "Reviews",
+                "SWOT Analysis",
+                "Business Model Canvas",
+                "Metrics and Key Performance Indicators (KPIs)"
+              ],
+              "explanation_en": "Business Model Canvas.",
+              "explanation": "7.1 lists: Acceptance and Evaluation Criteria, Business Capability Analysis, Business Model Canvas, Business Rules Analysis, Concept Modelling, Data Dictionary, Data Flow Diagrams, Data Modelling, Decision Modelling, Functional Decomposition, Glossary, Interface Analysis, Non-Functional Requirements Analysis, Organizational Modelling, Process Modelling, Prototyping, Root Cause Analysis, Scope Modelling, Sequence Diagrams, Stakeholder List, Map, or Personas, State Modelling, Use Cases and Scenarios, User Stories."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 7.2 Verify Requirements?",
+              "options": [
+                "Acceptance and Evaluation Criteria",
+                "Metrics and Key Performance Indicators (KPIs)",
+                "Item Tracking",
+                "Data Flow Diagrams"
+              ],
+              "correct_answer": "Data Flow Diagrams",
+              "prompt_en": "Which technique is NOT listed for 7.2 Verify Requirements?",
+              "options_en": [
+                "Acceptance and Evaluation Criteria",
+                "Metrics and Key Performance Indicators (KPIs)",
+                "Item Tracking",
+                "Data Flow Diagrams"
+              ],
+              "explanation_en": "Data Flow Diagrams.",
+              "explanation": "7.2 lists: Acceptance and Evaluation Criteria, Item Tracking, Metrics and Key Performance Indicators (KPIs), Reviews."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 7.2 Verify Requirements?",
+              "options": [
+                "Root Cause Analysis",
+                "Mind Mapping",
+                "Sequence Diagrams",
+                "Acceptance and Evaluation Criteria"
+              ],
+              "correct_answer": "Acceptance and Evaluation Criteria",
+              "prompt_en": "Which technique is listed for 7.2 Verify Requirements?",
+              "options_en": [
+                "Root Cause Analysis",
+                "Mind Mapping",
+                "Sequence Diagrams",
+                "Acceptance and Evaluation Criteria"
+              ],
+              "explanation_en": "Acceptance and Evaluation Criteria.",
+              "explanation": "7.2 lists: Acceptance and Evaluation Criteria, Item Tracking, Metrics and Key Performance Indicators (KPIs), Reviews."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 7.3 Validate Requirements?",
+              "options": [
+                "Business Rules Analysis",
+                "Risk Analysis and Management",
+                "Reviews",
+                "Acceptance and Evaluation Criteria"
+              ],
+              "correct_answer": "Business Rules Analysis",
+              "prompt_en": "Which technique is NOT listed for 7.3 Validate Requirements?",
+              "options_en": [
+                "Business Rules Analysis",
+                "Risk Analysis and Management",
+                "Reviews",
+                "Acceptance and Evaluation Criteria"
+              ],
+              "explanation_en": "Business Rules Analysis.",
+              "explanation": "7.3 lists: Acceptance and Evaluation Criteria, Document Analysis, Financial Analysis, Item Tracking, Metrics and Key Performance Indicators (KPIs), Reviews, Risk Analysis and Management."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 7.3 Validate Requirements?",
+              "options": [
+                "Interviews",
+                "Sequence Diagrams",
+                "Focus Groups",
+                "Item Tracking"
+              ],
+              "correct_answer": "Item Tracking",
+              "prompt_en": "Which technique is listed for 7.3 Validate Requirements?",
+              "options_en": [
+                "Interviews",
+                "Sequence Diagrams",
+                "Focus Groups",
+                "Item Tracking"
+              ],
+              "explanation_en": "Item Tracking.",
+              "explanation": "7.3 lists: Acceptance and Evaluation Criteria, Document Analysis, Financial Analysis, Item Tracking, Metrics and Key Performance Indicators (KPIs), Reviews, Risk Analysis and Management."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 7.4 Define Requirements Architecture?",
+              "options": [
+                "Business Model Canvas",
+                "Functional Decomposition",
+                "Scope Modelling",
+                "Interviews"
+              ],
+              "correct_answer": "Business Model Canvas",
+              "prompt_en": "Which technique is NOT listed for 7.4 Define Requirements Architecture?",
+              "options_en": [
+                "Business Model Canvas",
+                "Functional Decomposition",
+                "Scope Modelling",
+                "Interviews"
+              ],
+              "explanation_en": "Business Model Canvas.",
+              "explanation": "7.4 lists: Data Modelling, Functional Decomposition, Interviews, Organizational Modelling, Scope Modelling, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 7.4 Define Requirements Architecture?",
+              "options": [
+                "Interface Analysis",
+                "Non-Functional Requirements Analysis",
+                "Prototyping",
+                "Interviews"
+              ],
+              "correct_answer": "Interviews",
+              "prompt_en": "Which technique is listed for 7.4 Define Requirements Architecture?",
+              "options_en": [
+                "Interface Analysis",
+                "Non-Functional Requirements Analysis",
+                "Prototyping",
+                "Interviews"
+              ],
+              "explanation_en": "Interviews.",
+              "explanation": "7.4 lists: Data Modelling, Functional Decomposition, Interviews, Organizational Modelling, Scope Modelling, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 7.5 Define Design Options?",
+              "options": [
+                "Organizational Modelling",
+                "Mind Mapping",
+                "Survey or Questionnaire",
+                "Benchmarking and Market Analysis"
+              ],
+              "correct_answer": "Organizational Modelling",
+              "prompt_en": "Which technique is NOT listed for 7.5 Define Design Options?",
+              "options_en": [
+                "Organizational Modelling",
+                "Mind Mapping",
+                "Survey or Questionnaire",
+                "Benchmarking and Market Analysis"
+              ],
+              "explanation_en": "Organizational Modelling.",
+              "explanation": "7.5 lists: Benchmarking and Market Analysis, Brainstorming, Document Analysis, Interviews, Lessons Learned, Mind Mapping, Root Cause Analysis, Survey or Questionnaire, Vendor Assessment, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 7.5 Define Design Options?",
+              "options": [
+                "SWOT Analysis",
+                "Workshops",
+                "Acceptance and Evaluation Criteria",
+                "Roles and Permissions Matrix"
+              ],
+              "correct_answer": "Workshops",
+              "prompt_en": "Which technique is listed for 7.5 Define Design Options?",
+              "options_en": [
+                "SWOT Analysis",
+                "Workshops",
+                "Acceptance and Evaluation Criteria",
+                "Roles and Permissions Matrix"
+              ],
+              "explanation_en": "Workshops.",
+              "explanation": "7.5 lists: Benchmarking and Market Analysis, Brainstorming, Document Analysis, Interviews, Lessons Learned, Mind Mapping, Root Cause Analysis, Survey or Questionnaire, Vendor Assessment, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 7.6 Analyze Potential Value and Recommend Solution?",
+              "options": [
+                "Backlog Management",
+                "SWOT Analysis",
+                "Data Dictionary",
+                "Acceptance and Evaluation Criteria"
+              ],
+              "correct_answer": "Data Dictionary",
+              "prompt_en": "Which technique is NOT listed for 7.6 Analyze Potential Value and Recommend Solution?",
+              "options_en": [
+                "Backlog Management",
+                "SWOT Analysis",
+                "Data Dictionary",
+                "Acceptance and Evaluation Criteria"
+              ],
+              "explanation_en": "Data Dictionary.",
+              "explanation": "7.6 lists: Acceptance and Evaluation Criteria, Backlog Management, Brainstorming, Business Cases, Business Model Canvas, Decision Analysis, Estimation, Financial Analysis, Focus Groups, Interviews, Metrics and Key Performance Indicators (KPIs), Risk Analysis and Management, Survey or Questionnaire, SWOT Analysis, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 7.6 Analyze Potential Value and Recommend Solution?",
+              "options": [
+                "Lessons Learned",
+                "Mind Mapping",
+                "Acceptance and Evaluation Criteria",
+                "Data Flow Diagrams"
+              ],
+              "correct_answer": "Acceptance and Evaluation Criteria",
+              "prompt_en": "Which technique is listed for 7.6 Analyze Potential Value and Recommend Solution?",
+              "options_en": [
+                "Lessons Learned",
+                "Mind Mapping",
+                "Acceptance and Evaluation Criteria",
+                "Data Flow Diagrams"
+              ],
+              "explanation_en": "Acceptance and Evaluation Criteria.",
+              "explanation": "7.6 lists: Acceptance and Evaluation Criteria, Backlog Management, Brainstorming, Business Cases, Business Model Canvas, Decision Analysis, Estimation, Financial Analysis, Focus Groups, Interviews, Metrics and Key Performance Indicators (KPIs), Risk Analysis and Management, Survey or Questionnaire, SWOT Analysis, Workshops."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_B_2_b6",
+          "node_title": "Appendix B: Techniques to Task Mapping – Bài 11: Theo KA 8. Solution Evaluation",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "KA 8: Solution Evaluation",
+              "body": "Các task: 8.1 Measure Solution Performance; 8.2 Analyze Performance Measures; 8.3 Assess Solution Limitations; 8.4 Assess Enterprise Limitations; 8.5 Recommend Actions to Increase Solution Value"
+            },
+            {
+              "type": "text",
+              "title": "8.1 Measure Solution Performance (1)",
+              "body": "13 kỹ thuật: Acceptance and Evaluation Criteria, Benchmarking and Market Analysis, Business Cases, Data Mining, Decision Analysis, Focus Groups, Metrics and Key Performance Indicators (KPIs), Non-Functional Requirements Analysis, Observation"
+            },
+            {
+              "type": "text",
+              "title": "8.1 Measure Solution Performance (2)",
+              "body": "Prototyping, Survey or Questionnaire, Use Cases and Scenarios, Vendor Assessment"
+            },
+            {
+              "type": "text",
+              "title": "8.2 Analyze Performance Measures",
+              "body": "9 kỹ thuật: Acceptance and Evaluation Criteria, Benchmarking and Market Analysis, Data Mining, Interviews, Metrics and Key Performance Indicators (KPIs), Observation, Risk Analysis and Management, Root Cause Analysis, Survey or Questionnaire"
+            },
+            {
+              "type": "text",
+              "title": "8.3 Assess Solution Limitations (1)",
+              "body": "11 kỹ thuật: Acceptance and Evaluation Criteria, Benchmarking and Market Analysis, Business Rules Analysis, Data Mining, Decision Analysis, Interviews, Item Tracking, Lessons Learned, Risk Analysis and Management, Root Cause Analysis"
+            },
+            {
+              "type": "text",
+              "title": "8.3 Assess Solution Limitations (2)",
+              "body": "Survey or Questionnaire"
+            },
+            {
+              "type": "text",
+              "title": "8.4 Assess Enterprise Limitations (1)",
+              "body": "18 kỹ thuật: Benchmarking and Market Analysis, Brainstorming, Data Mining, Decision Analysis, Document Analysis, Interviews, Item Tracking, Lessons Learned, Observation, Organizational Modelling, Process Analysis, Process Modelling"
+            },
+            {
+              "type": "text",
+              "title": "8.4 Assess Enterprise Limitations (2)",
+              "body": "Risk Analysis and Management, Roles and Permissions Matrix, Root Cause Analysis, Survey or Questionnaire, SWOT Analysis, Workshops"
+            },
+            {
+              "type": "text",
+              "title": "8.5 Recommend Actions to Increase Solution Value",
+              "body": "9 kỹ thuật: Data Mining, Decision Analysis, Financial Analysis, Focus Groups, Organizational Modelling, Prioritization, Process Analysis, Risk Analysis and Management, Survey or Questionnaire"
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 8.1 Measure Solution Performance?",
+              "options": [
+                "Benchmarking and Market Analysis",
+                "Non-Functional Requirements Analysis",
+                "Metrics and Key Performance Indicators (KPIs)",
+                "Financial Analysis"
+              ],
+              "correct_answer": "Financial Analysis",
+              "prompt_en": "Which technique is NOT listed for 8.1 Measure Solution Performance?",
+              "options_en": [
+                "Benchmarking and Market Analysis",
+                "Non-Functional Requirements Analysis",
+                "Metrics and Key Performance Indicators (KPIs)",
+                "Financial Analysis"
+              ],
+              "explanation_en": "Financial Analysis.",
+              "explanation": "8.1 lists: Acceptance and Evaluation Criteria, Benchmarking and Market Analysis, Business Cases, Data Mining, Decision Analysis, Focus Groups, Metrics and Key Performance Indicators (KPIs), Non-Functional Requirements Analysis, Observation, Prototyping, Survey or Questionnaire, Use Cases and Scenarios, Vendor Assessment."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 8.1 Measure Solution Performance?",
+              "options": [
+                "Functional Decomposition",
+                "Business Cases",
+                "Collaborative Games",
+                "Roles and Permissions Matrix"
+              ],
+              "correct_answer": "Business Cases",
+              "prompt_en": "Which technique is listed for 8.1 Measure Solution Performance?",
+              "options_en": [
+                "Functional Decomposition",
+                "Business Cases",
+                "Collaborative Games",
+                "Roles and Permissions Matrix"
+              ],
+              "explanation_en": "Business Cases.",
+              "explanation": "8.1 lists: Acceptance and Evaluation Criteria, Benchmarking and Market Analysis, Business Cases, Data Mining, Decision Analysis, Focus Groups, Metrics and Key Performance Indicators (KPIs), Non-Functional Requirements Analysis, Observation, Prototyping, Survey or Questionnaire, Use Cases and Scenarios, Vendor Assessment."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 8.2 Analyze Performance Measures?",
+              "options": [
+                "Non-Functional Requirements Analysis",
+                "Risk Analysis and Management",
+                "Acceptance and Evaluation Criteria",
+                "Observation"
+              ],
+              "correct_answer": "Non-Functional Requirements Analysis",
+              "prompt_en": "Which technique is NOT listed for 8.2 Analyze Performance Measures?",
+              "options_en": [
+                "Non-Functional Requirements Analysis",
+                "Risk Analysis and Management",
+                "Acceptance and Evaluation Criteria",
+                "Observation"
+              ],
+              "explanation_en": "Non-Functional Requirements Analysis.",
+              "explanation": "8.2 lists: Acceptance and Evaluation Criteria, Benchmarking and Market Analysis, Data Mining, Interviews, Metrics and Key Performance Indicators (KPIs), Observation, Risk Analysis and Management, Root Cause Analysis, Survey or Questionnaire."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 8.2 Analyze Performance Measures?",
+              "options": [
+                "Balanced Scorecard",
+                "Decision Analysis",
+                "Survey or Questionnaire",
+                "Mind Mapping"
+              ],
+              "correct_answer": "Survey or Questionnaire",
+              "prompt_en": "Which technique is listed for 8.2 Analyze Performance Measures?",
+              "options_en": [
+                "Balanced Scorecard",
+                "Decision Analysis",
+                "Survey or Questionnaire",
+                "Mind Mapping"
+              ],
+              "explanation_en": "Survey or Questionnaire.",
+              "explanation": "8.2 lists: Acceptance and Evaluation Criteria, Benchmarking and Market Analysis, Data Mining, Interviews, Metrics and Key Performance Indicators (KPIs), Observation, Risk Analysis and Management, Root Cause Analysis, Survey or Questionnaire."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 8.3 Assess Solution Limitations?",
+              "options": [
+                "Business Rules Analysis",
+                "Risk Analysis and Management",
+                "Data Mining",
+                "Interface Analysis"
+              ],
+              "correct_answer": "Interface Analysis",
+              "prompt_en": "Which technique is NOT listed for 8.3 Assess Solution Limitations?",
+              "options_en": [
+                "Business Rules Analysis",
+                "Risk Analysis and Management",
+                "Data Mining",
+                "Interface Analysis"
+              ],
+              "explanation_en": "Interface Analysis.",
+              "explanation": "8.3 lists: Acceptance and Evaluation Criteria, Benchmarking and Market Analysis, Business Rules Analysis, Data Mining, Decision Analysis, Interviews, Item Tracking, Lessons Learned, Risk Analysis and Management, Root Cause Analysis, Survey or Questionnaire."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 8.3 Assess Solution Limitations?",
+              "options": [
+                "Non-Functional Requirements Analysis",
+                "State Modelling",
+                "Interviews",
+                "Scope Modelling"
+              ],
+              "correct_answer": "Interviews",
+              "prompt_en": "Which technique is listed for 8.3 Assess Solution Limitations?",
+              "options_en": [
+                "Non-Functional Requirements Analysis",
+                "State Modelling",
+                "Interviews",
+                "Scope Modelling"
+              ],
+              "explanation_en": "Interviews.",
+              "explanation": "8.3 lists: Acceptance and Evaluation Criteria, Benchmarking and Market Analysis, Business Rules Analysis, Data Mining, Decision Analysis, Interviews, Item Tracking, Lessons Learned, Risk Analysis and Management, Root Cause Analysis, Survey or Questionnaire."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 8.4 Assess Enterprise Limitations?",
+              "options": [
+                "Document Analysis",
+                "Brainstorming",
+                "Financial Analysis",
+                "Organizational Modelling"
+              ],
+              "correct_answer": "Financial Analysis",
+              "prompt_en": "Which technique is NOT listed for 8.4 Assess Enterprise Limitations?",
+              "options_en": [
+                "Document Analysis",
+                "Brainstorming",
+                "Financial Analysis",
+                "Organizational Modelling"
+              ],
+              "explanation_en": "Financial Analysis.",
+              "explanation": "8.4 lists: Benchmarking and Market Analysis, Brainstorming, Data Mining, Decision Analysis, Document Analysis, Interviews, Item Tracking, Lessons Learned, Observation, Organizational Modelling, Process Analysis, Process Modelling, Risk Analysis and Management, Roles and Permissions Matrix, Root Cause Analysis, Survey or Questionnaire, SWOT Analysis, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 8.4 Assess Enterprise Limitations?",
+              "options": [
+                "Business Rules Analysis",
+                "Backlog Management",
+                "Decision Analysis",
+                "Data Dictionary"
+              ],
+              "correct_answer": "Decision Analysis",
+              "prompt_en": "Which technique is listed for 8.4 Assess Enterprise Limitations?",
+              "options_en": [
+                "Business Rules Analysis",
+                "Backlog Management",
+                "Decision Analysis",
+                "Data Dictionary"
+              ],
+              "explanation_en": "Decision Analysis.",
+              "explanation": "8.4 lists: Benchmarking and Market Analysis, Brainstorming, Data Mining, Decision Analysis, Document Analysis, Interviews, Item Tracking, Lessons Learned, Observation, Organizational Modelling, Process Analysis, Process Modelling, Risk Analysis and Management, Roles and Permissions Matrix, Root Cause Analysis, Survey or Questionnaire, SWOT Analysis, Workshops."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào KHÔNG được liệt kê cho task 8.5 Recommend Actions to Increase Solution Value?",
+              "options": [
+                "Financial Analysis",
+                "Focus Groups",
+                "Functional Decomposition",
+                "Organizational Modelling"
+              ],
+              "correct_answer": "Functional Decomposition",
+              "prompt_en": "Which technique is NOT listed for 8.5 Recommend Actions to Increase Solution Value?",
+              "options_en": [
+                "Financial Analysis",
+                "Focus Groups",
+                "Functional Decomposition",
+                "Organizational Modelling"
+              ],
+              "explanation_en": "Functional Decomposition.",
+              "explanation": "8.5 lists: Data Mining, Decision Analysis, Financial Analysis, Focus Groups, Organizational Modelling, Prioritization, Process Analysis, Risk Analysis and Management, Survey or Questionnaire."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kỹ thuật nào được liệt kê cho task 8.5 Recommend Actions to Increase Solution Value?",
+              "options": [
+                "Benchmarking and Market Analysis",
+                "Glossary",
+                "Risk Analysis and Management",
+                "Collaborative Games"
+              ],
+              "correct_answer": "Risk Analysis and Management",
+              "prompt_en": "Which technique is listed for 8.5 Recommend Actions to Increase Solution Value?",
+              "options_en": [
+                "Benchmarking and Market Analysis",
+                "Glossary",
+                "Risk Analysis and Management",
+                "Collaborative Games"
+              ],
+              "explanation_en": "Risk Analysis and Management.",
+              "explanation": "8.5 lists: Data Mining, Decision Analysis, Financial Analysis, Focus Groups, Organizational Modelling, Prioritization, Process Analysis, Risk Analysis and Management, Survey or Questionnaire."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Acceptance and Evaluation Criteria",
+      "def": "Dùng trong task: 5.5, 6.2, 7.1, 7.2, 7.3, 7.6, 8.1, 8.2, 8.3",
+      "cmd": "Mục 10.1",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Backlog Management",
+      "def": "Dùng trong task: 5.3, 7.6",
+      "cmd": "Mục 10.2",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Balanced Scorecard",
+      "def": "Dùng trong task: 6.2, 6.4",
+      "cmd": "Mục 10.3",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Benchmarking and Market Analysis",
+      "def": "Dùng trong task: 4.2, 6.1, 6.2, 6.4, 7.5, 8.1, 8.2, 8.3, 8.4",
+      "cmd": "Mục 10.4",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Brainstorming",
+      "def": "Dùng trong task: 3.1, 3.2, 3.3, 3.4, 3.5, 4.1, 4.2, 6.2, 6.3, 6.4, 7.5, 7.6, 8.4",
+      "cmd": "Mục 10.5",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Business Capability Analysis",
+      "def": "Dùng trong task: 6.1, 6.2, 6.4, 7.1",
+      "cmd": "Mục 10.6",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Business Cases",
+      "def": "Dùng trong task: 3.1, 5.3, 5.4, 6.1, 6.2, 6.3, 6.4, 7.6, 8.1",
+      "cmd": "Mục 10.7",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Business Model Canvas",
+      "def": "Dùng trong task: 6.1, 6.2, 6.4, 7.1, 7.6",
+      "cmd": "Mục 10.8",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Business Rules Analysis",
+      "def": "Dùng trong task: 3.2, 4.2, 5.2, 5.4, 7.1, 8.3",
+      "cmd": "Mục 10.9",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Collaborative Games",
+      "def": "Dùng trong task: 4.2, 4.5",
+      "cmd": "Mục 10.10",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Concept Modelling",
+      "def": "Dùng trong task: 4.2, 6.1, 7.1",
+      "cmd": "Mục 10.11",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Data Dictionary",
+      "def": "Dùng trong task: 7.1",
+      "cmd": "Mục 10.12",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Data Flow Diagrams",
+      "def": "Dùng trong task: 5.2, 7.1",
+      "cmd": "Mục 10.13",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Data Mining",
+      "def": "Dùng trong task: 4.1, 4.2, 6.1, 8.1, 8.2, 8.3, 8.4, 8.5",
+      "cmd": "Mục 10.14",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Data Modelling",
+      "def": "Dùng trong task: 4.2, 5.2, 7.1, 7.4",
+      "cmd": "Mục 10.15",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Decision Analysis",
+      "def": "Dùng trong task: 5.3, 5.4, 5.5, 6.2, 6.3, 6.4, 7.6, 8.1, 8.3, 8.4, 8.5",
+      "cmd": "Mục 10.16",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Decision Modelling",
+      "def": "Dùng trong task: 6.2, 7.1",
+      "cmd": "Mục 10.17",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Document Analysis",
+      "def": "Dùng trong task: 3.1, 3.2, 3.3, 4.1, 4.2, 4.3, 5.2, 5.4, 6.1, 6.3, 7.3, 7.5, 8.4",
+      "cmd": "Mục 10.18",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Estimation",
+      "def": "Dùng trong task: 3.1, 4.1, 5.3, 5.4, 6.4, 7.6",
+      "cmd": "Mục 10.19",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Financial Analysis",
+      "def": "Dùng trong task: 3.1, 5.3, 5.4, 6.1, 6.2, 6.3, 6.4, 7.3, 7.6, 8.5",
+      "cmd": "Mục 10.20",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Focus Groups",
+      "def": "Dùng trong task: 4.2, 6.1, 6.4, 7.6, 8.1, 8.5",
+      "cmd": "Mục 10.21",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Functional Decomposition",
+      "def": "Dùng trong task: 3.1, 5.1, 5.2, 6.1, 6.2, 6.4, 7.1, 7.4",
+      "cmd": "Mục 10.22",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Glossary",
+      "def": "Dùng trong task: 7.1",
+      "cmd": "Mục 10.23",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Interface Analysis",
+      "def": "Dùng trong task: 4.2, 5.4, 7.1",
+      "cmd": "Mục 10.24",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Interviews",
+      "def": "Dùng trong task: 3.1, 3.2, 3.3, 3.4, 3.5, 4.1, 4.2, 4.3, 4.4, 5.3, 5.4, 6.1, 6.2, 6.3, 6.4, 7.4, 7.5, 7.6, 8.2, 8.3, 8.4",
+      "cmd": "Mục 10.25",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Item Tracking",
+      "def": "Dùng trong task: 3.1, 3.2, 3.3, 3.4, 3.5, 5.3, 5.4, 5.5, 6.1, 7.2, 7.3, 8.3, 8.4",
+      "cmd": "Mục 10.26",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Lessons Learned",
+      "def": "Dùng trong task: 3.1, 3.2, 3.3, 3.4, 3.5, 4.5, 6.1, 6.2, 6.3, 6.4, 7.5, 8.3, 8.4",
+      "cmd": "Mục 10.27",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Metrics and Key Performance Indicators (KPIs)",
+      "def": "Dùng trong task: 3.5, 6.1, 6.2, 7.2, 7.3, 7.6, 8.1, 8.2",
+      "cmd": "Mục 10.28",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Mind Mapping",
+      "def": "Dùng trong task: 3.2, 3.4, 4.1, 4.2, 6.1, 6.2, 6.3, 6.4, 7.5",
+      "cmd": "Mục 10.29",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Non-Functional Requirements Analysis",
+      "def": "Dùng trong task: 7.1, 8.1",
+      "cmd": "Mục 10.30",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Observation",
+      "def": "Dùng trong task: 3.5, 4.2, 6.1, 8.1, 8.2, 8.4",
+      "cmd": "Mục 10.31",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Organizational Modelling",
+      "def": "Dùng trong task: 3.3, 6.1, 6.2, 6.4, 7.1, 7.4, 8.4, 8.5",
+      "cmd": "Mục 10.32",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Prioritization",
+      "def": "Dùng trong task: 5.3, 8.5",
+      "cmd": "Mục 10.33",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Process Analysis",
+      "def": "Dùng trong task: 3.5, 4.2, 6.1, 8.4, 8.5",
+      "cmd": "Mục 10.34",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Process Modelling",
+      "def": "Dùng trong task: 3.1, 3.2, 3.3, 3.4, 3.5, 4.2, 5.2, 6.2, 6.4, 7.1, 8.4",
+      "cmd": "Mục 10.35",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Prototyping",
+      "def": "Dùng trong task: 4.2, 6.2, 7.1, 8.1",
+      "cmd": "Mục 10.36",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Reviews",
+      "def": "Dùng trong task: 3.2, 3.3, 3.5, 4.3, 4.4, 5.5, 7.2, 7.3",
+      "cmd": "Mục 10.37",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Risk Analysis and Management",
+      "def": "Dùng trong task: 3.2, 3.5, 4.1, 4.5, 5.3, 5.4, 6.1, 6.3, 7.3, 7.6, 8.2, 8.3, 8.4, 8.5",
+      "cmd": "Mục 10.38",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Roles and Permissions Matrix",
+      "def": "Dùng trong task: 8.4",
+      "cmd": "Mục 10.39",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Root Cause Analysis",
+      "def": "Dùng trong task: 3.5, 6.1, 6.3, 7.1, 7.5, 8.2, 8.3, 8.4",
+      "cmd": "Mục 10.40",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Scope Modelling",
+      "def": "Dùng trong task: 3.2, 6.1, 6.2, 6.4, 7.1, 7.4",
+      "cmd": "Mục 10.41",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Sequence Diagrams",
+      "def": "Dùng trong task: 7.1",
+      "cmd": "Mục 10.42",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Stakeholder List, Map, or Personas",
+      "def": "Dùng trong task: 4.1, 4.5, 7.1",
+      "cmd": "Mục 10.43",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "State Modelling",
+      "def": "Dùng trong task: 7.1",
+      "cmd": "Mục 10.44",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Survey or Questionnaire",
+      "def": "Dùng trong task: 3.2, 3.3, 3.4, 3.5, 4.2, 6.1, 6.2, 6.3, 7.5, 7.6, 8.1, 8.2, 8.3, 8.4, 8.5",
+      "cmd": "Mục 10.45",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "SWOT Analysis",
+      "def": "Dùng trong task: 6.1, 6.2, 6.4, 7.6, 8.4",
+      "cmd": "Mục 10.46",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Use Cases and Scenarios",
+      "def": "Dùng trong task: 5.2, 7.1, 8.1",
+      "cmd": "Mục 10.47",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "User Stories",
+      "def": "Dùng trong task: 5.2, 7.1",
+      "cmd": "Mục 10.48",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Vendor Assessment",
+      "def": "Dùng trong task: 6.1, 6.2, 6.4, 7.5, 8.1",
+      "cmd": "Mục 10.49",
+      "tag": "BABOK AppB"
+    },
+    {
+      "term": "Workshops",
+      "def": "Dùng trong task: 3.1, 3.2, 3.3, 3.4, 3.5, 4.2, 4.3, 4.4, 5.3, 5.4, 5.5, 6.1, 6.2, 6.3, 6.4, 7.4, 7.5, 7.6, 8.4",
+      "cmd": "Mục 10.50",
+      "tag": "BABOK AppB"
+    }
+  ]
+}

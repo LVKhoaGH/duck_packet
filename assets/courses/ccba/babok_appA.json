@@ -1,0 +1,3896 @@
+{
+  "course_id": "babok_v3_appA",
+  "course_title": "BABOK® Guide v3 - Appendix A: Glossary",
+  "chapters": [
+    {
+      "chapter_id": "babok_appA",
+      "chapter_title": "Appendix A: Glossary (Thuật ngữ)",
+      "nodes": [
+        {
+          "node_id": "babok_A_0_b1",
+          "node_title": "Appendix A: Glossary – Tổng quan",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "Appendix A là gì",
+              "body": "Bảng thuật ngữ chính thức của BABOK Guide v3, định nghĩa các từ dùng xuyên suốt sách theo nghĩa trong business analysis."
+            },
+            {
+              "type": "text",
+              "title": "Cách đọc",
+              "body": "Một số mục chỉ trỏ sang mục khác ('See ...'), vd BPM → business process management, COTS → commercial off-the-shelf. Một số từ có nghĩa riêng trong BA, ghi kèm '(business analysis)'."
+            },
+            {
+              "type": "tip",
+              "title": "Học hiệu quả",
+              "body": "Thi IIBA hay hỏi các cặp dễ nhầm: verification/validation, indicator/metric, behavioural/definitional rule, horizontal/vertical prototype, RFI/RFP/RFQ/RFT, predictive/adaptive."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Mục 'BPM: See business process management' trong glossary có ý nghĩa gì?",
+              "options": [
+                "BPM là một kỹ thuật riêng",
+                "BPM chỉ dùng trong agile",
+                "BPM không có định nghĩa",
+                "BPM là viết tắt, định nghĩa nằm ở mục business process management"
+              ],
+              "correct_answer": "BPM là viết tắt, định nghĩa nằm ở mục business process management",
+              "prompt_en": "What does the glossary entry 'BPM: See business process management' mean?",
+              "options_en": [
+                "BPM is a separate technique",
+                "BPM is agile-only",
+                "BPM has no definition",
+                "BPM is an abbreviation defined under business process management"
+              ],
+              "explanation_en": "Cross-reference to the full term.",
+              "explanation": "'See' entries point to the full definition under another term."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_A_1_b1",
+          "node_title": "Appendix A: Glossary – Bài 1: A",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "acceptance criteria",
+              "body": "Tiêu chí gắn với requirement, sản phẩm hoặc chu kỳ bàn giao phải đạt được để stakeholder chấp nhận."
+            },
+            {
+              "type": "text",
+              "title": "actor (business analysis)",
+              "body": "Con người, thiết bị hoặc hệ thống đóng một vai trò xác định khi tương tác với solution."
+            },
+            {
+              "type": "text",
+              "title": "adaptive approach",
+              "body": "Solution tiến hóa qua chu kỳ học hỏi, khám phá; vòng phản hồi khuyến khích ra quyết định càng muộn càng tốt."
+            },
+            {
+              "type": "text",
+              "title": "Agile Extension to the BABOK® Guide",
+              "body": "Chuẩn về thực hành BA trong bối cảnh agile; phiên bản 1 do IIBA và Agile Alliance xuất bản năm 2013."
+            },
+            {
+              "type": "text",
+              "title": "architecture",
+              "body": "Thiết kế, cấu trúc, hành vi của current và future state xét theo các thành phần và tương tác giữa chúng. Xem thêm business, enterprise, requirements architecture."
+            },
+            {
+              "type": "text",
+              "title": "artifact (business analysis)",
+              "body": "Bất kỳ đối tượng nào liên quan tới solution được tạo ra trong quá trình làm BA."
+            },
+            {
+              "type": "text",
+              "title": "assumption",
+              "body": "Yếu tố ảnh hưởng được tin là đúng nhưng chưa xác nhận, hoặc đúng hiện tại nhưng có thể không đúng trong tương lai."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Yếu tố được tin là đúng nhưng chưa được xác nhận gọi là gì?",
+              "options": [
+                "Constraint",
+                "Requirement",
+                "Risk",
+                "Assumption"
+              ],
+              "correct_answer": "Assumption",
+              "prompt_en": "What is a factor believed true but not yet confirmed?",
+              "options_en": [
+                "Constraint",
+                "Requirement",
+                "Risk",
+                "Assumption"
+              ],
+              "explanation_en": "Assumption.",
+              "explanation": "An assumption is believed to be true but not yet confirmed, or may not stay true."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Cách tiếp cận nào khuyến khích ra quyết định càng muộn càng tốt nhờ vòng phản hồi?",
+              "options": [
+                "Baseline approach",
+                "Adaptive approach",
+                "Waterfall",
+                "Predictive approach"
+              ],
+              "correct_answer": "Adaptive approach",
+              "prompt_en": "Which approach encourages deciding as late as possible via feedback loops?",
+              "options_en": [
+                "Baseline approach",
+                "Adaptive approach",
+                "Waterfall",
+                "Predictive approach"
+              ],
+              "explanation_en": "Adaptive.",
+              "explanation": "In an adaptive approach the solution evolves through learning cycles and decisions are made as late as possible."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo glossary, actor có thể là gì?",
+              "options": [
+                "Chỉ tổ chức bên ngoài",
+                "Con người, thiết bị hoặc hệ thống",
+                "Chỉ con người",
+                "Chỉ hệ thống phần mềm"
+              ],
+              "correct_answer": "Con người, thiết bị hoặc hệ thống",
+              "prompt_en": "Per the glossary, what can an actor be?",
+              "options_en": [
+                "Only an external org",
+                "A human, device or system",
+                "Only a human",
+                "Only software"
+              ],
+              "explanation_en": "Human, device or system.",
+              "explanation": "An actor is a human, device, or system playing a role when interacting with a solution."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Agile Extension to the BABOK Guide v1 được xuất bản cùng tổ chức nào?",
+              "options": [
+                "The Open Group",
+                "PMI",
+                "Scrum Alliance",
+                "Agile Alliance"
+              ],
+              "correct_answer": "Agile Alliance",
+              "prompt_en": "With which organization was the Agile Extension v1 published?",
+              "options_en": [
+                "The Open Group",
+                "PMI",
+                "Scrum Alliance",
+                "Agile Alliance"
+              ],
+              "explanation_en": "Agile Alliance.",
+              "explanation": "Version 1 was published in 2013 by IIBA with the Agile Alliance."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_A_2_b1",
+          "node_title": "Appendix A: Glossary – Bài 2: B (behavioural rule → business analysis plan)",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "behavioural business rule",
+              "body": "Rule đặt nghĩa vụ hoặc cấm đoán lên hành vi, thực hành, thủ tục; định hướng hoạt động hằng ngày. Còn gọi operative rule."
+            },
+            {
+              "type": "text",
+              "title": "benchmarking",
+              "body": "So sánh chi phí, thời gian, chất lượng hoặc metric khác của quyết định, process, dịch vụ, hệ thống với đối thủ dẫn đầu để tìm cơ hội cải tiến."
+            },
+            {
+              "type": "text",
+              "title": "body of knowledge",
+              "body": "Tập hợp tri thức và thực hành được chấp nhận rộng rãi về một chủ đề."
+            },
+            {
+              "type": "text",
+              "title": "brainstorming",
+              "body": "Hoạt động nhóm tạo nhiều phương án đa dạng bằng cách đưa ý tưởng nhanh, không phán xét."
+            },
+            {
+              "type": "text",
+              "title": "business (2 nghĩa)",
+              "body": "Trong BA: xem enterprise. Trong thế giới kinh doanh: hệ thống kinh tế nơi hoạt động thương mại, công nghiệp, chuyên môn được thực hiện vì lợi nhuận."
+            },
+            {
+              "type": "text",
+              "title": "business analysis",
+              "body": "Thực hành tạo điều kiện cho thay đổi trong enterprise bằng cách xác định need và đề xuất solution mang lại value cho stakeholder."
+            },
+            {
+              "type": "text",
+              "title": "business analysis information",
+              "body": "Mọi loại thông tin, ở mọi mức chi tiết, là input hoặc output của công việc BA."
+            },
+            {
+              "type": "text",
+              "title": "business analysis package",
+              "body": "Tài liệu, bài trình bày hoặc tập hợp văn bản, ma trận, sơ đồ, model thể hiện thông tin BA."
+            },
+            {
+              "type": "text",
+              "title": "business analyst",
+              "body": "Bất kỳ ai thực hiện business analysis, bất kể chức danh hay vai trò."
+            },
+            {
+              "type": "text",
+              "title": "business analysis approach",
+              "body": "Tập process, rule, guideline, heuristic, hoạt động dùng để làm BA trong một bối cảnh cụ thể."
+            },
+            {
+              "type": "text",
+              "title": "business analysis communication plan",
+              "body": "Mô tả loại truyền thông BA sẽ làm, người nhận, hình thức và tần suất."
+            },
+            {
+              "type": "text",
+              "title": "business analysis effort",
+              "body": "Phạm vi hoạt động BA tham gia trong vòng đời của một initiative."
+            },
+            {
+              "type": "text",
+              "title": "business analysis plan",
+              "body": "Mô tả hoạt động BA dự kiến thực hiện cho một initiative cụ thể. Xem requirements management plan."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Rule đặt nghĩa vụ hoặc cấm đoán lên hành vi hằng ngày gọi là gì?",
+              "options": [
+                "Business policy",
+                "Guideline",
+                "Definitional business rule",
+                "Behavioural business rule (operative rule)"
+              ],
+              "correct_answer": "Behavioural business rule (operative rule)",
+              "prompt_en": "What is a rule that obliges or prohibits day-to-day conduct?",
+              "options_en": [
+                "Business policy",
+                "Guideline",
+                "Definitional business rule",
+                "Behavioural (operative) business rule"
+              ],
+              "explanation_en": "Behavioural rule.",
+              "explanation": "A behavioural rule places an obligation or prohibition on conduct; also called operative rule."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, ai được coi là business analyst?",
+              "options": [
+                "Bất kỳ ai thực hiện business analysis, bất kể chức danh",
+                "Chỉ người có chứng chỉ CBAP",
+                "Chỉ người có chức danh BA",
+                "Chỉ người làm trong phòng IT"
+              ],
+              "correct_answer": "Bất kỳ ai thực hiện business analysis, bất kể chức danh",
+              "prompt_en": "Per BABOK, who is a business analyst?",
+              "options_en": [
+                "Anyone who performs business analysis, regardless of title",
+                "Only CBAP holders",
+                "Only those titled BA",
+                "Only IT staff"
+              ],
+              "explanation_en": "Anyone performing BA.",
+              "explanation": "A business analyst is any person who performs business analysis, regardless of job title."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Định nghĩa business analysis nhấn mạnh việc gì?",
+              "options": [
+                "Tạo điều kiện cho thay đổi bằng cách xác định need và đề xuất solution mang lại value",
+                "Kiểm thử phần mềm",
+                "Viết tài liệu requirement",
+                "Quản lý dự án IT"
+              ],
+              "correct_answer": "Tạo điều kiện cho thay đổi bằng cách xác định need và đề xuất solution mang lại value",
+              "prompt_en": "What does the definition of business analysis emphasize?",
+              "options_en": [
+                "Enabling change by defining needs and recommending valuable solutions",
+                "Testing software",
+                "Writing requirement documents",
+                "Managing IT projects"
+              ],
+              "explanation_en": "Enabling change.",
+              "explanation": "Business analysis enables change by defining needs and recommending solutions that deliver value."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "So sánh chi phí, thời gian, chất lượng của process với đối thủ dẫn đầu để tìm cải tiến gọi là gì?",
+              "options": [
+                "Benchmarking",
+                "Competitive analysis",
+                "Gap analysis",
+                "Brainstorming"
+              ],
+              "correct_answer": "Benchmarking",
+              "prompt_en": "Comparing a process's cost, time and quality with leading peers is called?",
+              "options_en": [
+                "Benchmarking",
+                "Competitive analysis",
+                "Gap analysis",
+                "Brainstorming"
+              ],
+              "explanation_en": "Benchmarking.",
+              "explanation": "Benchmarking compares metrics with leading peers to find improvement opportunities."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Tài liệu mô tả BA sẽ truyền thông gì, cho ai, hình thức và tần suất ra sao là gì?",
+              "options": [
+                "Business analysis plan",
+                "Business analysis communication plan",
+                "Business analysis approach",
+                "Business analysis package"
+              ],
+              "correct_answer": "Business analysis communication plan",
+              "prompt_en": "Which document describes what a BA communicates, to whom, in what form and how often?",
+              "options_en": [
+                "BA plan",
+                "BA communication plan",
+                "BA approach",
+                "BA package"
+              ],
+              "explanation_en": "Communication plan.",
+              "explanation": "The communication plan describes types, recipients, form and frequency of BA communications."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_A_3_b1",
+          "node_title": "Appendix A: Glossary – Bài 3: B (business architecture → business rule)",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "business architecture",
+              "body": "Thiết kế, cấu trúc, hành vi của current và future state của enterprise, tạo hiểu biết chung để căn chỉnh objective chiến lược với nhu cầu chiến thuật."
+            },
+            {
+              "type": "text",
+              "title": "business case",
+              "body": "Lập luận biện minh cho một hướng hành động dựa trên lợi ích của solution so với chi phí, công sức và các cân nhắc khác."
+            },
+            {
+              "type": "text",
+              "title": "business decision",
+              "body": "Quyết định dựa trên chiến lược, phán đoán điều hành, đồng thuận, business rule; thường đưa ra khi có event hoặc tại điểm định sẵn trong process."
+            },
+            {
+              "type": "text",
+              "title": "business goal",
+              "body": "Trạng thái tổ chức muốn thiết lập và duy trì, thường diễn đạt định tính hơn định lượng."
+            },
+            {
+              "type": "text",
+              "title": "business need",
+              "body": "Vấn đề hoặc cơ hội có tầm quan trọng chiến lược hay chiến thuật cần giải quyết."
+            },
+            {
+              "type": "text",
+              "title": "business objective",
+              "body": "Kết quả khách quan, đo được, cho thấy business goal đã đạt."
+            },
+            {
+              "type": "text",
+              "title": "business policy",
+              "body": "Chỉ thị KHÔNG thực thi trực tiếp được (non-practicable), kiểm soát và ảnh hưởng hành động của enterprise."
+            },
+            {
+              "type": "text",
+              "title": "business problem",
+              "body": "Vấn đề có tầm quan trọng chiến lược hay chiến thuật ngăn enterprise đạt goal."
+            },
+            {
+              "type": "text",
+              "title": "business process",
+              "body": "Tập hoạt động end-to-end phản hồi một event, biến đổi thông tin, vật liệu, nguồn lực thành output mang giá trị trực tiếp cho khách hàng của process."
+            },
+            {
+              "type": "text",
+              "title": "business process management (BPM)",
+              "body": "Discipline quản lý xác định process thủ công và tự động được tạo, sửa, hủy, quản trị thế nào."
+            },
+            {
+              "type": "text",
+              "title": "business process re-engineering",
+              "body": "Suy nghĩ lại và thiết kế lại process để cải thiện các thước đo hiệu suất."
+            },
+            {
+              "type": "text",
+              "title": "business requirement",
+              "body": "Thể hiện goal, objective, outcome mô tả VÌ SAO thay đổi được khởi xướng và thành công được đánh giá thế nào."
+            },
+            {
+              "type": "text",
+              "title": "business rule",
+              "body": "Chỉ thị cụ thể, thực thi được, kiểm thử được, nằm trong quyền kiểm soát của business, làm tiêu chí định hướng hành vi, phán đoán, quyết định."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Khác biệt giữa business goal và business objective là gì?",
+              "options": [
+                "Không khác nhau",
+                "Goal thường định tính; objective là kết quả đo được cho thấy goal đã đạt",
+                "Goal đo được; objective định tính",
+                "Objective là dài hạn hơn goal"
+              ],
+              "correct_answer": "Goal thường định tính; objective là kết quả đo được cho thấy goal đã đạt",
+              "prompt_en": "What distinguishes a business goal from a business objective?",
+              "options_en": [
+                "No difference",
+                "Goals are qualitative; objectives are measurable",
+                "Goals are measurable; objectives qualitative",
+                "Objectives are longer term"
+              ],
+              "explanation_en": "Qualitative vs. measurable.",
+              "explanation": "Goals are usually qualitative; objectives are measurable results showing a goal is achieved."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Điểm khác giữa business policy và business rule là gì?",
+              "options": [
+                "Policy kiểm thử được; rule thì không",
+                "Rule nằm ngoài quyền kiểm soát của business",
+                "Policy không thực thi trực tiếp được; rule cụ thể, thực thi và kiểm thử được",
+                "Không khác nhau"
+              ],
+              "correct_answer": "Policy không thực thi trực tiếp được; rule cụ thể, thực thi và kiểm thử được",
+              "prompt_en": "How does a business policy differ from a business rule?",
+              "options_en": [
+                "Policy is testable; rule is not",
+                "Rules are outside business control",
+                "Policy is non-practicable; rule is specific, practicable and testable",
+                "No difference"
+              ],
+              "explanation_en": "Non-practicable vs. practicable.",
+              "explanation": "A policy is non-practicable; a business rule is specific, practicable and testable."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Loại requirement nào mô tả vì sao thay đổi được khởi xướng và thành công đánh giá ra sao?",
+              "options": [
+                "Solution requirement",
+                "Business requirement",
+                "Transition requirement",
+                "Stakeholder requirement"
+              ],
+              "correct_answer": "Business requirement",
+              "prompt_en": "Which requirement type describes why a change started and how success is judged?",
+              "options_en": [
+                "Solution requirement",
+                "Business requirement",
+                "Transition requirement",
+                "Stakeholder requirement"
+              ],
+              "explanation_en": "Business requirement.",
+              "explanation": "Business requirements describe why a change is initiated and how success is assessed."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Một business process theo glossary có đặc điểm nào?",
+              "options": [
+                "Là tập hoạt động end-to-end phản hồi một event và tạo giá trị cho khách hàng của process",
+                "Không cần input",
+                "Chỉ gồm hoạt động tự động",
+                "Luôn nằm trong một phòng ban"
+              ],
+              "correct_answer": "Là tập hoạt động end-to-end phản hồi một event và tạo giá trị cho khách hàng của process",
+              "prompt_en": "What characterizes a business process per the glossary?",
+              "options_en": [
+                "End-to-end activities responding to an event and delivering value",
+                "Needs no inputs",
+                "Automated only",
+                "Always in one department"
+              ],
+              "explanation_en": "End-to-end, event-driven, value-delivering.",
+              "explanation": "A business process is an end-to-end set of activities responding to an event and delivering value; it may span organizations."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Vấn đề hoặc cơ hội có tầm quan trọng chiến lược/chiến thuật cần giải quyết gọi là gì?",
+              "options": [
+                "Business need",
+                "Business goal",
+                "Business policy",
+                "Business case"
+              ],
+              "correct_answer": "Business need",
+              "prompt_en": "A problem or opportunity of strategic or tactical importance is a?",
+              "options_en": [
+                "Business need",
+                "Business goal",
+                "Business policy",
+                "Business case"
+              ],
+              "explanation_en": "Business need.",
+              "explanation": "A business need is a problem or opportunity of strategic or tactical importance."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_A_4_b1",
+          "node_title": "Appendix A: Glossary – Bài 4: C",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "capability",
+              "body": "Tập hoạt động enterprise thực hiện, tri thức nó có, sản phẩm dịch vụ cung cấp, chức năng hỗ trợ và cách nó ra quyết định."
+            },
+            {
+              "type": "text",
+              "title": "change",
+              "body": "Hành động chuyển đổi để đáp ứng một need."
+            },
+            {
+              "type": "text",
+              "title": "change agent",
+              "body": "Người làm chất xúc tác cho thay đổi."
+            },
+            {
+              "type": "text",
+              "title": "change control",
+              "body": "Kiểm soát thay đổi requirement và design để tác động được hiểu và đồng ý TRƯỚC khi thay đổi."
+            },
+            {
+              "type": "text",
+              "title": "change management",
+              "body": "Hoạt động, công cụ, kỹ thuật có kế hoạch xử lý khía cạnh con người của thay đổi, chủ yếu cho người bị ảnh hưởng nhiều nhất."
+            },
+            {
+              "type": "text",
+              "title": "change strategy",
+              "body": "Kế hoạch đi từ current state tới future state để đạt business objective."
+            },
+            {
+              "type": "text",
+              "title": "change team",
+              "body": "Nhóm liên chức năng được giao triển khai thay đổi: PO, BA, developer, PM, implementation SME..."
+            },
+            {
+              "type": "text",
+              "title": "checklist (business analysis)",
+              "body": "Bộ yếu tố chất lượng chuẩn mà reviewer dùng để verify requirement."
+            },
+            {
+              "type": "text",
+              "title": "collaboration",
+              "body": "Hai hay nhiều người cùng làm việc hướng tới mục tiêu chung."
+            },
+            {
+              "type": "text",
+              "title": "commercial off-the-shelf (COTS)",
+              "body": "Solution đóng gói sẵn trên thị trường, đáp ứng phần lớn need chung của nhiều người mua; có thể cần cấu hình."
+            },
+            {
+              "type": "text",
+              "title": "competitive analysis",
+              "body": "Đánh giá có cấu trúc đặc điểm ngành để dự báo khả năng sinh lời dài hạn và thực hành của đối thủ chính."
+            },
+            {
+              "type": "text",
+              "title": "component",
+              "body": "Phần tử định danh duy nhất của một tổng thể lớn hơn, thực hiện chức năng rõ ràng."
+            },
+            {
+              "type": "text",
+              "title": "concept model",
+              "body": "Model phát triển ý nghĩa khái niệm cốt lõi của domain, cấu trúc chung và từ vựng để giao tiếp nhất quán."
+            },
+            {
+              "type": "text",
+              "title": "constraint (business analysis)",
+              "body": "Yếu tố ảnh hưởng KHÔNG thể thay đổi, giới hạn solution hoặc solution option."
+            },
+            {
+              "type": "text",
+              "title": "context",
+              "body": "Hoàn cảnh ảnh hưởng, bị ảnh hưởng bởi và giúp hiểu thay đổi."
+            },
+            {
+              "type": "text",
+              "title": "core concept (business analysis)",
+              "body": "Một trong 6 ý tưởng nền tảng của BA: Change, Need, Solution, Context, Stakeholder, Value."
+            },
+            {
+              "type": "text",
+              "title": "cost-benefit analysis",
+              "body": "So sánh, định lượng chi phí tài chính và phi tài chính của thay đổi với lợi ích thu được."
+            },
+            {
+              "type": "text",
+              "title": "CRUD matrix",
+              "body": "Ma trận 2 chiều cho thấy role (hoặc process) nào có quyền create, read, update, delete trên thực thể thông tin nào."
+            },
+            {
+              "type": "text",
+              "title": "customer",
+              "body": "Stakeholder dùng hoặc có thể dùng sản phẩm, dịch vụ của enterprise; có thể có quyền theo hợp đồng hoặc đạo đức."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Assumption khác constraint ở điểm nào?",
+              "options": [
+                "Constraint chưa được xác nhận",
+                "Cả hai đều không thể thay đổi",
+                "Không khác nhau",
+                "Assumption được tin là đúng nhưng chưa xác nhận; constraint là yếu tố không thể thay đổi, giới hạn solution"
+              ],
+              "correct_answer": "Assumption được tin là đúng nhưng chưa xác nhận; constraint là yếu tố không thể thay đổi, giới hạn solution",
+              "prompt_en": "How does an assumption differ from a constraint?",
+              "options_en": [
+                "Constraint is unconfirmed",
+                "Both are unchangeable",
+                "No difference",
+                "Assumption is unconfirmed; constraint cannot change and limits the solution"
+              ],
+              "explanation_en": "Unconfirmed vs. unchangeable.",
+              "explanation": "An assumption is unconfirmed; a constraint cannot be changed and limits the solution."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Change management theo glossary tập trung vào khía cạnh nào?",
+              "options": [
+                "Ngân sách dự án",
+                "Kiểm soát version requirement",
+                "Khía cạnh con người của thay đổi",
+                "Quản lý cấu hình phần mềm"
+              ],
+              "correct_answer": "Khía cạnh con người của thay đổi",
+              "prompt_en": "What does change management focus on per the glossary?",
+              "options_en": [
+                "Project budget",
+                "Requirement versioning",
+                "The human side of change",
+                "Software configuration"
+              ],
+              "explanation_en": "Human side.",
+              "explanation": "Change management addresses the human side of change, mainly for those most affected."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kiểm soát để tác động của thay đổi requirement được hiểu và đồng ý trước khi thực hiện gọi là gì?",
+              "options": [
+                "Change control",
+                "Change management",
+                "Change strategy",
+                "Change agent"
+              ],
+              "correct_answer": "Change control",
+              "prompt_en": "Controlling requirement changes so impact is agreed before they happen is?",
+              "options_en": [
+                "Change control",
+                "Change management",
+                "Change strategy",
+                "Change agent"
+              ],
+              "explanation_en": "Change control.",
+              "explanation": "Change control ensures impact is understood and agreed before changes are made."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Đâu KHÔNG phải một core concept trong BACCM?",
+              "options": [
+                "Value",
+                "Need",
+                "Requirement",
+                "Context"
+              ],
+              "correct_answer": "Requirement",
+              "prompt_en": "Which is NOT a BACCM core concept?",
+              "options_en": [
+                "Value",
+                "Need",
+                "Requirement",
+                "Context"
+              ],
+              "explanation_en": "Requirement.",
+              "explanation": "The six core concepts are Change, Need, Solution, Context, Stakeholder, and Value."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Ma trận cho biết role nào được tạo, xem, sửa, xóa thực thể thông tin nào là gì?",
+              "options": [
+                "Traceability matrix",
+                "RACI matrix",
+                "SWOT matrix",
+                "CRUD matrix"
+              ],
+              "correct_answer": "CRUD matrix",
+              "prompt_en": "Which matrix shows which roles can create, read, update or delete entities?",
+              "options_en": [
+                "Traceability matrix",
+                "RACI matrix",
+                "SWOT matrix",
+                "CRUD matrix"
+              ],
+              "explanation_en": "CRUD matrix.",
+              "explanation": "A CRUD matrix shows which roles or processes can create, read, update, delete information entities."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Kế hoạch đi từ current state tới future state để đạt business objective gọi là gì?",
+              "options": [
+                "Change strategy",
+                "Business case",
+                "Business analysis plan",
+                "Change control"
+              ],
+              "correct_answer": "Change strategy",
+              "prompt_en": "A plan to move from current to future state to reach objectives is a?",
+              "options_en": [
+                "Change strategy",
+                "Business case",
+                "BA plan",
+                "Change control"
+              ],
+              "explanation_en": "Change strategy.",
+              "explanation": "A change strategy is a plan to move from current to future state to achieve objectives."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_A_5_b1",
+          "node_title": "Appendix A: Glossary – Bài 5: D, E",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "decision analysis",
+              "body": "Cách ra quyết định xem xét, mô hình hóa hệ quả của các quyết định khác nhau để chọn tối ưu trong điều kiện bất định."
+            },
+            {
+              "type": "text",
+              "title": "decomposition",
+              "body": "Kỹ thuật chia vấn đề thành các phần cấu thành để dễ phân tích, hiểu từng phần."
+            },
+            {
+              "type": "text",
+              "title": "defect",
+              "body": "Khiếm khuyết làm giảm chất lượng sản phẩm, dịch vụ hoặc lệch khỏi thuộc tính, trạng thái, chức năng mong muốn."
+            },
+            {
+              "type": "text",
+              "title": "definitional business rule",
+              "body": "Rule chỉ ra điều gì đó tất yếu đúng (hoặc sai); dùng làm tiêu chí định nghĩa khái niệm, tri thức, thông tin. Còn gọi structural rule."
+            },
+            {
+              "type": "text",
+              "title": "deliverable",
+              "body": "Sản phẩm công việc hoặc dịch vụ duy nhất, kiểm chứng được mà một bên đã đồng ý bàn giao."
+            },
+            {
+              "type": "text",
+              "title": "design",
+              "body": "Biểu diễn hữu dụng của một solution."
+            },
+            {
+              "type": "text",
+              "title": "document analysis (business analysis)",
+              "body": "Xem xét tài liệu của hệ thống hiện có để elicit requirement."
+            },
+            {
+              "type": "text",
+              "title": "domain",
+              "body": "Lĩnh vực tri thức xác định tập requirement, thuật ngữ, chức năng chung cho chương trình hay initiative."
+            },
+            {
+              "type": "text",
+              "title": "domain subject matter expert",
+              "body": "Stakeholder có kiến thức sâu về chủ đề liên quan tới business need hoặc solution scope."
+            },
+            {
+              "type": "text",
+              "title": "dynamic systems development method (DSDM)",
+              "body": "Framework bàn giao cố định cost, quality, time từ đầu; dự phòng xử lý bằng cách thay đổi feature bàn giao."
+            },
+            {
+              "type": "text",
+              "title": "elicitation",
+              "body": "Rút ra, khai thác thông tin từ stakeholder hoặc nguồn khác một cách lặp lại."
+            },
+            {
+              "type": "text",
+              "title": "end user",
+              "body": "Stakeholder tương tác trực tiếp với solution."
+            },
+            {
+              "type": "text",
+              "title": "enterprise",
+              "body": "Hệ thống gồm một hay nhiều tổ chức và solution chúng dùng để theo đuổi tập mục tiêu chung."
+            },
+            {
+              "type": "text",
+              "title": "enterprise architecture",
+              "body": "Mô tả business process, IT, con người, vận hành, thông tin, dự án của enterprise và quan hệ giữa chúng."
+            },
+            {
+              "type": "text",
+              "title": "enterprise readiness assessment",
+              "body": "Đánh giá enterprise đã sẵn sàng chấp nhận thay đổi gắn với solution và dùng nó hiệu quả chưa."
+            },
+            {
+              "type": "text",
+              "title": "entity-relationship diagram",
+              "body": "Biểu diễn đồ họa các thực thể của domain và quan hệ giữa chúng."
+            },
+            {
+              "type": "text",
+              "title": "estimate",
+              "body": "Đánh giá định lượng về kết quả, nguồn lực, lịch, có tính hệ thống tới bất định và điều chưa biết."
+            },
+            {
+              "type": "text",
+              "title": "evaluation",
+              "body": "Đánh giá hệ thống, khách quan một solution theo thời gian để xem hiệu quả đạt objective và tìm cách cải thiện."
+            },
+            {
+              "type": "text",
+              "title": "event (business analysis)",
+              "body": "Sự kiện mà đơn vị tổ chức, hệ thống hoặc process phải phản hồi."
+            },
+            {
+              "type": "text",
+              "title": "evolutionary prototype",
+              "body": "Prototype được liên tục sửa đổi, cập nhật theo phản hồi của stakeholder."
+            },
+            {
+              "type": "text",
+              "title": "experiment",
+              "body": "Elicitation có kiểm soát để khám phá, kiểm chứng giả thuyết hoặc chứng minh điều đã biết."
+            },
+            {
+              "type": "text",
+              "title": "external interface",
+              "body": "Tương tác nằm ngoài solution đề xuất: hệ thống phần cứng, phần mềm khác hoặc con người."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Rule chỉ ra điều gì đó tất yếu đúng hoặc sai, dùng định nghĩa khái niệm, gọi là gì?",
+              "options": [
+                "Behavioural business rule",
+                "Operative rule",
+                "Definitional business rule (structural rule)",
+                "Business policy"
+              ],
+              "correct_answer": "Definitional business rule (structural rule)",
+              "prompt_en": "A rule stating something is necessarily true or untrue is a?",
+              "options_en": [
+                "Behavioural business rule",
+                "Operative rule",
+                "Definitional (structural) business rule",
+                "Business policy"
+              ],
+              "explanation_en": "Definitional rule.",
+              "explanation": "A definitional rule indicates something is necessarily true or untrue; also called structural rule."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Framework nào cố định cost, quality, time từ đầu và điều chỉnh bằng feature bàn giao?",
+              "options": [
+                "Kanban",
+                "Scrum",
+                "DSDM",
+                "SSADM"
+              ],
+              "correct_answer": "DSDM",
+              "prompt_en": "Which framework fixes cost, quality and time and varies features?",
+              "options_en": [
+                "Kanban",
+                "Scrum",
+                "DSDM",
+                "SSADM"
+              ],
+              "explanation_en": "DSDM.",
+              "explanation": "DSDM fixes cost, quality, and time up front and manages contingency by varying features."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo glossary, enterprise là gì?",
+              "options": [
+                "Một phòng ban",
+                "Hệ thống một hay nhiều tổ chức cùng solution chúng dùng để theo đuổi mục tiêu chung",
+                "Một dự án lớn",
+                "Chỉ một công ty có lợi nhuận"
+              ],
+              "correct_answer": "Hệ thống một hay nhiều tổ chức cùng solution chúng dùng để theo đuổi mục tiêu chung",
+              "prompt_en": "Per the glossary, what is an enterprise?",
+              "options_en": [
+                "A department",
+                "One or more organizations and their solutions pursuing shared goals",
+                "A large project",
+                "A for-profit company only"
+              ],
+              "explanation_en": "System of organizations and solutions.",
+              "explanation": "An enterprise is a system of one or more organizations and their solutions pursuing shared goals."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Prototype được liên tục sửa đổi theo phản hồi stakeholder gọi là gì?",
+              "options": [
+                "Throw-away prototype",
+                "Horizontal prototype",
+                "Evolutionary prototype",
+                "Proof of concept"
+              ],
+              "correct_answer": "Evolutionary prototype",
+              "prompt_en": "A prototype continuously updated from stakeholder feedback is?",
+              "options_en": [
+                "Throw-away prototype",
+                "Horizontal prototype",
+                "Evolutionary prototype",
+                "Proof of concept"
+              ],
+              "explanation_en": "Evolutionary.",
+              "explanation": "An evolutionary prototype is continuously modified and updated in response to feedback."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Đánh giá xem enterprise đã sẵn sàng chấp nhận và dùng hiệu quả thay đổi chưa gọi là gì?",
+              "options": [
+                "Impact analysis",
+                "Gap analysis",
+                "Enterprise readiness assessment",
+                "Feasibility study"
+              ],
+              "correct_answer": "Enterprise readiness assessment",
+              "prompt_en": "Assessing whether the enterprise is prepared to accept and use a change is?",
+              "options_en": [
+                "Impact analysis",
+                "Gap analysis",
+                "Enterprise readiness assessment",
+                "Feasibility study"
+              ],
+              "explanation_en": "Readiness assessment.",
+              "explanation": "An enterprise readiness assessment describes whether the enterprise is prepared to accept and use the change."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo glossary, design là gì?",
+              "options": [
+                "Tài liệu kiến trúc mạng",
+                "Biểu diễn hữu dụng của một solution",
+                "Bản vẽ kỹ thuật của developer",
+                "Biểu diễn hữu dụng của một need"
+              ],
+              "correct_answer": "Biểu diễn hữu dụng của một solution",
+              "prompt_en": "Per the glossary, what is a design?",
+              "options_en": [
+                "A network document",
+                "A usable representation of a solution",
+                "A developer's drawing",
+                "A usable representation of a need"
+              ],
+              "explanation_en": "Representation of a solution.",
+              "explanation": "A design is a usable representation of a solution (a requirement is a usable representation of a need)."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_A_6_b1",
+          "node_title": "Appendix A: Glossary – Bài 6: F, G, H, I",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "facilitation",
+              "body": "Nghệ thuật dẫn dắt, khuyến khích mọi người hướng tới objective đã thống nhất, tăng tham gia, cộng tác, năng suất và hiệp lực."
+            },
+            {
+              "type": "text",
+              "title": "feasibility study",
+              "body": "Đánh giá các phương án có khả thi về kỹ thuật, tổ chức, kinh tế trong ràng buộc của enterprise và có mang lại lợi ích mong muốn không."
+            },
+            {
+              "type": "text",
+              "title": "feature",
+              "body": "Đặc tính nổi bật của solution, hiện thực một tập requirement gắn kết, mang lại giá trị cho nhóm stakeholder."
+            },
+            {
+              "type": "text",
+              "title": "fishbone diagram",
+              "body": "Sơ đồ dùng trong root cause analysis để tìm nguyên nhân gốc của vấn đề và quan hệ giữa chúng. Còn gọi Ishikawa, cause-and-effect diagram."
+            },
+            {
+              "type": "text",
+              "title": "focus group",
+              "body": "Nhóm được lập để elicit ý tưởng, thái độ về sản phẩm, dịch vụ, cơ hội trong môi trường tương tác, có moderator dẫn dắt."
+            },
+            {
+              "type": "text",
+              "title": "force field analysis",
+              "body": "Phương pháp đồ họa thể hiện lực ủng hộ và lực phản đối thay đổi ở hai phía, rồi ước lượng độ mạnh mỗi bên."
+            },
+            {
+              "type": "text",
+              "title": "functional requirement",
+              "body": "Capability solution phải có xét theo hành vi và thông tin solution quản lý."
+            },
+            {
+              "type": "text",
+              "title": "gap analysis",
+              "body": "So sánh current state và future state mong muốn để tìm khác biệt cần xử lý."
+            },
+            {
+              "type": "text",
+              "title": "governance process (change)",
+              "body": "Process để người ra quyết định dùng thông tin liên quan quyết định về thay đổi hoặc solution, gồm cách phê duyệt, ưu tiên."
+            },
+            {
+              "type": "text",
+              "title": "guideline (business analysis)",
+              "body": "Hướng dẫn hoặc mô tả vì sao, làm thế nào thực hiện một task."
+            },
+            {
+              "type": "text",
+              "title": "horizontal prototype",
+              "body": "Prototype khám phá requirement và design ở MỘT tầng của solution, vd giao diện khách hàng hoặc giao diện với tổ chức khác."
+            },
+            {
+              "type": "text",
+              "title": "impact analysis",
+              "body": "Đánh giá tác động của thay đổi đề xuất lên stakeholder, dự án hoặc hệ thống."
+            },
+            {
+              "type": "text",
+              "title": "implementation subject matter expert",
+              "body": "Stakeholder có kiến thức chuyên môn về triển khai một hay nhiều solution component."
+            },
+            {
+              "type": "text",
+              "title": "indicator",
+              "body": "Phép đo số cụ thể cho thấy tiến độ đạt impact, output, activity hoặc input. Xem metric."
+            },
+            {
+              "type": "text",
+              "title": "initiative",
+              "body": "Dự án, chương trình hoặc hành động cụ thể để giải quyết vấn đề kinh doanh hoặc đạt objective thay đổi."
+            },
+            {
+              "type": "text",
+              "title": "input (business analysis)",
+              "body": "Thông tin được dùng hoặc biến đổi để tạo output; là thông tin cần để task bắt đầu."
+            },
+            {
+              "type": "text",
+              "title": "inspection",
+              "body": "Review chính thức sản phẩm công việc bởi người đủ năng lực, theo process và tiêu chí định sẵn để tìm và loại bỏ lỗi."
+            },
+            {
+              "type": "text",
+              "title": "interface",
+              "body": "Ranh giới chung giữa hai người và/hoặc hệ thống, qua đó thông tin được trao đổi."
+            },
+            {
+              "type": "text",
+              "title": "interoperability",
+              "body": "Khả năng các hệ thống giao tiếp bằng cách trao đổi dữ liệu hoặc dịch vụ."
+            },
+            {
+              "type": "text",
+              "title": "interview",
+              "body": "Elicit thông tin từ một người hoặc nhóm trong bối cảnh chính thức hoặc không, bằng câu hỏi liên quan và ghi lại câu trả lời."
+            },
+            {
+              "type": "text",
+              "title": "iteration (business analysis)",
+              "body": "Một lần duy nhất trong chuỗi chu kỳ phân tích, phát triển, kiểm thử hoặc thực thi lặp lại."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Sơ đồ fishbone còn được gọi là gì?",
+              "options": [
+                "Context diagram",
+                "Ishikawa hoặc cause-and-effect diagram",
+                "Swimlane diagram",
+                "Force field diagram"
+              ],
+              "correct_answer": "Ishikawa hoặc cause-and-effect diagram",
+              "prompt_en": "What else is a fishbone diagram called?",
+              "options_en": [
+                "Context diagram",
+                "Ishikawa or cause-and-effect diagram",
+                "Swimlane diagram",
+                "Force field diagram"
+              ],
+              "explanation_en": "Ishikawa / cause-and-effect.",
+              "explanation": "A fishbone diagram is also known as an Ishikawa or cause-and-effect diagram."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phương pháp đồ họa thể hiện lực ủng hộ và phản đối một thay đổi là gì?",
+              "options": [
+                "Gap analysis",
+                "Fishbone diagram",
+                "SWOT analysis",
+                "Force field analysis"
+              ],
+              "correct_answer": "Force field analysis",
+              "prompt_en": "Which graphical method shows forces supporting and opposing a change?",
+              "options_en": [
+                "Gap analysis",
+                "Fishbone diagram",
+                "SWOT",
+                "Force field analysis"
+              ],
+              "explanation_en": "Force field analysis.",
+              "explanation": "Force field analysis depicts supporting and opposing forces and estimates their strength."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Prototype khám phá một tầng của solution, như giao diện khách hàng, gọi là gì?",
+              "options": [
+                "Evolutionary prototype",
+                "Proof of concept",
+                "Vertical prototype",
+                "Horizontal prototype"
+              ],
+              "correct_answer": "Horizontal prototype",
+              "prompt_en": "A prototype exploring one level of a solution, like the customer view, is?",
+              "options_en": [
+                "Evolutionary prototype",
+                "Proof of concept",
+                "Vertical prototype",
+                "Horizontal prototype"
+              ],
+              "explanation_en": "Horizontal.",
+              "explanation": "A horizontal prototype explores one level of a solution, such as the customer-facing view."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Review chính thức theo process và tiêu chí định sẵn để tìm, loại bỏ lỗi gọi là gì?",
+              "options": [
+                "Inspection",
+                "Brainstorming",
+                "Peer review không chính thức",
+                "Walkthrough"
+              ],
+              "correct_answer": "Inspection",
+              "prompt_en": "A formal review with predefined process and criteria to remove defects is?",
+              "options_en": [
+                "Inspection",
+                "Brainstorming",
+                "Informal peer review",
+                "Walkthrough"
+              ],
+              "explanation_en": "Inspection.",
+              "explanation": "An inspection is a formal review following a predefined process and criteria for defect removal."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Đánh giá phương án có khả thi về kỹ thuật, tổ chức, kinh tế không gọi là gì?",
+              "options": [
+                "Gap analysis",
+                "Impact analysis",
+                "Cost-benefit analysis",
+                "Feasibility study"
+              ],
+              "correct_answer": "Feasibility study",
+              "prompt_en": "Evaluating whether options are technically, organizationally and economically possible is a?",
+              "options_en": [
+                "Gap analysis",
+                "Impact analysis",
+                "Cost-benefit analysis",
+                "Feasibility study"
+              ],
+              "explanation_en": "Feasibility study.",
+              "explanation": "A feasibility study evaluates whether alternatives are technically, organizationally and economically possible."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Thông tin cần có để một task bắt đầu gọi là gì?",
+              "options": [
+                "Deliverable",
+                "Output",
+                "Guideline",
+                "Input"
+              ],
+              "correct_answer": "Input",
+              "prompt_en": "Information needed for a task to begin is called?",
+              "options_en": [
+                "Deliverable",
+                "Output",
+                "Guideline",
+                "Input"
+              ],
+              "explanation_en": "Input.",
+              "explanation": "An input is information consumed or transformed to produce an output; needed for a task to begin."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_A_7_b1",
+          "node_title": "Appendix A: Glossary – Bài 7: K, L, M, N, O",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "knowledge area (business analysis)",
+              "body": "Lĩnh vực chuyên môn gồm nhiều task BA cụ thể."
+            },
+            {
+              "type": "text",
+              "title": "lessons learned process",
+              "body": "Kỹ thuật cải tiến process: họp để xem điều gì hiệu quả, không hiệu quả, học được gì và điều chỉnh trước khi tiếp tục. Còn gọi retrospective."
+            },
+            {
+              "type": "text",
+              "title": "life cycle",
+              "body": "Chuỗi thay đổi một đối tượng trải qua từ khởi đầu tới khi loại bỏ."
+            },
+            {
+              "type": "text",
+              "title": "matrix",
+              "body": "Dạng mô hình văn bản biểu diễn thông tin có thể phân loại, tham chiếu chéo dưới dạng bảng."
+            },
+            {
+              "type": "text",
+              "title": "metadata",
+              "body": "Mô tả dữ liệu để hiểu cách dùng nó: cấu trúc, đặc tả, hoặc mô tả một instance cụ thể."
+            },
+            {
+              "type": "text",
+              "title": "methodology",
+              "body": "Tập phương pháp, kỹ thuật, thủ tục, khái niệm làm việc và rule dùng để giải quyết vấn đề."
+            },
+            {
+              "type": "text",
+              "title": "metric",
+              "body": "Mức định lượng của một indicator đo tại một thời điểm xác định."
+            },
+            {
+              "type": "text",
+              "title": "mission statement",
+              "body": "Tuyên bố chính thức về giá trị và mục tiêu, thể hiện mục đích cốt lõi của enterprise."
+            },
+            {
+              "type": "text",
+              "title": "model",
+              "body": "Biểu diễn đơn giản hóa thực tế, truyền đạt thông tin cho đối tượng cụ thể để hỗ trợ phân tích, giao tiếp, hiểu biết."
+            },
+            {
+              "type": "text",
+              "title": "monitoring",
+              "body": "Thu thập dữ liệu liên tục từ solution để xem triển khai tốt tới đâu so với kỳ vọng."
+            },
+            {
+              "type": "text",
+              "title": "need",
+              "body": "Vấn đề hoặc cơ hội cần giải quyết."
+            },
+            {
+              "type": "text",
+              "title": "non-functional requirement",
+              "body": "Loại requirement mô tả thuộc tính hiệu năng, chất lượng solution phải đạt; thường đo được và là ràng buộc lên thiết kế tổng thể."
+            },
+            {
+              "type": "text",
+              "title": "observation (business analysis)",
+              "body": "Nghiên cứu, phân tích stakeholder trong môi trường làm việc để elicit requirement."
+            },
+            {
+              "type": "text",
+              "title": "online analytical processing (OLAP)",
+              "body": "Cách tiếp cận BI cho phép người dùng phân tích lượng lớn dữ liệu từ nhiều góc nhìn."
+            },
+            {
+              "type": "text",
+              "title": "operational support",
+              "body": "Stakeholder chịu trách nhiệm quản lý, bảo trì hằng ngày hệ thống hoặc sản phẩm."
+            },
+            {
+              "type": "text",
+              "title": "organization",
+              "body": "Nhóm người tự chủ dưới quản lý của một cá nhân hoặc hội đồng, hướng tới mục tiêu chung."
+            },
+            {
+              "type": "text",
+              "title": "organizational capability",
+              "body": "Chức năng bên trong enterprise, gồm process, công nghệ, thông tin, dùng để đạt mục tiêu."
+            },
+            {
+              "type": "text",
+              "title": "organization modelling",
+              "body": "Kỹ thuật mô tả vai trò, trách nhiệm, cấu trúc báo cáo trong enterprise."
+            },
+            {
+              "type": "text",
+              "title": "organizational unit",
+              "body": "Bất kỳ nhóm người được công nhận trong tổ chức hoặc enterprise."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Khác biệt giữa indicator và metric là gì?",
+              "options": [
+                "Indicator luôn định tính",
+                "Metric chung hơn indicator",
+                "Indicator là phép đo cho thấy tiến độ; metric là mức định lượng của indicator tại một thời điểm",
+                "Không khác nhau"
+              ],
+              "correct_answer": "Indicator là phép đo cho thấy tiến độ; metric là mức định lượng của indicator tại một thời điểm",
+              "prompt_en": "How does an indicator differ from a metric?",
+              "options_en": [
+                "Indicator is qualitative",
+                "Metric is broader",
+                "Indicator shows progress; metric is its quantified level at a point in time",
+                "No difference"
+              ],
+              "explanation_en": "Indicator vs. metric.",
+              "explanation": "An indicator measures progress; a metric is a quantifiable level of an indicator at a point in time."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Lessons learned process còn được gọi là gì?",
+              "options": [
+                "Monitoring",
+                "Walkthrough",
+                "Retrospective",
+                "Inspection"
+              ],
+              "correct_answer": "Retrospective",
+              "prompt_en": "What is another name for the lessons learned process?",
+              "options_en": [
+                "Monitoring",
+                "Walkthrough",
+                "Retrospective",
+                "Inspection"
+              ],
+              "explanation_en": "Retrospective.",
+              "explanation": "Retrospective: see lessons learned process."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Đặc điểm nào đúng với non-functional requirement?",
+              "options": [
+                "Mô tả hành vi chức năng cụ thể",
+                "Mô tả lý do khởi xướng thay đổi",
+                "Chỉ tồn tại tạm thời",
+                "Mô tả hiệu năng, chất lượng; thường đo được và ràng buộc thiết kế tổng thể"
+              ],
+              "correct_answer": "Mô tả hiệu năng, chất lượng; thường đo được và ràng buộc thiết kế tổng thể",
+              "prompt_en": "Which describes a non-functional requirement?",
+              "options_en": [
+                "Specific functional behaviour",
+                "Why the change started",
+                "Temporary only",
+                "Performance/quality attributes, measurable, constraining design"
+              ],
+              "explanation_en": "Quality attributes.",
+              "explanation": "Non-functional requirements describe performance or quality attributes and act as design constraints."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Cách tiếp cận BI cho phép phân tích lượng lớn dữ liệu từ nhiều góc nhìn là gì?",
+              "options": [
+                "ERD",
+                "CRUD",
+                "OLAP",
+                "ETL"
+              ],
+              "correct_answer": "OLAP",
+              "prompt_en": "Which BI approach analyzes large data from multiple viewpoints?",
+              "options_en": [
+                "ERD",
+                "CRUD",
+                "OLAP",
+                "ETL"
+              ],
+              "explanation_en": "OLAP.",
+              "explanation": "OLAP lets users analyze large amounts of data from different points of view."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Stakeholder quản lý và bảo trì hệ thống hằng ngày gọi là gì?",
+              "options": [
+                "Implementation SME",
+                "End user",
+                "Operational support",
+                "Sponsor"
+              ],
+              "correct_answer": "Operational support",
+              "prompt_en": "Who handles day-to-day management and maintenance of a system?",
+              "options_en": [
+                "Implementation SME",
+                "End user",
+                "Operational support",
+                "Sponsor"
+              ],
+              "explanation_en": "Operational support.",
+              "explanation": "Operational support handles day-to-day management and maintenance of a system or product."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_A_8_b1",
+          "node_title": "Appendix A: Glossary – Bài 8: P",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "peer review",
+              "body": "Review chính thức hoặc không chính thức sản phẩm công việc để tìm lỗi hoặc cơ hội cải thiện. Xem inspection."
+            },
+            {
+              "type": "text",
+              "title": "plan",
+              "body": "Kế hoạch chi tiết gồm sự kiện, dependency, trình tự, lịch, kết quả, nguồn lực và cách stakeholder tham gia."
+            },
+            {
+              "type": "text",
+              "title": "predictive approach",
+              "body": "Lập kế hoạch và baseline sớm trong vòng đời initiative để tối đa kiểm soát, tối thiểu rủi ro."
+            },
+            {
+              "type": "text",
+              "title": "prioritization",
+              "body": "Xác định tầm quan trọng tương đối của các mục để quyết định thứ tự xử lý."
+            },
+            {
+              "type": "text",
+              "title": "process",
+              "body": "Tập hoạt động nhằm đạt objective cụ thể bằng cách biến input xác định thành output xác định."
+            },
+            {
+              "type": "text",
+              "title": "process model",
+              "body": "Tập sơ đồ và thông tin hỗ trợ về process và yếu tố ảnh hưởng; một số dùng để mô phỏng hiệu suất."
+            },
+            {
+              "type": "text",
+              "title": "product (business analysis)",
+              "body": "Solution hoặc component của solution là kết quả của một initiative."
+            },
+            {
+              "type": "text",
+              "title": "product backlog",
+              "body": "Tập user story, requirement, feature ứng viên để triển khai, đã được ưu tiên và ước lượng."
+            },
+            {
+              "type": "text",
+              "title": "product vision statement",
+              "body": "Tuyên bố ngắn mô tả mục tiêu của solution và cách nó hỗ trợ chiến lược tổ chức."
+            },
+            {
+              "type": "text",
+              "title": "project",
+              "body": "Nỗ lực tạm thời để tạo sản phẩm, dịch vụ hoặc kết quả duy nhất."
+            },
+            {
+              "type": "text",
+              "title": "project manager",
+              "body": "Stakeholder quản lý công việc bàn giao solution, cân bằng ràng buộc dự án: scope, ngân sách, lịch, nguồn lực, chất lượng, rủi ro."
+            },
+            {
+              "type": "text",
+              "title": "project scope",
+              "body": "Công việc phải làm để bàn giao sản phẩm, dịch vụ, kết quả với feature và chức năng xác định."
+            },
+            {
+              "type": "text",
+              "title": "proof of concept",
+              "body": "Model tạo ra để kiểm chứng design của solution, không mô hình hóa hình thức, vật liệu hay workflow cuối cùng."
+            },
+            {
+              "type": "text",
+              "title": "prototype",
+              "body": "Bản xấp xỉ một phần hoặc mô phỏng solution, nhằm elicit hoặc verify requirement với stakeholder."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Cách tiếp cận nào lập kế hoạch và baseline sớm để tối đa kiểm soát, giảm rủi ro?",
+              "options": [
+                "Predictive approach",
+                "Kanban",
+                "Experiment",
+                "Adaptive approach"
+              ],
+              "correct_answer": "Predictive approach",
+              "prompt_en": "Which approach sets plans and baselines early to maximize control?",
+              "options_en": [
+                "Predictive approach",
+                "Kanban",
+                "Experiment",
+                "Adaptive approach"
+              ],
+              "explanation_en": "Predictive.",
+              "explanation": "A predictive approach establishes planning and baselines early to maximize control and minimize risk."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Project scope khác solution scope ở điểm nào?",
+              "options": [
+                "Project scope chỉ gồm phần cứng",
+                "Solution scope là công việc phải làm",
+                "Project scope là công việc phải làm; solution scope là tập capability solution phải mang lại",
+                "Hai khái niệm giống nhau"
+              ],
+              "correct_answer": "Project scope là công việc phải làm; solution scope là tập capability solution phải mang lại",
+              "prompt_en": "How does project scope differ from solution scope?",
+              "options_en": [
+                "Project scope is hardware only",
+                "Solution scope is the work",
+                "Project scope is work; solution scope is capabilities delivered",
+                "Same concept"
+              ],
+              "explanation_en": "Work vs. capabilities.",
+              "explanation": "Project scope is the work to be performed; solution scope is the set of capabilities the solution must deliver."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Model kiểm chứng design của solution mà không mô hình hóa hình thức hay workflow cuối cùng là gì?",
+              "options": [
+                "Process model",
+                "Horizontal prototype",
+                "Evolutionary prototype",
+                "Proof of concept"
+              ],
+              "correct_answer": "Proof of concept",
+              "prompt_en": "A model validating a solution design without its look or final workflows is a?",
+              "options_en": [
+                "Process model",
+                "Horizontal prototype",
+                "Evolutionary prototype",
+                "Proof of concept"
+              ],
+              "explanation_en": "Proof of concept.",
+              "explanation": "A proof of concept validates a solution design without modelling appearance, materials or final workflows."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Product backlog theo glossary gồm gì?",
+              "options": [
+                "Danh sách stakeholder",
+                "Danh sách bug đã sửa",
+                "User story, requirement, feature ứng viên đã được ưu tiên và ước lượng",
+                "Kế hoạch dự án chi tiết"
+              ],
+              "correct_answer": "User story, requirement, feature ứng viên đã được ưu tiên và ước lượng",
+              "prompt_en": "What does a product backlog contain?",
+              "options_en": [
+                "Stakeholder list",
+                "Fixed bugs",
+                "Prioritized, estimated candidate stories, requirements, features",
+                "Detailed project plan"
+              ],
+              "explanation_en": "Prioritized candidates.",
+              "explanation": "A product backlog is a set of candidate user stories, requirements or features, prioritized and estimated."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Đặc điểm cốt lõi của một project là gì?",
+              "options": [
+                "Tạm thời và tạo ra kết quả duy nhất",
+                "Không có ràng buộc",
+                "Chỉ trong IT",
+                "Liên tục và lặp lại"
+              ],
+              "correct_answer": "Tạm thời và tạo ra kết quả duy nhất",
+              "prompt_en": "What is a core characteristic of a project?",
+              "options_en": [
+                "Temporary, creating a unique result",
+                "Unconstrained",
+                "IT only",
+                "Ongoing and repetitive"
+              ],
+              "explanation_en": "Temporary and unique.",
+              "explanation": "A project is a temporary endeavour to create a unique product, service, or result."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_A_9_b1",
+          "node_title": "Appendix A: Glossary – Bài 9: Q, R (quality → requirements defect)",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "quality",
+              "body": "Mức độ một tập đặc tính vốn có đáp ứng need."
+            },
+            {
+              "type": "text",
+              "title": "quality assurance",
+              "body": "Tập hoạt động đảm bảo một process sẽ tạo ra sản phẩm đạt mức chất lượng phù hợp."
+            },
+            {
+              "type": "text",
+              "title": "quality attributes",
+              "body": "Tập thước đo để đánh giá chất lượng tổng thể của hệ thống. Xem non-functional requirements."
+            },
+            {
+              "type": "text",
+              "title": "questionnaire",
+              "body": "Tập câu hỏi xác định sẵn, có lựa chọn trả lời, để thu thập thông tin từ người trả lời."
+            },
+            {
+              "type": "text",
+              "title": "regulator",
+              "body": "Stakeholder bên ngoài tổ chức, chịu trách nhiệm định nghĩa và thực thi tiêu chuẩn."
+            },
+            {
+              "type": "text",
+              "title": "repository",
+              "body": "Nơi thực hoặc ảo lưu trữ toàn bộ thông tin về một chủ đề và có thể truy xuất."
+            },
+            {
+              "type": "text",
+              "title": "request for information (RFI)",
+              "body": "Phương pháp elicitation chính thức thu thập thông tin về năng lực vendor hoặc thông tin liên quan tới đợt mua sắm sắp tới."
+            },
+            {
+              "type": "text",
+              "title": "request for proposal (RFP)",
+              "body": "Tài liệu requirement khi tổ chức cần đề xuất chính thức từ vendor; thường theo process riêng, sealed bid, đánh giá theo phương pháp chính thức."
+            },
+            {
+              "type": "text",
+              "title": "request for quote (RFQ)",
+              "body": "Phương pháp mua sắm yêu cầu vendor báo giá và phương án solution."
+            },
+            {
+              "type": "text",
+              "title": "request for tender (RFT)",
+              "body": "Lời mời mở để vendor nộp đề xuất về hàng hóa hoặc dịch vụ."
+            },
+            {
+              "type": "text",
+              "title": "requirement",
+              "body": "Biểu diễn hữu dụng của một need."
+            },
+            {
+              "type": "text",
+              "title": "requirements attribute",
+              "body": "Đặc tính, thuộc tính của requirement dùng hỗ trợ quản lý requirement."
+            },
+            {
+              "type": "text",
+              "title": "requirements allocation",
+              "body": "Quá trình giao requirement cho solution component cụ thể để hiện thực."
+            },
+            {
+              "type": "text",
+              "title": "requirements architecture",
+              "body": "Các requirement của initiative và quan hệ qua lại giữa chúng."
+            },
+            {
+              "type": "text",
+              "title": "requirements artifact",
+              "body": "Artifact BA chứa thông tin requirement, như sơ đồ, ma trận, tài liệu, model."
+            },
+            {
+              "type": "text",
+              "title": "requirements defect",
+              "body": "Vấn đề, lỗi trong requirement: do chất lượng kém (xem verification) hoặc không mô tả need mang lại giá trị (xem validation)."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Tổ chức muốn tìm hiểu năng lực các vendor trước một đợt mua sắm, chưa cần đề xuất. Nên dùng gì?",
+              "options": [
+                "Request for proposal (RFP)",
+                "Request for tender (RFT)",
+                "Request for quote (RFQ)",
+                "Request for information (RFI)"
+              ],
+              "correct_answer": "Request for information (RFI)",
+              "prompt_en": "An organization wants to learn vendor capabilities before procurement, no proposal yet. Use?",
+              "options_en": [
+                "RFP",
+                "RFT",
+                "RFQ",
+                "RFI"
+              ],
+              "explanation_en": "RFI.",
+              "explanation": "An RFI collects information about vendor capabilities relevant to an upcoming procurement."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Tài liệu yêu cầu vendor nộp đề xuất chính thức theo process riêng, thường sealed bid, là gì?",
+              "options": [
+                "Request for quote (RFQ)",
+                "Statement of work (SOW)",
+                "Request for information (RFI)",
+                "Request for proposal (RFP)"
+              ],
+              "correct_answer": "Request for proposal (RFP)",
+              "prompt_en": "Which document seeks formal vendor proposals, often with sealed bids?",
+              "options_en": [
+                "RFQ",
+                "SOW",
+                "RFI",
+                "RFP"
+              ],
+              "explanation_en": "RFP.",
+              "explanation": "An RFP seeks formal vendor proposals, usually via a specific process with sealed bids."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phương pháp mua sắm chủ yếu xin báo giá và phương án solution từ vendor là gì?",
+              "options": [
+                "Request for tender (RFT)",
+                "Request for quote (RFQ)",
+                "Request for information (RFI)",
+                "Business case"
+              ],
+              "correct_answer": "Request for quote (RFQ)",
+              "prompt_en": "Which procurement method solicits prices and solution options?",
+              "options_en": [
+                "RFT",
+                "RFQ",
+                "RFI",
+                "Business case"
+              ],
+              "explanation_en": "RFQ.",
+              "explanation": "An RFQ solicits price and solution options from vendors."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo glossary, requirement là gì?",
+              "options": [
+                "Một feature của hệ thống",
+                "Một tài liệu được ký duyệt",
+                "Biểu diễn hữu dụng của một solution",
+                "Biểu diễn hữu dụng của một need"
+              ],
+              "correct_answer": "Biểu diễn hữu dụng của một need",
+              "prompt_en": "Per the glossary, what is a requirement?",
+              "options_en": [
+                "A system feature",
+                "A signed document",
+                "A usable representation of a solution",
+                "A usable representation of a need"
+              ],
+              "explanation_en": "Representation of a need.",
+              "explanation": "A requirement is a usable representation of a need."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Giao requirement cho solution component cụ thể để hiện thực gọi là gì?",
+              "options": [
+                "Requirements allocation",
+                "Requirements traceability",
+                "Requirements attribute",
+                "Requirements architecture"
+              ],
+              "correct_answer": "Requirements allocation",
+              "prompt_en": "Assigning requirements to specific solution components is called?",
+              "options_en": [
+                "Requirements allocation",
+                "Traceability",
+                "Requirements attribute",
+                "Requirements architecture"
+              ],
+              "explanation_en": "Allocation.",
+              "explanation": "Requirements allocation assigns requirements to specific solution components."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Requirement có chất lượng tốt nhưng không mô tả need mang lại giá trị. Đây là loại defect phát hiện qua hoạt động nào?",
+              "options": [
+                "Change control",
+                "Inspection về định dạng",
+                "Requirements verification",
+                "Requirements validation"
+              ],
+              "correct_answer": "Requirements validation",
+              "prompt_en": "A well-written requirement does not describe a valuable need. Which activity detects this defect?",
+              "options_en": [
+                "Change control",
+                "Format inspection",
+                "Verification",
+                "Validation"
+              ],
+              "explanation_en": "Validation.",
+              "explanation": "A requirements defect may come from poor quality (verification) or not describing a valuable need (validation)."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_A_10_b1",
+          "node_title": "Appendix A: Glossary – Bài 10: R (requirements life cycle → root cause analysis)",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "requirements life cycle",
+              "body": "Các giai đoạn requirement trải qua từ khởi đầu tới khi loại bỏ."
+            },
+            {
+              "type": "text",
+              "title": "requirements management",
+              "body": "Lập kế hoạch, thực thi, giám sát, kiểm soát công việc liên quan elicitation và collaboration, RADD và RLCM."
+            },
+            {
+              "type": "text",
+              "title": "requirements management plan",
+              "body": "Tập con của BA plan cho một initiative, mô tả công cụ, hoạt động, vai trò để quản lý requirement."
+            },
+            {
+              "type": "text",
+              "title": "requirements management tool",
+              "body": "Phần mềm chuyên dụng hỗ trợ elicitation, mô hình hóa, traceability, versioning, baselining, thuộc tính, sinh tài liệu, change control."
+            },
+            {
+              "type": "text",
+              "title": "requirements model",
+              "body": "Biểu diễn trừu tượng (thường bằng hình) một khía cạnh của current hoặc future state."
+            },
+            {
+              "type": "text",
+              "title": "requirements package",
+              "body": "Dạng BA package chuyên về requirement; có thể là baseline của một tập requirement."
+            },
+            {
+              "type": "text",
+              "title": "requirements traceability",
+              "body": "Khả năng truy vết quan hệ giữa requirement và design từ need ban đầu tới solution đã triển khai; hỗ trợ change control."
+            },
+            {
+              "type": "text",
+              "title": "requirements validation",
+              "body": "Đánh giá requirement hỗ trợ mang lại lợi ích kỳ vọng và nằm trong solution scope."
+            },
+            {
+              "type": "text",
+              "title": "requirements verification",
+              "body": "Đánh giá requirement được định nghĩa đúng, đạt chất lượng chấp nhận được, đủ để team phát triển dùng."
+            },
+            {
+              "type": "text",
+              "title": "requirements workshop",
+              "body": "Cuộc họp có cấu trúc, nhóm stakeholder chọn lọc cộng tác định nghĩa, tinh chỉnh requirement dưới facilitator trung lập."
+            },
+            {
+              "type": "text",
+              "title": "residual risk",
+              "body": "Rủi ro còn lại sau khi đã hành động hoặc lập kế hoạch xử lý rủi ro ban đầu."
+            },
+            {
+              "type": "text",
+              "title": "return on investment (ROI)",
+              "body": "Thước đo khả năng sinh lời của một dự án hoặc khoản đầu tư."
+            },
+            {
+              "type": "text",
+              "title": "RACI matrix",
+              "body": "Xác định trách nhiệm theo vai trò: Responsible (làm), Accountable (phê duyệt), Consulted (góp ý), Informed (được thông báo sau khi xong)."
+            },
+            {
+              "type": "text",
+              "title": "risk (business analysis)",
+              "body": "Tác động của bất định lên giá trị của thay đổi, solution hoặc enterprise."
+            },
+            {
+              "type": "text",
+              "title": "risk assessment",
+              "body": "Xác định, phân tích và đánh giá rủi ro."
+            },
+            {
+              "type": "text",
+              "title": "root cause",
+              "body": "Nguyên nhân của vấn đề không còn nguyên nhân sâu hơn; thường là một trong nhiều nguyên nhân có thể."
+            },
+            {
+              "type": "text",
+              "title": "root cause analysis",
+              "body": "Xem xét có cấu trúc vấn đề đã xác định để hiểu nguyên nhân gốc."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Khác biệt giữa requirements verification và validation là gì?",
+              "options": [
+                "Hai khái niệm giống nhau",
+                "Validation do tester làm, verification do sponsor làm",
+                "Verification: trong scope; validation: đúng định dạng",
+                "Verification: định nghĩa đúng, đạt chất lượng; validation: hỗ trợ lợi ích kỳ vọng và trong scope"
+              ],
+              "correct_answer": "Verification: định nghĩa đúng, đạt chất lượng; validation: hỗ trợ lợi ích kỳ vọng và trong scope",
+              "prompt_en": "How do requirements verification and validation differ?",
+              "options_en": [
+                "Same thing",
+                "Validation by testers, verification by sponsor",
+                "Verification: in scope; validation: format",
+                "Verification: correct and quality; validation: benefits and in scope"
+              ],
+              "explanation_en": "Quality vs. value.",
+              "explanation": "Verification checks requirements are correctly defined and of acceptable quality; validation checks they deliver expected benefits within scope."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Trong RACI, vai trò nào phê duyệt kết quả?",
+              "options": [
+                "Accountable",
+                "Responsible",
+                "Consulted",
+                "Informed"
+              ],
+              "correct_answer": "Accountable",
+              "prompt_en": "In RACI, which role approves the results?",
+              "options_en": [
+                "Accountable",
+                "Responsible",
+                "Consulted",
+                "Informed"
+              ],
+              "explanation_en": "Accountable.",
+              "explanation": "Accountable approves the results; Responsible does the work."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Rủi ro còn lại sau khi đã có kế hoạch xử lý gọi là gì?",
+              "options": [
+                "Residual risk",
+                "Constraint",
+                "Assumption",
+                "Root cause"
+              ],
+              "correct_answer": "Residual risk",
+              "prompt_en": "Risk remaining after mitigation plans is called?",
+              "options_en": [
+                "Residual risk",
+                "Constraint",
+                "Assumption",
+                "Root cause"
+              ],
+              "explanation_en": "Residual risk.",
+              "explanation": "Residual risk remains after actions or plans address the original risk."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, risk được định nghĩa là gì?",
+              "options": [
+                "Lỗi trong requirement",
+                "Tác động của bất định lên giá trị của thay đổi, solution hoặc enterprise",
+                "Chi phí vượt ngân sách",
+                "Mọi sự kiện tiêu cực đã xảy ra"
+              ],
+              "correct_answer": "Tác động của bất định lên giá trị của thay đổi, solution hoặc enterprise",
+              "prompt_en": "How does BABOK define risk?",
+              "options_en": [
+                "A requirement error",
+                "The effect of uncertainty on the value of a change, solution or enterprise",
+                "Budget overrun",
+                "Any past negative event"
+              ],
+              "explanation_en": "Effect of uncertainty on value.",
+              "explanation": "Risk is the effect of uncertainty on the value of a change, solution, or enterprise."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Requirements management plan có quan hệ gì với business analysis plan?",
+              "options": [
+                "Là tập con của BA plan cho một initiative cụ thể",
+                "Thay thế hoàn toàn BA plan",
+                "Là cấp cao hơn BA plan",
+                "Không liên quan"
+              ],
+              "correct_answer": "Là tập con của BA plan cho một initiative cụ thể",
+              "prompt_en": "How does the requirements management plan relate to the BA plan?",
+              "options_en": [
+                "It is a subset of the BA plan",
+                "It replaces it",
+                "It is above it",
+                "Unrelated"
+              ],
+              "explanation_en": "Subset.",
+              "explanation": "The requirements management plan is a subset of the business analysis plan."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Traceability hỗ trợ change control như thế nào?",
+              "options": [
+                "Ẩn lịch sử thay đổi",
+                "Loại bỏ nhu cầu impact analysis",
+                "Tự động phê duyệt thay đổi",
+                "Xác định nguồn của requirement và các requirement, design liên quan có thể bị ảnh hưởng"
+              ],
+              "correct_answer": "Xác định nguồn của requirement và các requirement, design liên quan có thể bị ảnh hưởng",
+              "prompt_en": "How does traceability support change control?",
+              "options_en": [
+                "Hides history",
+                "Removes impact analysis",
+                "Auto-approves changes",
+                "Identifies sources and potentially affected related items"
+              ],
+              "explanation_en": "Sources and affected items.",
+              "explanation": "Traceability identifies sources and related requirements and designs potentially affected by a change."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_A_11_b1",
+          "node_title": "Appendix A: Glossary – Bài 11: S",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "scope",
+              "body": "Ranh giới của sự kiểm soát, thay đổi, solution hoặc need."
+            },
+            {
+              "type": "text",
+              "title": "scope model",
+              "body": "Model xác định ranh giới của business domain hoặc solution."
+            },
+            {
+              "type": "text",
+              "title": "secondary actor",
+              "body": "Actor bên ngoài hệ thống đang thiết kế, hỗ trợ thực thi một use case."
+            },
+            {
+              "type": "text",
+              "title": "sequence diagram",
+              "body": "Sơ đồ thể hiện các đối tượng tham gia tương tác và message trao đổi giữa chúng."
+            },
+            {
+              "type": "text",
+              "title": "service (business analysis)",
+              "body": "Thực hiện nhiệm vụ, công việc cho stakeholder, nhìn từ góc độ stakeholder."
+            },
+            {
+              "type": "text",
+              "title": "solution",
+              "body": "Một cách cụ thể đáp ứng một hay nhiều need trong một context."
+            },
+            {
+              "type": "text",
+              "title": "solution component",
+              "body": "Phần con của solution: con người, hạ tầng, phần cứng, phần mềm, thiết bị, cơ sở vật chất, process asset hoặc kết hợp."
+            },
+            {
+              "type": "text",
+              "title": "solution option",
+              "body": "Một cách có thể để đáp ứng một hay nhiều need trong một context."
+            },
+            {
+              "type": "text",
+              "title": "solution requirement",
+              "body": "Capability hoặc chất lượng của solution đáp ứng stakeholder requirement; chia thành functional và non-functional."
+            },
+            {
+              "type": "text",
+              "title": "solution scope",
+              "body": "Tập capability solution phải mang lại để đáp ứng business need."
+            },
+            {
+              "type": "text",
+              "title": "sponsor",
+              "body": "Stakeholder khởi xướng việc xác định need và phát triển solution; ủy quyền công việc, kiểm soát ngân sách và scope."
+            },
+            {
+              "type": "text",
+              "title": "stakeholder",
+              "body": "Nhóm hoặc cá nhân có quan hệ với change, need hoặc solution."
+            },
+            {
+              "type": "text",
+              "title": "stakeholder analysis",
+              "body": "Xác định, phân tích stakeholder có thể bị ảnh hưởng, đánh giá tác động, mức tham gia và need của họ."
+            },
+            {
+              "type": "text",
+              "title": "stakeholder list",
+              "body": "Danh mục stakeholder bị ảnh hưởng kèm mô tả đặc điểm liên quan tới sự tham gia."
+            },
+            {
+              "type": "text",
+              "title": "stakeholder proxy",
+              "body": "Vai trò BA đảm nhận khi đại diện need của một stakeholder hoặc nhóm stakeholder."
+            },
+            {
+              "type": "text",
+              "title": "stakeholder requirement",
+              "body": "Need của một stakeholder hoặc nhóm cần đáp ứng để đạt business requirement; là cầu nối tới solution requirement."
+            },
+            {
+              "type": "text",
+              "title": "state diagram",
+              "body": "Model thể hiện vòng đời của một data entity hoặc class."
+            },
+            {
+              "type": "text",
+              "title": "stated requirement",
+              "body": "Requirement do stakeholder nêu, chưa được phân tích, verify, validate; thường phản ánh mong muốn hơn need thực."
+            },
+            {
+              "type": "text",
+              "title": "statement of work (SOW)",
+              "body": "Mô tả bằng văn bản các dịch vụ, task cần thực hiện."
+            },
+            {
+              "type": "text",
+              "title": "strategy",
+              "body": "Mô tả cách tiếp cận đã chọn để dùng capability của enterprise đạt goal, objective."
+            },
+            {
+              "type": "text",
+              "title": "SWOT analysis",
+              "body": "Model phân tích Strengths, Weaknesses, Opportunities, Threats để hiểu yếu tố ảnh hưởng tới initiative."
+            },
+            {
+              "type": "text",
+              "title": "supplier",
+              "body": "Stakeholder ngoài ranh giới tổ chức, cung cấp sản phẩm, dịch vụ; có thể có quyền, nghĩa vụ hợp đồng hoặc đạo đức."
+            },
+            {
+              "type": "text",
+              "title": "SIPOC",
+              "body": "Suppliers, Inputs, Process, Outputs, Customers: mô tả các yếu tố cấp cao của process; dùng cùng process mapping, công cụ in/out of scope."
+            },
+            {
+              "type": "text",
+              "title": "survey",
+              "body": "Thu thập, đo lường ý kiến hoặc trải nghiệm của một nhóm qua chuỗi câu hỏi."
+            },
+            {
+              "type": "text",
+              "title": "swimlane",
+              "body": "Phần ngang hoặc dọc của process diagram cho thấy hoạt động do actor, role nào thực hiện."
+            },
+            {
+              "type": "text",
+              "title": "system",
+              "body": "Tập thành phần phụ thuộc lẫn nhau, tương tác để tạo ra kết quả mong muốn."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Requirement do stakeholder nêu nhưng chưa được phân tích, verify, validate gọi là gì?",
+              "options": [
+                "Verified requirement",
+                "Validated requirement",
+                "Transition requirement",
+                "Stated requirement"
+              ],
+              "correct_answer": "Stated requirement",
+              "prompt_en": "A requirement voiced by a stakeholder but not yet analyzed is a?",
+              "options_en": [
+                "Verified requirement",
+                "Validated requirement",
+                "Transition requirement",
+                "Stated requirement"
+              ],
+              "explanation_en": "Stated requirement.",
+              "explanation": "A stated requirement is articulated by a stakeholder but not yet analyzed, verified or validated."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Khi BA đại diện need của một nhóm stakeholder vắng mặt, BA đóng vai trò gì?",
+              "options": [
+                "Sponsor",
+                "Stakeholder proxy",
+                "Domain SME",
+                "Change agent"
+              ],
+              "correct_answer": "Stakeholder proxy",
+              "prompt_en": "When a BA represents an absent stakeholder group's needs, what role is that?",
+              "options_en": [
+                "Sponsor",
+                "Stakeholder proxy",
+                "Domain SME",
+                "Change agent"
+              ],
+              "explanation_en": "Stakeholder proxy.",
+              "explanation": "Stakeholder proxy is the role a BA takes when representing a stakeholder group's needs."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Solution khác solution option thế nào?",
+              "options": [
+                "Giống nhau",
+                "Solution luôn là phần mềm",
+                "Solution là cách cụ thể đáp ứng need; solution option là một cách có thể đáp ứng need",
+                "Option là component của solution"
+              ],
+              "correct_answer": "Solution là cách cụ thể đáp ứng need; solution option là một cách có thể đáp ứng need",
+              "prompt_en": "How does a solution differ from a solution option?",
+              "options_en": [
+                "Same",
+                "Solution is always software",
+                "Solution is the specific way; option is one possible way",
+                "Option is a component"
+              ],
+              "explanation_en": "Specific vs. possible.",
+              "explanation": "A solution is a specific way of satisfying needs; a solution option is one possible way."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Ai ủy quyền công việc và kiểm soát ngân sách, scope của initiative?",
+              "options": [
+                "Domain SME",
+                "Regulator",
+                "Project manager",
+                "Sponsor"
+              ],
+              "correct_answer": "Sponsor",
+              "prompt_en": "Who authorizes the work and controls budget and scope?",
+              "options_en": [
+                "Domain SME",
+                "Regulator",
+                "Project manager",
+                "Sponsor"
+              ],
+              "explanation_en": "Sponsor.",
+              "explanation": "The sponsor authorizes the work and controls the budget and scope."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phần của process diagram cho thấy hoạt động do role nào thực hiện là gì?",
+              "options": [
+                "Swimlane",
+                "Gateway",
+                "Sequence",
+                "Fishbone"
+              ],
+              "correct_answer": "Swimlane",
+              "prompt_en": "Which process diagram section shows activities by role?",
+              "options_en": [
+                "Swimlane",
+                "Gateway",
+                "Sequence",
+                "Fishbone"
+              ],
+              "explanation_en": "Swimlane.",
+              "explanation": "A swimlane shows which activities are performed by a particular actor or role."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Loại requirement nào là cầu nối giữa business requirement và solution requirement?",
+              "options": [
+                "Stakeholder requirement",
+                "Stated requirement",
+                "Non-functional requirement",
+                "Transition requirement"
+              ],
+              "correct_answer": "Stakeholder requirement",
+              "prompt_en": "Which requirement type bridges business and solution requirements?",
+              "options_en": [
+                "Stakeholder requirement",
+                "Stated requirement",
+                "Non-functional requirement",
+                "Transition requirement"
+              ],
+              "explanation_en": "Stakeholder requirement.",
+              "explanation": "Stakeholder requirements may bridge business requirements and solution requirements."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_A_12_b1",
+          "node_title": "Appendix A: Glossary – Bài 12: T, U",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "task (business analysis)",
+              "body": "Phần việc riêng biệt, có thể thực hiện chính thức hoặc không, trong business analysis."
+            },
+            {
+              "type": "text",
+              "title": "technique",
+              "body": "Cách thức, phương pháp, phong cách để thực hiện task BA hoặc định hình output của nó."
+            },
+            {
+              "type": "text",
+              "title": "temporal event",
+              "body": "Event dựa trên thời gian, kích hoạt process, đánh giá business rule hoặc phản hồi khác."
+            },
+            {
+              "type": "text",
+              "title": "tester",
+              "body": "Người xác định cách verify solution đáp ứng requirement do BA định nghĩa và thực hiện việc verify."
+            },
+            {
+              "type": "text",
+              "title": "throw-away prototype",
+              "body": "Prototype làm nhanh bằng công cụ đơn giản (đôi khi giấy bút) để làm rõ requirement, design; bị bỏ khi hệ thống cuối hoàn thành."
+            },
+            {
+              "type": "text",
+              "title": "time-box",
+              "body": "Khoảng thời gian thống nhất để thực hiện hoạt động hoặc tạo deliverable."
+            },
+            {
+              "type": "text",
+              "title": "transition requirement",
+              "body": "Capability và điều kiện solution cần để chuyển từ current sang future state; mang tính TẠM THỜI, không cần khi thay đổi hoàn tất."
+            },
+            {
+              "type": "text",
+              "title": "unified modelling language (UML)",
+              "body": "Ký pháp của OMG mô tả cấu trúc, hành vi, kiến trúc phần mềm; cũng dùng cho process và dữ liệu. BA hay dùng: use case, activity, state machine, class diagram."
+            },
+            {
+              "type": "text",
+              "title": "use case",
+              "body": "Mô tả tương tác quan sát được giữa actor và solution khi actor dùng hệ thống để đạt một mục tiêu."
+            },
+            {
+              "type": "text",
+              "title": "use case diagram",
+              "body": "Sơ đồ UML thể hiện mọi actor và use case liên quan tới hệ thống, sản phẩm."
+            },
+            {
+              "type": "text",
+              "title": "user acceptance test (UAT)",
+              "body": "Đánh giá solution đã bàn giao có đáp ứng need của nhóm người dùng không, so với acceptance criteria."
+            },
+            {
+              "type": "text",
+              "title": "user story",
+              "body": "Câu ngắn gọn về chức năng hoặc chất lượng cần để mang giá trị cho một stakeholder cụ thể."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Loại requirement nào mang tính tạm thời, không cần khi thay đổi hoàn tất?",
+              "options": [
+                "Business requirement",
+                "Transition requirement",
+                "Stakeholder requirement",
+                "Non-functional requirement"
+              ],
+              "correct_answer": "Transition requirement",
+              "prompt_en": "Which requirement type is temporary and unneeded after the change?",
+              "options_en": [
+                "Business requirement",
+                "Transition requirement",
+                "Stakeholder requirement",
+                "Non-functional requirement"
+              ],
+              "explanation_en": "Transition.",
+              "explanation": "Transition requirements are temporary and not needed once the change is complete."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Báo cáo cuối tháng được tự động tạo vào ngày 30. Ngày 30 là loại event gì?",
+              "options": [
+                "External event",
+                "Temporal event",
+                "Defect",
+                "Business decision"
+              ],
+              "correct_answer": "Temporal event",
+              "prompt_en": "A month-end report runs automatically on the 30th. What kind of event is that date?",
+              "options_en": [
+                "External event",
+                "Temporal event",
+                "Defect",
+                "Business decision"
+              ],
+              "explanation_en": "Temporal event.",
+              "explanation": "A temporal event is based on time and can trigger a process or rule evaluation."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Prototype vẽ bằng giấy bút để làm rõ requirement nhanh rồi bỏ đi gọi là gì?",
+              "options": [
+                "Throw-away prototype",
+                "Vertical prototype",
+                "Evolutionary prototype",
+                "Proof of concept"
+              ],
+              "correct_answer": "Throw-away prototype",
+              "prompt_en": "A paper prototype to clarify requirements quickly and then discard is?",
+              "options_en": [
+                "Throw-away prototype",
+                "Vertical prototype",
+                "Evolutionary prototype",
+                "Proof of concept"
+              ],
+              "explanation_en": "Throw-away.",
+              "explanation": "A throw-away prototype uses simple tools to clarify requirements and is discarded later."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "UAT được đánh giá dựa trên gì?",
+              "options": [
+                "Ngân sách còn lại",
+                "Acceptance criteria đã xác định",
+                "Số lượng test case",
+                "Ý kiến của developer"
+              ],
+              "correct_answer": "Acceptance criteria đã xác định",
+              "prompt_en": "Against what is UAT validated?",
+              "options_en": [
+                "Remaining budget",
+                "Identified acceptance criteria",
+                "Number of test cases",
+                "Developer opinion"
+              ],
+              "explanation_en": "Acceptance criteria.",
+              "explanation": "UAT assesses whether the solution meets user needs, validated against acceptance criteria."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Khác biệt giữa task và technique là gì?",
+              "options": [
+                "Task là phần việc BA; technique là cách thức thực hiện task hoặc định hình output",
+                "Technique là phần việc; task là cách thức",
+                "Task chỉ dùng trong agile",
+                "Giống nhau"
+              ],
+              "correct_answer": "Task là phần việc BA; technique là cách thức thực hiện task hoặc định hình output",
+              "prompt_en": "How do task and technique differ?",
+              "options_en": [
+                "Task is BA work; technique is how it is done",
+                "The reverse",
+                "Tasks are agile-only",
+                "Same"
+              ],
+              "explanation_en": "Work vs. method.",
+              "explanation": "A task is a discrete piece of BA work; a technique is a manner or method for conducting a task or shaping its output."
+            }
+          ]
+        },
+        {
+          "node_id": "babok_A_13_b1",
+          "node_title": "Appendix A: Glossary – Bài 13: V, W",
+          "icon": "",
+          "lesson": [
+            {
+              "type": "text",
+              "title": "validation (business analysis)",
+              "body": "Process kiểm tra deliverable phù hợp với mục đích sử dụng dự kiến. Xem requirements validation."
+            },
+            {
+              "type": "text",
+              "title": "validated requirement",
+              "body": "Requirement đã review và xác định hỗ trợ mang lại lợi ích kỳ vọng, nằm trong solution scope."
+            },
+            {
+              "type": "text",
+              "title": "value (business analysis)",
+              "body": "Giá trị, tầm quan trọng hoặc sự hữu ích của một thứ đối với stakeholder trong một context."
+            },
+            {
+              "type": "text",
+              "title": "value stream mapping (VSM)",
+              "body": "Biểu diễn đầy đủ, dựa trên thực tế, theo chuỗi thời gian các hoạt động cần để bàn giao sản phẩm, dịch vụ."
+            },
+            {
+              "type": "text",
+              "title": "verification (business analysis)",
+              "body": "Process xác định deliverable hoặc artifact đạt chuẩn chất lượng chấp nhận được. Xem requirements verification."
+            },
+            {
+              "type": "text",
+              "title": "verified requirement",
+              "body": "Requirement đã review và xác định được định nghĩa đúng, tuân thủ chuẩn, ở mức chi tiết chấp nhận được."
+            },
+            {
+              "type": "text",
+              "title": "vertical prototype",
+              "body": "Prototype đi sâu qua nhiều tầng của solution để phát hiện requirement, design khó thấy trên bề mặt; có thể gồm tương tác nhiều component."
+            },
+            {
+              "type": "text",
+              "title": "viewpoint",
+              "body": "Tập quy ước xác định requirement được biểu diễn, tổ chức và liên kết thế nào."
+            },
+            {
+              "type": "text",
+              "title": "walkthrough",
+              "body": "Review trong đó người tham gia đi qua artifact để validate requirement, design và tìm lỗi, mâu thuẫn, thiếu sót, xung đột."
+            },
+            {
+              "type": "text",
+              "title": "work breakdown structure (WBS)",
+              "body": "Phân rã phân cấp theo deliverable của công việc cần làm; tổ chức và xác định toàn bộ project scope."
+            },
+            {
+              "type": "text",
+              "title": "work product (business analysis)",
+              "body": "Tài liệu, ghi chú hoặc sơ đồ BA dùng trong quá trình phát triển requirement."
+            },
+            {
+              "type": "text",
+              "title": "workshop",
+              "body": "Sự kiện có facilitator, tập trung, với stakeholder chủ chốt nhằm đạt mục tiêu xác định."
+            }
+          ],
+          "questions": [
+            {
+              "type": "multiple_choice",
+              "prompt": "Khác biệt giữa verification và validation (business analysis) là gì?",
+              "options": [
+                "Verification: đạt chuẩn chất lượng; validation: phù hợp mục đích sử dụng dự kiến",
+                "Validation chỉ dành cho phần mềm",
+                "Giống nhau",
+                "Verification: phù hợp mục đích; validation: đạt chuẩn chất lượng"
+              ],
+              "correct_answer": "Verification: đạt chuẩn chất lượng; validation: phù hợp mục đích sử dụng dự kiến",
+              "prompt_en": "How do verification and validation differ in BA?",
+              "options_en": [
+                "Verification: quality standard; validation: fit for intended use",
+                "Validation is software-only",
+                "Same",
+                "The reverse"
+              ],
+              "explanation_en": "Quality vs. fit for use.",
+              "explanation": "Verification determines acceptable quality; validation checks suitability for intended use."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Prototype đi sâu qua nhiều tầng solution để phát hiện vấn đề khó thấy trên bề mặt gọi là gì?",
+              "options": [
+                "Horizontal prototype",
+                "Evolutionary prototype",
+                "Throw-away prototype",
+                "Vertical prototype"
+              ],
+              "correct_answer": "Vertical prototype",
+              "prompt_en": "A prototype drilling through multiple solution layers is?",
+              "options_en": [
+                "Horizontal prototype",
+                "Evolutionary prototype",
+                "Throw-away prototype",
+                "Vertical prototype"
+              ],
+              "explanation_en": "Vertical.",
+              "explanation": "A vertical prototype drills down through multiple layers of a solution."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Work product khác deliverable ở điểm nào?",
+              "options": [
+                "Giống nhau",
+                "Deliverable chỉ dùng nội bộ BA",
+                "Work product là tài liệu, ghi chú BA dùng trong quá trình; deliverable là sản phẩm đã đồng ý bàn giao",
+                "Work product luôn được ký duyệt"
+              ],
+              "correct_answer": "Work product là tài liệu, ghi chú BA dùng trong quá trình; deliverable là sản phẩm đã đồng ý bàn giao",
+              "prompt_en": "How does a work product differ from a deliverable?",
+              "options_en": [
+                "Same",
+                "Deliverables are BA-internal",
+                "Work product is used during the work; deliverable is agreed to be delivered",
+                "Work products are always signed off"
+              ],
+              "explanation_en": "Internal working vs. agreed output.",
+              "explanation": "A work product is used by the BA during requirements development; a deliverable is a verifiable product agreed to be delivered."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Phân rã phân cấp theo deliverable để xác định toàn bộ project scope là gì?",
+              "options": [
+                "Functional decomposition",
+                "Work breakdown structure (WBS)",
+                "Value stream map",
+                "Viewpoint"
+              ],
+              "correct_answer": "Work breakdown structure (WBS)",
+              "prompt_en": "A deliverable-oriented hierarchical decomposition of project scope is?",
+              "options_en": [
+                "Functional decomposition",
+                "WBS",
+                "Value stream map",
+                "Viewpoint"
+              ],
+              "explanation_en": "WBS.",
+              "explanation": "A WBS is a deliverable-oriented hierarchical decomposition defining total project scope."
+            },
+            {
+              "type": "multiple_choice",
+              "prompt": "Theo BABOK, value được định nghĩa thế nào?",
+              "options": [
+                "Giá trị, tầm quan trọng hoặc sự hữu ích của một thứ đối với stakeholder trong một context",
+                "Lợi nhuận tài chính",
+                "Chi phí tiết kiệm được",
+                "Số lượng feature"
+              ],
+              "correct_answer": "Giá trị, tầm quan trọng hoặc sự hữu ích của một thứ đối với stakeholder trong một context",
+              "prompt_en": "How does BABOK define value?",
+              "options_en": [
+                "Worth, importance or usefulness to a stakeholder in a context",
+                "Financial profit",
+                "Cost saved",
+                "Number of features"
+              ],
+              "explanation_en": "Worth to a stakeholder in context.",
+              "explanation": "Value is the worth, importance, or usefulness of something to a stakeholder in a context."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "acceptance criteria",
+      "def": "Tiêu chí gắn với requirement, sản phẩm hoặc chu kỳ bàn giao phải đạt được để stakeholder chấp nhận.",
+      "cmd": "Bài 1: A",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "actor (business analysis)",
+      "def": "Con người, thiết bị hoặc hệ thống đóng một vai trò xác định khi tương tác với solution.",
+      "cmd": "Bài 1: A",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "adaptive approach",
+      "def": "Solution tiến hóa qua chu kỳ học hỏi, khám phá; vòng phản hồi khuyến khích ra quyết định càng muộn càng tốt.",
+      "cmd": "Bài 1: A",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "Agile Extension to the BABOK® Guide",
+      "def": "Chuẩn về thực hành BA trong bối cảnh agile; phiên bản 1 do IIBA và Agile Alliance xuất bản năm 2013.",
+      "cmd": "Bài 1: A",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "architecture",
+      "def": "Thiết kế, cấu trúc, hành vi của current và future state xét theo các thành phần và tương tác giữa chúng. Xem thêm business, enterprise, requirements architecture.",
+      "cmd": "Bài 1: A",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "artifact (business analysis)",
+      "def": "Bất kỳ đối tượng nào liên quan tới solution được tạo ra trong quá trình làm BA.",
+      "cmd": "Bài 1: A",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "assumption",
+      "def": "Yếu tố ảnh hưởng được tin là đúng nhưng chưa xác nhận, hoặc đúng hiện tại nhưng có thể không đúng trong tương lai.",
+      "cmd": "Bài 1: A",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "behavioural business rule",
+      "def": "Rule đặt nghĩa vụ hoặc cấm đoán lên hành vi, thực hành, thủ tục; định hướng hoạt động hằng ngày. Còn gọi operative rule.",
+      "cmd": "Bài 2: B (behavioural rule → business analysis plan)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "benchmarking",
+      "def": "So sánh chi phí, thời gian, chất lượng hoặc metric khác của quyết định, process, dịch vụ, hệ thống với đối thủ dẫn đầu để tìm cơ hội cải tiến.",
+      "cmd": "Bài 2: B (behavioural rule → business analysis plan)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "body of knowledge",
+      "def": "Tập hợp tri thức và thực hành được chấp nhận rộng rãi về một chủ đề.",
+      "cmd": "Bài 2: B (behavioural rule → business analysis plan)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "brainstorming",
+      "def": "Hoạt động nhóm tạo nhiều phương án đa dạng bằng cách đưa ý tưởng nhanh, không phán xét.",
+      "cmd": "Bài 2: B (behavioural rule → business analysis plan)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "business (2 nghĩa)",
+      "def": "Trong BA: xem enterprise. Trong thế giới kinh doanh: hệ thống kinh tế nơi hoạt động thương mại, công nghiệp, chuyên môn được thực hiện vì lợi nhuận.",
+      "cmd": "Bài 2: B (behavioural rule → business analysis plan)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "business analysis",
+      "def": "Thực hành tạo điều kiện cho thay đổi trong enterprise bằng cách xác định need và đề xuất solution mang lại value cho stakeholder.",
+      "cmd": "Bài 2: B (behavioural rule → business analysis plan)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "business analysis information",
+      "def": "Mọi loại thông tin, ở mọi mức chi tiết, là input hoặc output của công việc BA.",
+      "cmd": "Bài 2: B (behavioural rule → business analysis plan)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "business analysis package",
+      "def": "Tài liệu, bài trình bày hoặc tập hợp văn bản, ma trận, sơ đồ, model thể hiện thông tin BA.",
+      "cmd": "Bài 2: B (behavioural rule → business analysis plan)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "business analyst",
+      "def": "Bất kỳ ai thực hiện business analysis, bất kể chức danh hay vai trò.",
+      "cmd": "Bài 2: B (behavioural rule → business analysis plan)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "business analysis approach",
+      "def": "Tập process, rule, guideline, heuristic, hoạt động dùng để làm BA trong một bối cảnh cụ thể.",
+      "cmd": "Bài 2: B (behavioural rule → business analysis plan)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "business analysis communication plan",
+      "def": "Mô tả loại truyền thông BA sẽ làm, người nhận, hình thức và tần suất.",
+      "cmd": "Bài 2: B (behavioural rule → business analysis plan)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "business analysis effort",
+      "def": "Phạm vi hoạt động BA tham gia trong vòng đời của một initiative.",
+      "cmd": "Bài 2: B (behavioural rule → business analysis plan)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "business analysis plan",
+      "def": "Mô tả hoạt động BA dự kiến thực hiện cho một initiative cụ thể. Xem requirements management plan.",
+      "cmd": "Bài 2: B (behavioural rule → business analysis plan)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "business architecture",
+      "def": "Thiết kế, cấu trúc, hành vi của current và future state của enterprise, tạo hiểu biết chung để căn chỉnh objective chiến lược với nhu cầu chiến thuật.",
+      "cmd": "Bài 3: B (business architecture → business rule)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "business case",
+      "def": "Lập luận biện minh cho một hướng hành động dựa trên lợi ích của solution so với chi phí, công sức và các cân nhắc khác.",
+      "cmd": "Bài 3: B (business architecture → business rule)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "business decision",
+      "def": "Quyết định dựa trên chiến lược, phán đoán điều hành, đồng thuận, business rule; thường đưa ra khi có event hoặc tại điểm định sẵn trong process.",
+      "cmd": "Bài 3: B (business architecture → business rule)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "business goal",
+      "def": "Trạng thái tổ chức muốn thiết lập và duy trì, thường diễn đạt định tính hơn định lượng.",
+      "cmd": "Bài 3: B (business architecture → business rule)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "business need",
+      "def": "Vấn đề hoặc cơ hội có tầm quan trọng chiến lược hay chiến thuật cần giải quyết.",
+      "cmd": "Bài 3: B (business architecture → business rule)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "business objective",
+      "def": "Kết quả khách quan, đo được, cho thấy business goal đã đạt.",
+      "cmd": "Bài 3: B (business architecture → business rule)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "business policy",
+      "def": "Chỉ thị KHÔNG thực thi trực tiếp được (non-practicable), kiểm soát và ảnh hưởng hành động của enterprise.",
+      "cmd": "Bài 3: B (business architecture → business rule)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "business problem",
+      "def": "Vấn đề có tầm quan trọng chiến lược hay chiến thuật ngăn enterprise đạt goal.",
+      "cmd": "Bài 3: B (business architecture → business rule)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "business process",
+      "def": "Tập hoạt động end-to-end phản hồi một event, biến đổi thông tin, vật liệu, nguồn lực thành output mang giá trị trực tiếp cho khách hàng của process.",
+      "cmd": "Bài 3: B (business architecture → business rule)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "business process management (BPM)",
+      "def": "Discipline quản lý xác định process thủ công và tự động được tạo, sửa, hủy, quản trị thế nào.",
+      "cmd": "Bài 3: B (business architecture → business rule)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "business process re-engineering",
+      "def": "Suy nghĩ lại và thiết kế lại process để cải thiện các thước đo hiệu suất.",
+      "cmd": "Bài 3: B (business architecture → business rule)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "business requirement",
+      "def": "Thể hiện goal, objective, outcome mô tả VÌ SAO thay đổi được khởi xướng và thành công được đánh giá thế nào.",
+      "cmd": "Bài 3: B (business architecture → business rule)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "business rule",
+      "def": "Chỉ thị cụ thể, thực thi được, kiểm thử được, nằm trong quyền kiểm soát của business, làm tiêu chí định hướng hành vi, phán đoán, quyết định.",
+      "cmd": "Bài 3: B (business architecture → business rule)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "capability",
+      "def": "Tập hoạt động enterprise thực hiện, tri thức nó có, sản phẩm dịch vụ cung cấp, chức năng hỗ trợ và cách nó ra quyết định.",
+      "cmd": "Bài 4: C",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "change",
+      "def": "Hành động chuyển đổi để đáp ứng một need.",
+      "cmd": "Bài 4: C",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "change agent",
+      "def": "Người làm chất xúc tác cho thay đổi.",
+      "cmd": "Bài 4: C",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "change control",
+      "def": "Kiểm soát thay đổi requirement và design để tác động được hiểu và đồng ý TRƯỚC khi thay đổi.",
+      "cmd": "Bài 4: C",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "change management",
+      "def": "Hoạt động, công cụ, kỹ thuật có kế hoạch xử lý khía cạnh con người của thay đổi, chủ yếu cho người bị ảnh hưởng nhiều nhất.",
+      "cmd": "Bài 4: C",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "change strategy",
+      "def": "Kế hoạch đi từ current state tới future state để đạt business objective.",
+      "cmd": "Bài 4: C",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "change team",
+      "def": "Nhóm liên chức năng được giao triển khai thay đổi: PO, BA, developer, PM, implementation SME...",
+      "cmd": "Bài 4: C",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "checklist (business analysis)",
+      "def": "Bộ yếu tố chất lượng chuẩn mà reviewer dùng để verify requirement.",
+      "cmd": "Bài 4: C",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "collaboration",
+      "def": "Hai hay nhiều người cùng làm việc hướng tới mục tiêu chung.",
+      "cmd": "Bài 4: C",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "commercial off-the-shelf (COTS)",
+      "def": "Solution đóng gói sẵn trên thị trường, đáp ứng phần lớn need chung của nhiều người mua; có thể cần cấu hình.",
+      "cmd": "Bài 4: C",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "competitive analysis",
+      "def": "Đánh giá có cấu trúc đặc điểm ngành để dự báo khả năng sinh lời dài hạn và thực hành của đối thủ chính.",
+      "cmd": "Bài 4: C",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "component",
+      "def": "Phần tử định danh duy nhất của một tổng thể lớn hơn, thực hiện chức năng rõ ràng.",
+      "cmd": "Bài 4: C",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "concept model",
+      "def": "Model phát triển ý nghĩa khái niệm cốt lõi của domain, cấu trúc chung và từ vựng để giao tiếp nhất quán.",
+      "cmd": "Bài 4: C",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "constraint (business analysis)",
+      "def": "Yếu tố ảnh hưởng KHÔNG thể thay đổi, giới hạn solution hoặc solution option.",
+      "cmd": "Bài 4: C",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "context",
+      "def": "Hoàn cảnh ảnh hưởng, bị ảnh hưởng bởi và giúp hiểu thay đổi.",
+      "cmd": "Bài 4: C",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "core concept (business analysis)",
+      "def": "Một trong 6 ý tưởng nền tảng của BA: Change, Need, Solution, Context, Stakeholder, Value.",
+      "cmd": "Bài 4: C",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "cost-benefit analysis",
+      "def": "So sánh, định lượng chi phí tài chính và phi tài chính của thay đổi với lợi ích thu được.",
+      "cmd": "Bài 4: C",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "CRUD matrix",
+      "def": "Ma trận 2 chiều cho thấy role (hoặc process) nào có quyền create, read, update, delete trên thực thể thông tin nào.",
+      "cmd": "Bài 4: C",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "customer",
+      "def": "Stakeholder dùng hoặc có thể dùng sản phẩm, dịch vụ của enterprise; có thể có quyền theo hợp đồng hoặc đạo đức.",
+      "cmd": "Bài 4: C",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "decision analysis",
+      "def": "Cách ra quyết định xem xét, mô hình hóa hệ quả của các quyết định khác nhau để chọn tối ưu trong điều kiện bất định.",
+      "cmd": "Bài 5: D, E",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "decomposition",
+      "def": "Kỹ thuật chia vấn đề thành các phần cấu thành để dễ phân tích, hiểu từng phần.",
+      "cmd": "Bài 5: D, E",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "defect",
+      "def": "Khiếm khuyết làm giảm chất lượng sản phẩm, dịch vụ hoặc lệch khỏi thuộc tính, trạng thái, chức năng mong muốn.",
+      "cmd": "Bài 5: D, E",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "definitional business rule",
+      "def": "Rule chỉ ra điều gì đó tất yếu đúng (hoặc sai); dùng làm tiêu chí định nghĩa khái niệm, tri thức, thông tin. Còn gọi structural rule.",
+      "cmd": "Bài 5: D, E",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "deliverable",
+      "def": "Sản phẩm công việc hoặc dịch vụ duy nhất, kiểm chứng được mà một bên đã đồng ý bàn giao.",
+      "cmd": "Bài 5: D, E",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "design",
+      "def": "Biểu diễn hữu dụng của một solution.",
+      "cmd": "Bài 5: D, E",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "document analysis (business analysis)",
+      "def": "Xem xét tài liệu của hệ thống hiện có để elicit requirement.",
+      "cmd": "Bài 5: D, E",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "domain",
+      "def": "Lĩnh vực tri thức xác định tập requirement, thuật ngữ, chức năng chung cho chương trình hay initiative.",
+      "cmd": "Bài 5: D, E",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "domain subject matter expert",
+      "def": "Stakeholder có kiến thức sâu về chủ đề liên quan tới business need hoặc solution scope.",
+      "cmd": "Bài 5: D, E",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "dynamic systems development method (DSDM)",
+      "def": "Framework bàn giao cố định cost, quality, time từ đầu; dự phòng xử lý bằng cách thay đổi feature bàn giao.",
+      "cmd": "Bài 5: D, E",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "elicitation",
+      "def": "Rút ra, khai thác thông tin từ stakeholder hoặc nguồn khác một cách lặp lại.",
+      "cmd": "Bài 5: D, E",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "end user",
+      "def": "Stakeholder tương tác trực tiếp với solution.",
+      "cmd": "Bài 5: D, E",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "enterprise",
+      "def": "Hệ thống gồm một hay nhiều tổ chức và solution chúng dùng để theo đuổi tập mục tiêu chung.",
+      "cmd": "Bài 5: D, E",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "enterprise architecture",
+      "def": "Mô tả business process, IT, con người, vận hành, thông tin, dự án của enterprise và quan hệ giữa chúng.",
+      "cmd": "Bài 5: D, E",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "enterprise readiness assessment",
+      "def": "Đánh giá enterprise đã sẵn sàng chấp nhận thay đổi gắn với solution và dùng nó hiệu quả chưa.",
+      "cmd": "Bài 5: D, E",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "entity-relationship diagram",
+      "def": "Biểu diễn đồ họa các thực thể của domain và quan hệ giữa chúng.",
+      "cmd": "Bài 5: D, E",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "estimate",
+      "def": "Đánh giá định lượng về kết quả, nguồn lực, lịch, có tính hệ thống tới bất định và điều chưa biết.",
+      "cmd": "Bài 5: D, E",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "evaluation",
+      "def": "Đánh giá hệ thống, khách quan một solution theo thời gian để xem hiệu quả đạt objective và tìm cách cải thiện.",
+      "cmd": "Bài 5: D, E",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "event (business analysis)",
+      "def": "Sự kiện mà đơn vị tổ chức, hệ thống hoặc process phải phản hồi.",
+      "cmd": "Bài 5: D, E",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "evolutionary prototype",
+      "def": "Prototype được liên tục sửa đổi, cập nhật theo phản hồi của stakeholder.",
+      "cmd": "Bài 5: D, E",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "experiment",
+      "def": "Elicitation có kiểm soát để khám phá, kiểm chứng giả thuyết hoặc chứng minh điều đã biết.",
+      "cmd": "Bài 5: D, E",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "external interface",
+      "def": "Tương tác nằm ngoài solution đề xuất: hệ thống phần cứng, phần mềm khác hoặc con người.",
+      "cmd": "Bài 5: D, E",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "facilitation",
+      "def": "Nghệ thuật dẫn dắt, khuyến khích mọi người hướng tới objective đã thống nhất, tăng tham gia, cộng tác, năng suất và hiệp lực.",
+      "cmd": "Bài 6: F, G, H, I",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "feasibility study",
+      "def": "Đánh giá các phương án có khả thi về kỹ thuật, tổ chức, kinh tế trong ràng buộc của enterprise và có mang lại lợi ích mong muốn không.",
+      "cmd": "Bài 6: F, G, H, I",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "feature",
+      "def": "Đặc tính nổi bật của solution, hiện thực một tập requirement gắn kết, mang lại giá trị cho nhóm stakeholder.",
+      "cmd": "Bài 6: F, G, H, I",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "fishbone diagram",
+      "def": "Sơ đồ dùng trong root cause analysis để tìm nguyên nhân gốc của vấn đề và quan hệ giữa chúng. Còn gọi Ishikawa, cause-and-effect diagram.",
+      "cmd": "Bài 6: F, G, H, I",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "focus group",
+      "def": "Nhóm được lập để elicit ý tưởng, thái độ về sản phẩm, dịch vụ, cơ hội trong môi trường tương tác, có moderator dẫn dắt.",
+      "cmd": "Bài 6: F, G, H, I",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "force field analysis",
+      "def": "Phương pháp đồ họa thể hiện lực ủng hộ và lực phản đối thay đổi ở hai phía, rồi ước lượng độ mạnh mỗi bên.",
+      "cmd": "Bài 6: F, G, H, I",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "functional requirement",
+      "def": "Capability solution phải có xét theo hành vi và thông tin solution quản lý.",
+      "cmd": "Bài 6: F, G, H, I",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "gap analysis",
+      "def": "So sánh current state và future state mong muốn để tìm khác biệt cần xử lý.",
+      "cmd": "Bài 6: F, G, H, I",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "governance process (change)",
+      "def": "Process để người ra quyết định dùng thông tin liên quan quyết định về thay đổi hoặc solution, gồm cách phê duyệt, ưu tiên.",
+      "cmd": "Bài 6: F, G, H, I",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "guideline (business analysis)",
+      "def": "Hướng dẫn hoặc mô tả vì sao, làm thế nào thực hiện một task.",
+      "cmd": "Bài 6: F, G, H, I",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "horizontal prototype",
+      "def": "Prototype khám phá requirement và design ở MỘT tầng của solution, vd giao diện khách hàng hoặc giao diện với tổ chức khác.",
+      "cmd": "Bài 6: F, G, H, I",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "impact analysis",
+      "def": "Đánh giá tác động của thay đổi đề xuất lên stakeholder, dự án hoặc hệ thống.",
+      "cmd": "Bài 6: F, G, H, I",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "implementation subject matter expert",
+      "def": "Stakeholder có kiến thức chuyên môn về triển khai một hay nhiều solution component.",
+      "cmd": "Bài 6: F, G, H, I",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "indicator",
+      "def": "Phép đo số cụ thể cho thấy tiến độ đạt impact, output, activity hoặc input. Xem metric.",
+      "cmd": "Bài 6: F, G, H, I",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "initiative",
+      "def": "Dự án, chương trình hoặc hành động cụ thể để giải quyết vấn đề kinh doanh hoặc đạt objective thay đổi.",
+      "cmd": "Bài 6: F, G, H, I",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "input (business analysis)",
+      "def": "Thông tin được dùng hoặc biến đổi để tạo output; là thông tin cần để task bắt đầu.",
+      "cmd": "Bài 6: F, G, H, I",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "inspection",
+      "def": "Review chính thức sản phẩm công việc bởi người đủ năng lực, theo process và tiêu chí định sẵn để tìm và loại bỏ lỗi.",
+      "cmd": "Bài 6: F, G, H, I",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "interface",
+      "def": "Ranh giới chung giữa hai người và/hoặc hệ thống, qua đó thông tin được trao đổi.",
+      "cmd": "Bài 6: F, G, H, I",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "interoperability",
+      "def": "Khả năng các hệ thống giao tiếp bằng cách trao đổi dữ liệu hoặc dịch vụ.",
+      "cmd": "Bài 6: F, G, H, I",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "interview",
+      "def": "Elicit thông tin từ một người hoặc nhóm trong bối cảnh chính thức hoặc không, bằng câu hỏi liên quan và ghi lại câu trả lời.",
+      "cmd": "Bài 6: F, G, H, I",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "iteration (business analysis)",
+      "def": "Một lần duy nhất trong chuỗi chu kỳ phân tích, phát triển, kiểm thử hoặc thực thi lặp lại.",
+      "cmd": "Bài 6: F, G, H, I",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "knowledge area (business analysis)",
+      "def": "Lĩnh vực chuyên môn gồm nhiều task BA cụ thể.",
+      "cmd": "Bài 7: K, L, M, N, O",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "lessons learned process",
+      "def": "Kỹ thuật cải tiến process: họp để xem điều gì hiệu quả, không hiệu quả, học được gì và điều chỉnh trước khi tiếp tục. Còn gọi retrospective.",
+      "cmd": "Bài 7: K, L, M, N, O",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "life cycle",
+      "def": "Chuỗi thay đổi một đối tượng trải qua từ khởi đầu tới khi loại bỏ.",
+      "cmd": "Bài 7: K, L, M, N, O",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "matrix",
+      "def": "Dạng mô hình văn bản biểu diễn thông tin có thể phân loại, tham chiếu chéo dưới dạng bảng.",
+      "cmd": "Bài 7: K, L, M, N, O",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "metadata",
+      "def": "Mô tả dữ liệu để hiểu cách dùng nó: cấu trúc, đặc tả, hoặc mô tả một instance cụ thể.",
+      "cmd": "Bài 7: K, L, M, N, O",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "methodology",
+      "def": "Tập phương pháp, kỹ thuật, thủ tục, khái niệm làm việc và rule dùng để giải quyết vấn đề.",
+      "cmd": "Bài 7: K, L, M, N, O",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "metric",
+      "def": "Mức định lượng của một indicator đo tại một thời điểm xác định.",
+      "cmd": "Bài 7: K, L, M, N, O",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "mission statement",
+      "def": "Tuyên bố chính thức về giá trị và mục tiêu, thể hiện mục đích cốt lõi của enterprise.",
+      "cmd": "Bài 7: K, L, M, N, O",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "model",
+      "def": "Biểu diễn đơn giản hóa thực tế, truyền đạt thông tin cho đối tượng cụ thể để hỗ trợ phân tích, giao tiếp, hiểu biết.",
+      "cmd": "Bài 7: K, L, M, N, O",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "monitoring",
+      "def": "Thu thập dữ liệu liên tục từ solution để xem triển khai tốt tới đâu so với kỳ vọng.",
+      "cmd": "Bài 7: K, L, M, N, O",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "need",
+      "def": "Vấn đề hoặc cơ hội cần giải quyết.",
+      "cmd": "Bài 7: K, L, M, N, O",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "non-functional requirement",
+      "def": "Loại requirement mô tả thuộc tính hiệu năng, chất lượng solution phải đạt; thường đo được và là ràng buộc lên thiết kế tổng thể.",
+      "cmd": "Bài 7: K, L, M, N, O",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "observation (business analysis)",
+      "def": "Nghiên cứu, phân tích stakeholder trong môi trường làm việc để elicit requirement.",
+      "cmd": "Bài 7: K, L, M, N, O",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "online analytical processing (OLAP)",
+      "def": "Cách tiếp cận BI cho phép người dùng phân tích lượng lớn dữ liệu từ nhiều góc nhìn.",
+      "cmd": "Bài 7: K, L, M, N, O",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "operational support",
+      "def": "Stakeholder chịu trách nhiệm quản lý, bảo trì hằng ngày hệ thống hoặc sản phẩm.",
+      "cmd": "Bài 7: K, L, M, N, O",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "organization",
+      "def": "Nhóm người tự chủ dưới quản lý của một cá nhân hoặc hội đồng, hướng tới mục tiêu chung.",
+      "cmd": "Bài 7: K, L, M, N, O",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "organizational capability",
+      "def": "Chức năng bên trong enterprise, gồm process, công nghệ, thông tin, dùng để đạt mục tiêu.",
+      "cmd": "Bài 7: K, L, M, N, O",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "organization modelling",
+      "def": "Kỹ thuật mô tả vai trò, trách nhiệm, cấu trúc báo cáo trong enterprise.",
+      "cmd": "Bài 7: K, L, M, N, O",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "organizational unit",
+      "def": "Bất kỳ nhóm người được công nhận trong tổ chức hoặc enterprise.",
+      "cmd": "Bài 7: K, L, M, N, O",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "peer review",
+      "def": "Review chính thức hoặc không chính thức sản phẩm công việc để tìm lỗi hoặc cơ hội cải thiện. Xem inspection.",
+      "cmd": "Bài 8: P",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "plan",
+      "def": "Kế hoạch chi tiết gồm sự kiện, dependency, trình tự, lịch, kết quả, nguồn lực và cách stakeholder tham gia.",
+      "cmd": "Bài 8: P",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "predictive approach",
+      "def": "Lập kế hoạch và baseline sớm trong vòng đời initiative để tối đa kiểm soát, tối thiểu rủi ro.",
+      "cmd": "Bài 8: P",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "prioritization",
+      "def": "Xác định tầm quan trọng tương đối của các mục để quyết định thứ tự xử lý.",
+      "cmd": "Bài 8: P",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "process",
+      "def": "Tập hoạt động nhằm đạt objective cụ thể bằng cách biến input xác định thành output xác định.",
+      "cmd": "Bài 8: P",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "process model",
+      "def": "Tập sơ đồ và thông tin hỗ trợ về process và yếu tố ảnh hưởng; một số dùng để mô phỏng hiệu suất.",
+      "cmd": "Bài 8: P",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "product (business analysis)",
+      "def": "Solution hoặc component của solution là kết quả của một initiative.",
+      "cmd": "Bài 8: P",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "product backlog",
+      "def": "Tập user story, requirement, feature ứng viên để triển khai, đã được ưu tiên và ước lượng.",
+      "cmd": "Bài 8: P",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "product vision statement",
+      "def": "Tuyên bố ngắn mô tả mục tiêu của solution và cách nó hỗ trợ chiến lược tổ chức.",
+      "cmd": "Bài 8: P",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "project",
+      "def": "Nỗ lực tạm thời để tạo sản phẩm, dịch vụ hoặc kết quả duy nhất.",
+      "cmd": "Bài 8: P",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "project manager",
+      "def": "Stakeholder quản lý công việc bàn giao solution, cân bằng ràng buộc dự án: scope, ngân sách, lịch, nguồn lực, chất lượng, rủi ro.",
+      "cmd": "Bài 8: P",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "project scope",
+      "def": "Công việc phải làm để bàn giao sản phẩm, dịch vụ, kết quả với feature và chức năng xác định.",
+      "cmd": "Bài 8: P",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "proof of concept",
+      "def": "Model tạo ra để kiểm chứng design của solution, không mô hình hóa hình thức, vật liệu hay workflow cuối cùng.",
+      "cmd": "Bài 8: P",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "prototype",
+      "def": "Bản xấp xỉ một phần hoặc mô phỏng solution, nhằm elicit hoặc verify requirement với stakeholder.",
+      "cmd": "Bài 8: P",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "quality",
+      "def": "Mức độ một tập đặc tính vốn có đáp ứng need.",
+      "cmd": "Bài 9: Q, R (quality → requirements defect)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "quality assurance",
+      "def": "Tập hoạt động đảm bảo một process sẽ tạo ra sản phẩm đạt mức chất lượng phù hợp.",
+      "cmd": "Bài 9: Q, R (quality → requirements defect)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "quality attributes",
+      "def": "Tập thước đo để đánh giá chất lượng tổng thể của hệ thống. Xem non-functional requirements.",
+      "cmd": "Bài 9: Q, R (quality → requirements defect)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "questionnaire",
+      "def": "Tập câu hỏi xác định sẵn, có lựa chọn trả lời, để thu thập thông tin từ người trả lời.",
+      "cmd": "Bài 9: Q, R (quality → requirements defect)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "regulator",
+      "def": "Stakeholder bên ngoài tổ chức, chịu trách nhiệm định nghĩa và thực thi tiêu chuẩn.",
+      "cmd": "Bài 9: Q, R (quality → requirements defect)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "repository",
+      "def": "Nơi thực hoặc ảo lưu trữ toàn bộ thông tin về một chủ đề và có thể truy xuất.",
+      "cmd": "Bài 9: Q, R (quality → requirements defect)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "request for information (RFI)",
+      "def": "Phương pháp elicitation chính thức thu thập thông tin về năng lực vendor hoặc thông tin liên quan tới đợt mua sắm sắp tới.",
+      "cmd": "Bài 9: Q, R (quality → requirements defect)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "request for proposal (RFP)",
+      "def": "Tài liệu requirement khi tổ chức cần đề xuất chính thức từ vendor; thường theo process riêng, sealed bid, đánh giá theo phương pháp chính thức.",
+      "cmd": "Bài 9: Q, R (quality → requirements defect)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "request for quote (RFQ)",
+      "def": "Phương pháp mua sắm yêu cầu vendor báo giá và phương án solution.",
+      "cmd": "Bài 9: Q, R (quality → requirements defect)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "request for tender (RFT)",
+      "def": "Lời mời mở để vendor nộp đề xuất về hàng hóa hoặc dịch vụ.",
+      "cmd": "Bài 9: Q, R (quality → requirements defect)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "requirement",
+      "def": "Biểu diễn hữu dụng của một need.",
+      "cmd": "Bài 9: Q, R (quality → requirements defect)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "requirements attribute",
+      "def": "Đặc tính, thuộc tính của requirement dùng hỗ trợ quản lý requirement.",
+      "cmd": "Bài 9: Q, R (quality → requirements defect)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "requirements allocation",
+      "def": "Quá trình giao requirement cho solution component cụ thể để hiện thực.",
+      "cmd": "Bài 9: Q, R (quality → requirements defect)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "requirements architecture",
+      "def": "Các requirement của initiative và quan hệ qua lại giữa chúng.",
+      "cmd": "Bài 9: Q, R (quality → requirements defect)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "requirements artifact",
+      "def": "Artifact BA chứa thông tin requirement, như sơ đồ, ma trận, tài liệu, model.",
+      "cmd": "Bài 9: Q, R (quality → requirements defect)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "requirements defect",
+      "def": "Vấn đề, lỗi trong requirement: do chất lượng kém (xem verification) hoặc không mô tả need mang lại giá trị (xem validation).",
+      "cmd": "Bài 9: Q, R (quality → requirements defect)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "requirements life cycle",
+      "def": "Các giai đoạn requirement trải qua từ khởi đầu tới khi loại bỏ.",
+      "cmd": "Bài 10: R (requirements life cycle → root cause analysis)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "requirements management",
+      "def": "Lập kế hoạch, thực thi, giám sát, kiểm soát công việc liên quan elicitation và collaboration, RADD và RLCM.",
+      "cmd": "Bài 10: R (requirements life cycle → root cause analysis)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "requirements management plan",
+      "def": "Tập con của BA plan cho một initiative, mô tả công cụ, hoạt động, vai trò để quản lý requirement.",
+      "cmd": "Bài 10: R (requirements life cycle → root cause analysis)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "requirements management tool",
+      "def": "Phần mềm chuyên dụng hỗ trợ elicitation, mô hình hóa, traceability, versioning, baselining, thuộc tính, sinh tài liệu, change control.",
+      "cmd": "Bài 10: R (requirements life cycle → root cause analysis)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "requirements model",
+      "def": "Biểu diễn trừu tượng (thường bằng hình) một khía cạnh của current hoặc future state.",
+      "cmd": "Bài 10: R (requirements life cycle → root cause analysis)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "requirements package",
+      "def": "Dạng BA package chuyên về requirement; có thể là baseline của một tập requirement.",
+      "cmd": "Bài 10: R (requirements life cycle → root cause analysis)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "requirements traceability",
+      "def": "Khả năng truy vết quan hệ giữa requirement và design từ need ban đầu tới solution đã triển khai; hỗ trợ change control.",
+      "cmd": "Bài 10: R (requirements life cycle → root cause analysis)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "requirements validation",
+      "def": "Đánh giá requirement hỗ trợ mang lại lợi ích kỳ vọng và nằm trong solution scope.",
+      "cmd": "Bài 10: R (requirements life cycle → root cause analysis)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "requirements verification",
+      "def": "Đánh giá requirement được định nghĩa đúng, đạt chất lượng chấp nhận được, đủ để team phát triển dùng.",
+      "cmd": "Bài 10: R (requirements life cycle → root cause analysis)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "requirements workshop",
+      "def": "Cuộc họp có cấu trúc, nhóm stakeholder chọn lọc cộng tác định nghĩa, tinh chỉnh requirement dưới facilitator trung lập.",
+      "cmd": "Bài 10: R (requirements life cycle → root cause analysis)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "residual risk",
+      "def": "Rủi ro còn lại sau khi đã hành động hoặc lập kế hoạch xử lý rủi ro ban đầu.",
+      "cmd": "Bài 10: R (requirements life cycle → root cause analysis)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "return on investment (ROI)",
+      "def": "Thước đo khả năng sinh lời của một dự án hoặc khoản đầu tư.",
+      "cmd": "Bài 10: R (requirements life cycle → root cause analysis)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "RACI matrix",
+      "def": "Xác định trách nhiệm theo vai trò: Responsible (làm), Accountable (phê duyệt), Consulted (góp ý), Informed (được thông báo sau khi xong).",
+      "cmd": "Bài 10: R (requirements life cycle → root cause analysis)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "risk (business analysis)",
+      "def": "Tác động của bất định lên giá trị của thay đổi, solution hoặc enterprise.",
+      "cmd": "Bài 10: R (requirements life cycle → root cause analysis)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "risk assessment",
+      "def": "Xác định, phân tích và đánh giá rủi ro.",
+      "cmd": "Bài 10: R (requirements life cycle → root cause analysis)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "root cause",
+      "def": "Nguyên nhân của vấn đề không còn nguyên nhân sâu hơn; thường là một trong nhiều nguyên nhân có thể.",
+      "cmd": "Bài 10: R (requirements life cycle → root cause analysis)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "root cause analysis",
+      "def": "Xem xét có cấu trúc vấn đề đã xác định để hiểu nguyên nhân gốc.",
+      "cmd": "Bài 10: R (requirements life cycle → root cause analysis)",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "scope",
+      "def": "Ranh giới của sự kiểm soát, thay đổi, solution hoặc need.",
+      "cmd": "Bài 11: S",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "scope model",
+      "def": "Model xác định ranh giới của business domain hoặc solution.",
+      "cmd": "Bài 11: S",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "secondary actor",
+      "def": "Actor bên ngoài hệ thống đang thiết kế, hỗ trợ thực thi một use case.",
+      "cmd": "Bài 11: S",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "sequence diagram",
+      "def": "Sơ đồ thể hiện các đối tượng tham gia tương tác và message trao đổi giữa chúng.",
+      "cmd": "Bài 11: S",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "service (business analysis)",
+      "def": "Thực hiện nhiệm vụ, công việc cho stakeholder, nhìn từ góc độ stakeholder.",
+      "cmd": "Bài 11: S",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "solution",
+      "def": "Một cách cụ thể đáp ứng một hay nhiều need trong một context.",
+      "cmd": "Bài 11: S",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "solution component",
+      "def": "Phần con của solution: con người, hạ tầng, phần cứng, phần mềm, thiết bị, cơ sở vật chất, process asset hoặc kết hợp.",
+      "cmd": "Bài 11: S",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "solution option",
+      "def": "Một cách có thể để đáp ứng một hay nhiều need trong một context.",
+      "cmd": "Bài 11: S",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "solution requirement",
+      "def": "Capability hoặc chất lượng của solution đáp ứng stakeholder requirement; chia thành functional và non-functional.",
+      "cmd": "Bài 11: S",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "solution scope",
+      "def": "Tập capability solution phải mang lại để đáp ứng business need.",
+      "cmd": "Bài 11: S",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "sponsor",
+      "def": "Stakeholder khởi xướng việc xác định need và phát triển solution; ủy quyền công việc, kiểm soát ngân sách và scope.",
+      "cmd": "Bài 11: S",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "stakeholder",
+      "def": "Nhóm hoặc cá nhân có quan hệ với change, need hoặc solution.",
+      "cmd": "Bài 11: S",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "stakeholder analysis",
+      "def": "Xác định, phân tích stakeholder có thể bị ảnh hưởng, đánh giá tác động, mức tham gia và need của họ.",
+      "cmd": "Bài 11: S",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "stakeholder list",
+      "def": "Danh mục stakeholder bị ảnh hưởng kèm mô tả đặc điểm liên quan tới sự tham gia.",
+      "cmd": "Bài 11: S",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "stakeholder proxy",
+      "def": "Vai trò BA đảm nhận khi đại diện need của một stakeholder hoặc nhóm stakeholder.",
+      "cmd": "Bài 11: S",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "stakeholder requirement",
+      "def": "Need của một stakeholder hoặc nhóm cần đáp ứng để đạt business requirement; là cầu nối tới solution requirement.",
+      "cmd": "Bài 11: S",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "state diagram",
+      "def": "Model thể hiện vòng đời của một data entity hoặc class.",
+      "cmd": "Bài 11: S",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "stated requirement",
+      "def": "Requirement do stakeholder nêu, chưa được phân tích, verify, validate; thường phản ánh mong muốn hơn need thực.",
+      "cmd": "Bài 11: S",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "statement of work (SOW)",
+      "def": "Mô tả bằng văn bản các dịch vụ, task cần thực hiện.",
+      "cmd": "Bài 11: S",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "strategy",
+      "def": "Mô tả cách tiếp cận đã chọn để dùng capability của enterprise đạt goal, objective.",
+      "cmd": "Bài 11: S",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "SWOT analysis",
+      "def": "Model phân tích Strengths, Weaknesses, Opportunities, Threats để hiểu yếu tố ảnh hưởng tới initiative.",
+      "cmd": "Bài 11: S",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "supplier",
+      "def": "Stakeholder ngoài ranh giới tổ chức, cung cấp sản phẩm, dịch vụ; có thể có quyền, nghĩa vụ hợp đồng hoặc đạo đức.",
+      "cmd": "Bài 11: S",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "SIPOC",
+      "def": "Suppliers, Inputs, Process, Outputs, Customers: mô tả các yếu tố cấp cao của process; dùng cùng process mapping, công cụ in/out of scope.",
+      "cmd": "Bài 11: S",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "survey",
+      "def": "Thu thập, đo lường ý kiến hoặc trải nghiệm của một nhóm qua chuỗi câu hỏi.",
+      "cmd": "Bài 11: S",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "swimlane",
+      "def": "Phần ngang hoặc dọc của process diagram cho thấy hoạt động do actor, role nào thực hiện.",
+      "cmd": "Bài 11: S",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "system",
+      "def": "Tập thành phần phụ thuộc lẫn nhau, tương tác để tạo ra kết quả mong muốn.",
+      "cmd": "Bài 11: S",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "task (business analysis)",
+      "def": "Phần việc riêng biệt, có thể thực hiện chính thức hoặc không, trong business analysis.",
+      "cmd": "Bài 12: T, U",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "technique",
+      "def": "Cách thức, phương pháp, phong cách để thực hiện task BA hoặc định hình output của nó.",
+      "cmd": "Bài 12: T, U",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "temporal event",
+      "def": "Event dựa trên thời gian, kích hoạt process, đánh giá business rule hoặc phản hồi khác.",
+      "cmd": "Bài 12: T, U",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "tester",
+      "def": "Người xác định cách verify solution đáp ứng requirement do BA định nghĩa và thực hiện việc verify.",
+      "cmd": "Bài 12: T, U",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "throw-away prototype",
+      "def": "Prototype làm nhanh bằng công cụ đơn giản (đôi khi giấy bút) để làm rõ requirement, design; bị bỏ khi hệ thống cuối hoàn thành.",
+      "cmd": "Bài 12: T, U",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "time-box",
+      "def": "Khoảng thời gian thống nhất để thực hiện hoạt động hoặc tạo deliverable.",
+      "cmd": "Bài 12: T, U",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "transition requirement",
+      "def": "Capability và điều kiện solution cần để chuyển từ current sang future state; mang tính TẠM THỜI, không cần khi thay đổi hoàn tất.",
+      "cmd": "Bài 12: T, U",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "unified modelling language (UML)",
+      "def": "Ký pháp của OMG mô tả cấu trúc, hành vi, kiến trúc phần mềm; cũng dùng cho process và dữ liệu. BA hay dùng: use case, activity, state machine, class diagram.",
+      "cmd": "Bài 12: T, U",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "use case",
+      "def": "Mô tả tương tác quan sát được giữa actor và solution khi actor dùng hệ thống để đạt một mục tiêu.",
+      "cmd": "Bài 12: T, U",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "use case diagram",
+      "def": "Sơ đồ UML thể hiện mọi actor và use case liên quan tới hệ thống, sản phẩm.",
+      "cmd": "Bài 12: T, U",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "user acceptance test (UAT)",
+      "def": "Đánh giá solution đã bàn giao có đáp ứng need của nhóm người dùng không, so với acceptance criteria.",
+      "cmd": "Bài 12: T, U",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "user story",
+      "def": "Câu ngắn gọn về chức năng hoặc chất lượng cần để mang giá trị cho một stakeholder cụ thể.",
+      "cmd": "Bài 12: T, U",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "validation (business analysis)",
+      "def": "Process kiểm tra deliverable phù hợp với mục đích sử dụng dự kiến. Xem requirements validation.",
+      "cmd": "Bài 13: V, W",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "validated requirement",
+      "def": "Requirement đã review và xác định hỗ trợ mang lại lợi ích kỳ vọng, nằm trong solution scope.",
+      "cmd": "Bài 13: V, W",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "value (business analysis)",
+      "def": "Giá trị, tầm quan trọng hoặc sự hữu ích của một thứ đối với stakeholder trong một context.",
+      "cmd": "Bài 13: V, W",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "value stream mapping (VSM)",
+      "def": "Biểu diễn đầy đủ, dựa trên thực tế, theo chuỗi thời gian các hoạt động cần để bàn giao sản phẩm, dịch vụ.",
+      "cmd": "Bài 13: V, W",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "verification (business analysis)",
+      "def": "Process xác định deliverable hoặc artifact đạt chuẩn chất lượng chấp nhận được. Xem requirements verification.",
+      "cmd": "Bài 13: V, W",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "verified requirement",
+      "def": "Requirement đã review và xác định được định nghĩa đúng, tuân thủ chuẩn, ở mức chi tiết chấp nhận được.",
+      "cmd": "Bài 13: V, W",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "vertical prototype",
+      "def": "Prototype đi sâu qua nhiều tầng của solution để phát hiện requirement, design khó thấy trên bề mặt; có thể gồm tương tác nhiều component.",
+      "cmd": "Bài 13: V, W",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "viewpoint",
+      "def": "Tập quy ước xác định requirement được biểu diễn, tổ chức và liên kết thế nào.",
+      "cmd": "Bài 13: V, W",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "walkthrough",
+      "def": "Review trong đó người tham gia đi qua artifact để validate requirement, design và tìm lỗi, mâu thuẫn, thiếu sót, xung đột.",
+      "cmd": "Bài 13: V, W",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "work breakdown structure (WBS)",
+      "def": "Phân rã phân cấp theo deliverable của công việc cần làm; tổ chức và xác định toàn bộ project scope.",
+      "cmd": "Bài 13: V, W",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "work product (business analysis)",
+      "def": "Tài liệu, ghi chú hoặc sơ đồ BA dùng trong quá trình phát triển requirement.",
+      "cmd": "Bài 13: V, W",
+      "tag": "BABOK AppA"
+    },
+    {
+      "term": "workshop",
+      "def": "Sự kiện có facilitator, tập trung, với stakeholder chủ chốt nhằm đạt mục tiêu xác định.",
+      "cmd": "Bài 13: V, W",
+      "tag": "BABOK AppA"
+    }
+  ]
+}

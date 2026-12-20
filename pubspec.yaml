@@ -32,7 +32,9 @@ flutter:
     - assets/mascot/
     - assets/mascot/moods/
     - assets/courses/encor/
+    - assets/courses/encor/images/
     - assets/courses/ccba/
+    - assets/courses/ccba/images/
   fonts:
     - family: Nunito
       fonts:

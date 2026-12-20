@@ -10,9 +10,12 @@ import 'bag.dart';
 import 'duck.dart';
 import 'duck_mood.dart';
 import 'lab_screen.dart';
+import 'learn_tab.dart' show LessonScreen;
+import 'library.dart' show courseProvider;
 import 'multi_select_question.dart';
 import 'question_extras.dart';
 import 'cli_engine.dart';
+import 'course_image.dart';
 import 'extras.dart';
 import 'history.dart';
 import 'models.dart';
@@ -260,7 +263,7 @@ class _GameSessionScreenState extends ConsumerState<GameSessionScreen> {
       clipBehavior: Clip.none,
       backgroundColor: ok ? AppColors.success : AppColors.error,
       shape: const RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(24))),
-      builder: (ctx) => _sheet(ctx, _en ? q.toEn() : q, ok),
+      builder: (ctx) => _sheet(ctx, _en ? q.toEn() : q, ok, q),
     );
     if (!mounted) return;
 
@@ -357,7 +360,19 @@ class _GameSessionScreenState extends ConsumerState<GameSessionScreen> {
     return bad[_mistakes % bad.length];
   }
 
-  Widget _sheet(BuildContext ctx, Question q, bool ok) {
+  /// Thẻ lesson để xem lại khi trả lời sai: node của bài (hoặc node chứa câu này) + chỉ số thẻ.
+  _LessonSrc? _lessonSource(Question orig) {
+    final c = ref.read(courseProvider).asData?.value;
+    if (c == null) return null;
+    CourseNode? node = widget.node.lesson.isNotEmpty ? widget.node : null;
+    node ??= indexCourse(c)[qidOf(orig)]?.node;
+    if (node == null || node.lesson.isEmpty) return null;
+    final int idx = ((orig.lessonRef ?? 1) - 1).clamp(0, node.lesson.length - 1).toInt();
+    return _LessonSrc(c, node, idx);
+  }
+
+  Widget _sheet(BuildContext ctx, Question q, bool ok, [Question? orig]) {
+    final src = ok ? null : _lessonSource(orig ?? q);
     final dark = ok ? AppColors.successShadow : AppColors.errorShadow;
     final maxH = MediaQuery.of(ctx).size.height * 0.5;
     return Stack(clipBehavior: Clip.none, children: [
@@ -408,12 +423,22 @@ class _GameSessionScreenState extends ConsumerState<GameSessionScreen> {
             const SizedBox(height: 6),
             Align(
               alignment: Alignment.centerLeft,
-              child: TextButton.icon(
-                onPressed: () => showAiSheet(ctx, contextText: _aiContext(q, ok)),
-                icon: const Icon(Icons.auto_awesome_rounded, color: Colors.white, size: 18),
-                label: const Text('Ask AI about this',
-                    style: TextStyle(color: Colors.white, fontWeight: FontWeight.w700)),
-              ),
+              child: Wrap(children: [
+                TextButton.icon(
+                  onPressed: () => showAiSheet(ctx, contextText: _aiContext(q, ok)),
+                  icon: const Icon(Icons.auto_awesome_rounded, color: Colors.white, size: 18),
+                  label: const Text('Ask AI about this',
+                      style: TextStyle(color: Colors.white, fontWeight: FontWeight.w700)),
+                ),
+                if (src != null)
+                  TextButton.icon(
+                    onPressed: () => Navigator.of(ctx).push(
+                        slideUpRoute(LessonScreen(course: src.course, node: src.node, startCard: src.card, review: true))),
+                    icon: const Icon(Icons.menu_book_rounded, color: Colors.white, size: 18),
+                    label: Text(AppLang.vi ? 'Xem lại thẻ bài học' : 'Review the lesson card',
+                        style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700)),
+                  ),
+              ]),
             ),
             const SizedBox(height: 8),
             Button3D(
@@ -552,6 +577,10 @@ class _GameSessionScreenState extends ConsumerState<GameSessionScreen> {
                         text: lq.prompt,
                         mood: _duckMood,
                       ),
+                      if (imageOf(lq.raw).isNotEmpty) ...[
+                        const SizedBox(height: 12),
+                        CourseImage(src: imageOf(lq.raw)),
+                      ],
                       const SizedBox(height: 24),
                       if (q.type == 'reorder')
                         ReorderQuestion(q: lq, onAnswer: _onAnswer)
@@ -714,6 +743,13 @@ class _Tile extends StatelessWidget {
 }
 
 /// Mascot + speech bubble holding the question prompt.
+class _LessonSrc {
+  final Course course;
+  final CourseNode node;
+  final int card;
+  _LessonSrc(this.course, this.node, this.card);
+}
+
 class _PromptBubble extends StatelessWidget {
   final String text;
   final DuckMood mood;

@@ -1,15 +1,14 @@
-DuckPacket v25 - Cap nhat Android mot cham + khoa ky co dinh (CHUA BIEN DICH)
+DuckPacket v27 - Anh trong lesson va cau hoi  (CHUA BIEN DICH)
 
-MOI:  lib/update_service.dart
-      android/app/src/main/kotlin/com/example/duck_packet/UpdateFileProvider.kt
-      android/app/src/main/res/xml/update_paths.xml
-DE:   lib/settings_screen.dart (them hang "App update")
-      android/app/build.gradle.kts (ky bang release.jks neu co, khong thi debug)
-      android/app/src/main/AndroidManifest.xml (CRLF; them REQUEST_INSTALL_PACKAGES + provider)
-      android/app/src/main/kotlin/com/example/duck_packet/MainActivity.kt (CRLF; them kenh duckpacket/update)
-      .github/workflows/build-apk.yml (khoi phuc khoa, build-number, tao Release build-N moi lan push main)
+MOI:  lib/course_image.dart (ImageStore + widget CourseImage: cham de phong to)
+      assets/courses/encor/images/README.txt, assets/courses/ccba/images/README.txt (de thu muc ton tai)
+      samples/image_sample.zip (JSON + png + svg, chi de import thu qua Courses)
+DE:   pubspec.yaml (them 2 thu muc images vao assets -> chay flutter pub get)
+      lib/import_service.dart, lib/library.dart, lib/learn_tab.dart, lib/game_session_screen.dart, lib/exam_screen.dart
 XOA:  khong
+GHI CHU: library.dart / learn_tab.dart / game_session_screen.dart la ban v26 + them phan anh (hay ap v26 truoc).
 
-LUU Y: bo trigger tag v* trong workflow; moi lan push main se tao Release "build-N".
-Phai tao 4 GitHub Secrets (KEYSTORE_BASE64, KEYSTORE_PASSWORD, KEY_ALIAS, KEY_PASSWORD)
-TRUOC khi push, neu khong ban build dau se ky bang khoa debug.
+JSON: the lesson hoac cau hoi them  "image": "ten.png"  hoac  "image": "https://..."
+Import: Courses -> ADD JSON FILES -> chon .zip (JSON + anh) hoac chon json va cac file anh cung luc.
+ENCOR/CCBA dong goi san: dat anh vao assets/courses/<encor|ccba>/images/ (dung ten file, phan biet hoa thuong).
+Anh import KHONG nam trong Backup: sau Restore hay import lai zip.

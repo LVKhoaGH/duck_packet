@@ -1,7 +1,9 @@
 import 'dart:convert';
+import 'dart:typed_data';
 import 'package:archive/archive.dart';
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'course_image.dart';
 import 'library.dart';
 import 'tracks.dart' show Bundled;
 
@@ -14,12 +16,13 @@ class ImportService {
   final Ref ref;
   ImportService(this.ref);
 
-  /// Pick one or many .json / .zip files. Every JSON becomes one pack.
+  /// Pick one or many .json / .zip / image files. Every JSON becomes one pack; images are stored for the course
+  /// (a .zip can carry the JSON and its images together).
   /// Returns null if cancelled. A bad file is reported but does not stop the others.
   Future<ImportReport?> importFiles({String folder = '', String courseId = 'custom'}) async {
     final res = await FilePicker.platform.pickFiles(
       type: FileType.custom,
-      allowedExtensions: ['json', 'zip'],
+      allowedExtensions: ['json', 'zip', ...kImageExts],
       allowMultiple: true,
       withData: true,
     );
@@ -31,16 +34,25 @@ class ImportService {
         rep.failed.add('${f.name}: could not read the file');
         continue;
       }
-      if (f.extension?.toLowerCase() == 'zip') {
+      final ext = (f.extension ?? '').toLowerCase();
+      if (kImageExts.contains(ext)) {
+        if (await _addImage(rep, f.name, bytes, courseId)) rep.ok.add(f.name);
+      } else if (ext == 'zip') {
         try {
           var any = false;
+          var imgs = 0;
           for (final e in ZipDecoder().decodeBytes(bytes).files) {
-            if (e.isFile && e.name.toLowerCase().endsWith('.json')) {
+            if (!e.isFile || e.name.contains('__MACOSX')) continue;
+            final low = e.name.toLowerCase();
+            if (low.endsWith('.json')) {
               any = true;
               _addOne(rep, e.name.split('/').last, e.content as List<int>, folder, courseId);
+            } else if (kImageExts.contains(imageExt(low))) {
+              if (await _addImage(rep, e.name, e.content as List<int>, courseId)) imgs++;
             }
           }
-          if (!any) rep.failed.add('${f.name}: no .json file inside the zip');
+          if (imgs > 0) rep.ok.add('${f.name}: $imgs image${imgs == 1 ? '' : 's'}');
+          if (!any && imgs == 0) rep.failed.add('${f.name}: no .json or image file inside the zip');
         } catch (e) {
           rep.failed.add('${f.name}: not a valid zip');
         }
@@ -49,6 +61,21 @@ class ImportService {
       }
     }
     return rep;
+  }
+
+  Future<bool> _addImage(ImportReport rep, String name, List<int> bytes, String courseId) async {
+    final base = imageBase(name);
+    if (bytes.length > kMaxImageBytes) {
+      rep.failed.add('$base: image is larger than ${kMaxImageBytes ~/ 1024} KB (shrink it first)');
+      return false;
+    }
+    try {
+      await ImageStore.put(courseId, base, Uint8List.fromList(bytes));
+      return true;
+    } catch (e) {
+      rep.failed.add('$base: could not store the image ($e)');
+      return false;
+    }
   }
 
   void _addOne(ImportReport rep, String fileName, List<int> bytes, String folder, String courseId) {

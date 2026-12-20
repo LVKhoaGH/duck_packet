@@ -2,7 +2,10 @@ import 'package:flutter/material.dart' hide Text;
 import 'i18n.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'duck.dart';
+import 'course_image.dart';
 import 'game_session_screen.dart';
+import 'lesson_check.dart';
+import 'lesson_diagram.dart';
 import 'models.dart';
 import 'providers.dart';
 import 'sfx.dart';
@@ -216,14 +219,18 @@ class _LearnTabState extends ConsumerState<LearnTab> {
 class LessonScreen extends ConsumerStatefulWidget {
   final Course course;
   final CourseNode node;
-  const LessonScreen({super.key, required this.course, required this.node});
+
+  /// Thẻ mở đầu tiên (0-based) và chế độ "xem lại" (mở từ câu sai: không có cổng kiểm tra, không vào bài).
+  final int startCard;
+  final bool review;
+  const LessonScreen({super.key, required this.course, required this.node, this.startCard = 0, this.review = false});
   @override
   ConsumerState<LessonScreen> createState() => _LessonScreenState();
 }
 
 class _LessonScreenState extends ConsumerState<LessonScreen> {
-  final _pc = PageController();
-  int _page = 0;
+  late int _page = widget.startCard.clamp(0, widget.node.lesson.isEmpty ? 0 : widget.node.lesson.length - 1).toInt();
+  late final PageController _pc = PageController(initialPage: _page);
   String? _tapMsg;
   int _pokeI = 0;
 
@@ -269,11 +276,26 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
 
   void _go(int p) => _pc.animateToPage(p, duration: const Duration(milliseconds: 280), curve: Curves.easeOutCubic);
 
-  void _next() {
+  Future<void> _next() async {
     Sfx.play('tap');
     if (!_last) {
       _go(_page + 1);
       return;
+    }
+    if (widget.review) {
+      Navigator.pop(context);
+      return;
+    }
+    // Cổng "hiểu rồi mới qua": vài câu trắc nghiệm nhanh từ chính bài này.
+    final qs = pickCheckQuestions(widget.node);
+    if (qs.isNotEmpty) {
+      final pass = await Navigator.push<bool>(
+          context, slideUpRoute(LessonCheckScreen(course: widget.course, node: widget.node, questions: qs)));
+      if (!mounted) return;
+      if (pass != true) {
+        if (pass == false) _go(0); // chọn "đọc lại bài"
+        return;
+      }
     }
     ref.read(studyProvider.notifier).markSeen(widget.node.id);
     final canFight = widget.node.questions.isNotEmpty &&
@@ -288,7 +310,8 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
   @override
   Widget build(BuildContext context) {
     final n = _cards.length;
-    final canFight = widget.node.questions.isNotEmpty &&
+    final canFight = !widget.review &&
+        widget.node.questions.isNotEmpty &&
         stageUnlocked(widget.course, ref.watch(statsProvider).completed, widget.node.id);
     return Scaffold(
       backgroundColor: AppColors.surface,
@@ -354,7 +377,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                       _page = i;
                       _tapMsg = null;
                     });
-                    if (i == n - 1) ref.read(studyProvider.notifier).markSeen(widget.node.id);
+                    if (i == n - 1 && !widget.review) ref.read(studyProvider.notifier).markSeen(widget.node.id);
                   },
                   itemBuilder: (_, i) => _CardView(card: _cards[i]),
                 ),
@@ -383,7 +406,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
               ],
               Expanded(
                 child: Button3D(
-                  label: !_last ? 'Next' : (canFight ? 'Go fight!' : 'Done'),
+                  label: !_last ? 'Next' : (widget.review ? (AppLang.vi ? 'Quay lại câu hỏi' : 'Back to question') : (canFight ? 'Go fight!' : 'Done')),
                   color: _last && canFight ? AppColors.error : AppColors.primary,
                   shadow: _last && canFight ? AppColors.errorShadow : AppColors.primaryShadow,
                   onPressed: _next,
@@ -417,6 +440,8 @@ class _CardView extends StatelessWidget {
         return AppColors.streak;
       case 'warn':
         return AppColors.error;
+      case 'diagram':
+        return AppColors.success;
       default:
         return AppColors.primary;
     }
@@ -434,6 +459,8 @@ class _CardView extends StatelessWidget {
         return 'EXAM TIP';
       case 'warn':
         return 'WATCH OUT';
+      case 'diagram':
+        return 'DIAGRAM';
       default:
         return 'KEY IDEAS';
     }
@@ -530,6 +557,11 @@ class _CardView extends StatelessWidget {
     final body = card.body;
     final isNote = card.type == 'tip' || card.type == 'warn';
 
+    final img = imageOf(card.m);
+    if (img.isNotEmpty) {
+      out.add(Padding(padding: const EdgeInsets.only(bottom: 12), child: CourseImage(src: img)));
+    }
+
     if (isNote) {
       if (body.isNotEmpty) {
         out.add(Container(
@@ -562,6 +594,9 @@ class _CardView extends StatelessWidget {
         break;
       case 'compare':
         out.add(_table(card.headers, card.rows, c));
+        break;
+      case 'diagram':
+        out.add(Padding(padding: const EdgeInsets.only(bottom: 12), child: DiagramView(d: card.m['diagram'])));
         break;
       default:
         break;

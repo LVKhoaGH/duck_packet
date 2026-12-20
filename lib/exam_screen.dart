@@ -4,6 +4,7 @@ import 'package:flutter/material.dart' hide Text;
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'cli_engine.dart';
+import 'course_image.dart';
 import 'lab_screen.dart';
 import 'multi_select_question.dart';
 import 'question_extras.dart';
@@ -520,6 +521,10 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
                   decoration: duoCard(border: AppColors.line, shadow: Colors.transparent),
                   child: Text(lq.prompt, style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.ink)),
                 ),
+                if (imageOf(lq.raw).isNotEmpty) ...[
+                  const SizedBox(height: 12),
+                  CourseImage(src: imageOf(lq.raw)),
+                ],
                 const SizedBox(height: 22),
                 if (q.type == 'reorder')
                   ReorderQuestion(q: lq, onAnswer: _onAnswer)

@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 import 'models.dart';
 import 'cli_engine.dart';
+import 'course_image.dart' show ImageStore, kImageExts, isRemoteImage, imageExt;
 
 /// One imported JSON file. Several packs are merged into the course you play.
 class Pack {
@@ -147,8 +148,14 @@ class PackNotifier extends Notifier<List<Pack>> {
   }
 
   void remove(String id) {
+    String? cid;
+    for (final p in state) {
+      if (p.id == id) cid = p.courseId;
+    }
     state = state.where((p) => p.id != id).toList();
     _persist(state);
+    // Khóa không còn file nào -> xóa luôn ảnh đã import của khóa đó.
+    if (cid != null && !state.any((p) => p.courseId == cid)) ImageStore.clearCourse(cid);
   }
 
   /// Moves a file up/down among the files of the same folder.
@@ -193,6 +200,7 @@ class PackNotifier extends Notifier<List<Pack>> {
   void removeInCourse(String courseId) {
     state = state.where((p) => p.courseId != courseId).toList();
     _persist(state);
+    ImageStore.clearCourse(courseId);
   }
 
   /// Takes every file out of the folder (used when a folder is deleted but its files are kept).
@@ -404,6 +412,17 @@ List<String> validatePack(Map<String, dynamic> j) {
         } else {
           for (var qi = 0; qi < qs.length; qi++) {
             _checkQuestion(e, '$nid question ${qi + 1}', qs[qi]);
+            final qq = qs[qi];
+            if (qq is Map && qq.containsKey('image')) _checkImage(e, '$nid question ${qi + 1}', qq['image']);
+            if (qq is Map && qq.containsKey('lesson_ref')) {
+              final r = qq['lesson_ref'];
+              final ll = n['lesson'];
+              if (r is! int || r < 1) {
+                e.add('$nid question ${qi + 1}: lesson_ref must be a whole number >= 1 (1 = first lesson card)');
+              } else if (n['extends'] != true && (ll is! List || r > ll.length)) {
+                e.add('$nid question ${qi + 1}: lesson_ref $r but the node has ${ll is List ? ll.length : 0} lesson cards');
+              }
+            }
           }
         }
         final lesson = n['lesson'];
@@ -412,7 +431,14 @@ List<String> validatePack(Map<String, dynamic> j) {
             e.add('node "$nid": "lesson" must be a list of cards');
           } else {
             for (var li = 0; li < lesson.length; li++) {
-              if (lesson[li] is! Map) e.add('node "$nid" lesson card ${li + 1}: not an object');
+              final card = lesson[li];
+              if (card is! Map) {
+                e.add('node "$nid" lesson card ${li + 1}: not an object');
+              } else if (card.containsKey('image') && !_imageOk(card['image'])) {
+                _checkImage(e, 'node "$nid" lesson card ${li + 1}', card['image']);
+              } else if (card['type'] == 'diagram') {
+                _checkDiagram(e, 'node "$nid" lesson card ${li + 1}', card['diagram']);
+              }
             }
           }
         }
@@ -522,6 +548,43 @@ void _checkQuestion(List<String> e, String at, dynamic q) {
     if (labels.length < slots.length) e.add('$at: "labels" needs at least as many labels as slots');
   } else {
     e.add('$at: unknown type "$type" (use reorder, match_pairs, fill_code, multiple_choice, categorize, multi_select, lab, show_output, route_predict, topology_drag)');
+  }
+}
+
+bool _imageOk(dynamic v) {
+  if (v is! String || v.trim().isEmpty) return false;
+  final t = v.trim();
+  return isRemoteImage(t) || kImageExts.contains(imageExt(t));
+}
+
+/// Field "image": tên file (png/jpg/jpeg/gif/webp/svg) hoặc URL http(s).
+void _checkImage(List<String> e, String at, dynamic v) {
+  if (!_imageOk(v)) {
+    e.add('$at: "image" must be a file name ending in ${kImageExts.join('/')} or an http(s) URL');
+  }
+}
+
+/// Thẻ lesson type "diagram": kind = topology | layers | chain.
+void _checkDiagram(List<String> e, String at, dynamic d) {
+  if (d is! Map) {
+    e.add('$at: diagram card needs a "diagram" object');
+    return;
+  }
+  final kind = _s(d['kind']).isEmpty ? 'topology' : _s(d['kind']);
+  if (kind == 'topology') {
+    _checkTopology(e, at, d, needSlots: false);
+  } else if (kind == 'layers' || kind == 'chain') {
+    final key = kind == 'layers' ? 'layers' : 'boxes';
+    final items = _l(d[key]);
+    if (items.length < 2) e.add('$at: diagram "$kind" needs "$key" with 2+ items');
+    for (final x in items) {
+      if (x is! Map || _s(x['label']).trim().isEmpty) {
+        e.add('$at: every item in "$key" needs a "label"');
+        break;
+      }
+    }
+  } else {
+    e.add('$at: diagram kind must be topology, layers or chain (got "$kind")');
   }
 }
 

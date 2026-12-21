@@ -18,6 +18,7 @@ import 'cli_engine.dart';
 import 'course_image.dart';
 import 'extras.dart';
 import 'history.dart';
+import 'image_gallery.dart';
 import 'models.dart';
 import 'providers.dart';
 import 'quests.dart';
@@ -360,6 +361,32 @@ class _GameSessionScreenState extends ConsumerState<GameSessionScreen> {
     return bad[_mistakes % bad.length];
   }
 
+  // Thư viện hình ảnh của chương chứa câu đang làm (nhớ lại theo qid để không tính lại mỗi lần build).
+  final Map<String, Chapter?> _chapMemo = {};
+  final Map<String, List<GalleryImage>> _galMemo = {};
+
+  Chapter? _chapterOf(Question orig) {
+    final k = qidOf(orig);
+    if (_chapMemo.containsKey(k)) return _chapMemo[k];
+    Chapter? found;
+    final c = ref.read(courseProvider).asData?.value;
+    if (c != null) {
+      found = indexCourse(c)[k]?.chapter;
+      if (found == null) {
+        for (final ch in c.chapters) {
+          if (ch.nodes.any((n) => n.id == widget.node.id)) found = ch;
+        }
+      }
+    }
+    return _chapMemo[k] = found;
+  }
+
+  List<GalleryImage> _galleryOf(Question orig) {
+    final ch = _chapterOf(orig);
+    if (ch == null) return const [];
+    return _galMemo.putIfAbsent(ch.id, () => chapterImages(ch));
+  }
+
   /// Thẻ lesson để xem lại khi trả lời sai: node của bài (hoặc node chứa câu này) + chỉ số thẻ.
   _LessonSrc? _lessonSource(Question orig) {
     final c = ref.read(courseProvider).asData?.value;
@@ -501,6 +528,22 @@ class _GameSessionScreenState extends ConsumerState<GameSessionScreen> {
                     ? ProgressBar3D(1 - _correctCount / total, track: AppColors.line, fill: AppColors.error)
                     : ProgressBar3D(_correctCount / total, track: AppColors.line),
               ),
+              if (_galleryOf(q).isNotEmpty)
+                Padding(
+                  padding: const EdgeInsets.only(left: 10),
+                  child: GestureDetector(
+                    onTap: () => showImageGallery(context, _chapterOf(q)!, hint: lq.prompt),
+                    child: Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                      decoration: BoxDecoration(
+                        color: AppColors.tint,
+                        borderRadius: BorderRadius.circular(20),
+                        border: Border.all(color: AppColors.primary, width: 2),
+                      ),
+                      child: const Icon(Icons.photo_library_rounded, size: 18, color: AppColors.primaryShadow),
+                    ),
+                  ),
+                ),
               if (q.hasEn)
                 Padding(
                   padding: const EdgeInsets.only(left: 10),

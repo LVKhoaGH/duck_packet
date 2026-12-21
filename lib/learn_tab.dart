@@ -3,6 +3,7 @@ import 'i18n.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'duck.dart';
 import 'course_image.dart';
+import 'image_gallery.dart';
 import 'game_session_screen.dart';
 import 'lesson_check.dart';
 import 'lesson_diagram.dart';
@@ -229,6 +230,15 @@ class LessonScreen extends ConsumerStatefulWidget {
 }
 
 class _LessonScreenState extends ConsumerState<LessonScreen> {
+  late final Chapter? _chap = _findChapter();
+
+  Chapter? _findChapter() {
+    for (final ch in widget.course.chapters) {
+      if (ch.nodes.any((x) => x.id == widget.node.id)) return ch;
+    }
+    return null;
+  }
+
   late int _page = widget.startCard.clamp(0, widget.node.lesson.isEmpty ? 0 : widget.node.lesson.length - 1).toInt();
   late final PageController _pc = PageController(initialPage: _page);
   String? _tapMsg;
@@ -324,6 +334,12 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
               Expanded(child: ProgressBar3D((_page + 1) / n, track: AppColors.line)),
               const SizedBox(width: 12),
               Text('${_page + 1}/$n', style: TextStyle(fontWeight: FontWeight.w700, color: AppColors.sub)),
+              if (_chap != null && chapterImages(_chap!).isNotEmpty)
+                IconButton(
+                  tooltip: AppLang.vi ? 'Thư viện hình ảnh' : 'Image library',
+                  icon: Icon(Icons.photo_library_rounded, color: AppColors.primary),
+                  onPressed: () => showImageGallery(context, _chap!),
+                ),
             ]),
           ),
           Padding(

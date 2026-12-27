@@ -335,10 +335,9 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
               const SizedBox(width: 12),
               Text('${_page + 1}/$n', style: TextStyle(fontWeight: FontWeight.w700, color: AppColors.sub)),
               if (_chap != null && chapterImages(_chap!).isNotEmpty)
-                IconButton(
-                  tooltip: AppLang.vi ? 'Thư viện hình ảnh' : 'Image library',
-                  icon: Icon(Icons.photo_library_rounded, color: AppColors.primary),
-                  onPressed: () => showImageGallery(context, _chap!),
+                Padding(
+                  padding: const EdgeInsets.only(left: 10),
+                  child: GalleryChip(onTap: () => showImageGallery(context, _chap!)),
                 ),
             ]),
           ),

@@ -11,6 +11,8 @@ import 'question_extras.dart';
 import 'duck.dart';
 import 'game_session_screen.dart';
 import 'history.dart';
+import 'image_gallery.dart';
+import 'library.dart' show courseProvider;
 import 'i18n.dart';
 import 'models.dart';
 import 'sfx.dart';
@@ -144,6 +146,23 @@ class ExamScreen extends ConsumerStatefulWidget {
 }
 
 class _ExamScreenState extends ConsumerState<ExamScreen> {
+  // Thư viện hình ảnh của chương chứa câu đang làm (nhớ theo qid).
+  final Map<String, Chapter?> _chapMemo = {};
+  final Map<String, List<GalleryImage>> _galMemo = {};
+
+  Chapter? _chapterOf(Question orig) {
+    final k = qidOf(orig);
+    if (_chapMemo.containsKey(k)) return _chapMemo[k];
+    final c = ref.read(courseProvider).asData?.value;
+    return _chapMemo[k] = c == null ? null : indexCourse(c)[k]?.chapter;
+  }
+
+  List<GalleryImage> _galleryOf(Question orig) {
+    final ch = _chapterOf(orig);
+    if (ch == null) return const [];
+    return _galMemo.putIfAbsent(ch.id, () => chapterImages(ch));
+  }
+
   int _phase = 0; // 0 setup, 1 running, 2 result
   int _size = 100;
   int _min = 120; // minutes
@@ -469,6 +488,11 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
           child: Row(children: [
             IconButton(icon: Icon(Icons.close_rounded, size: 30, color: AppColors.icon), onPressed: _confirmQuit),
             Expanded(child: ProgressBar3D(_i / _items.length, track: AppColors.line)),
+            if (_galleryOf(q).isNotEmpty)
+              Padding(
+                padding: const EdgeInsets.only(left: 10),
+                child: GalleryChip(onTap: () => showImageGallery(context, _chapterOf(q)!, hint: lq.prompt)),
+              ),
             if (q.hasEn)
               Padding(
                 padding: const EdgeInsets.only(left: 10),

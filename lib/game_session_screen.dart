@@ -531,18 +531,7 @@ class _GameSessionScreenState extends ConsumerState<GameSessionScreen> {
               if (_galleryOf(q).isNotEmpty)
                 Padding(
                   padding: const EdgeInsets.only(left: 10),
-                  child: GestureDetector(
-                    onTap: () => showImageGallery(context, _chapterOf(q)!, hint: lq.prompt),
-                    child: Container(
-                      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-                      decoration: BoxDecoration(
-                        color: AppColors.tint,
-                        borderRadius: BorderRadius.circular(20),
-                        border: Border.all(color: AppColors.primary, width: 2),
-                      ),
-                      child: const Icon(Icons.photo_library_rounded, size: 18, color: AppColors.primaryShadow),
-                    ),
-                  ),
+                  child: GalleryChip(onTap: () => showImageGallery(context, _chapterOf(q)!, hint: lq.prompt)),
                 ),
               if (q.hasEn)
                 Padding(

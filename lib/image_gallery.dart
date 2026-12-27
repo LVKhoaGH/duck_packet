@@ -8,6 +8,30 @@ import 'i18n.dart' show AppLang;
 import 'models.dart';
 import 'theme.dart';
 
+/// Nút nhỏ "IMG" (icon + chữ) mở thư viện hình ảnh; đặt cạnh nút EN/VI.
+class GalleryChip extends StatelessWidget {
+  final VoidCallback onTap;
+  const GalleryChip({super.key, required this.onTap});
+
+  @override
+  Widget build(BuildContext context) => GestureDetector(
+        onTap: onTap,
+        child: Container(
+          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+          decoration: BoxDecoration(
+            color: AppColors.tint,
+            borderRadius: BorderRadius.circular(20),
+            border: Border.all(color: AppColors.primary, width: 2),
+          ),
+          child: const Row(mainAxisSize: MainAxisSize.min, children: [
+            Icon(Icons.image_rounded, size: 16, color: AppColors.primaryShadow),
+            SizedBox(width: 4),
+            Text('IMG', style: TextStyle(color: AppColors.primaryShadow, fontWeight: FontWeight.w700, fontSize: 13)),
+          ]),
+        ),
+      );
+}
+
 class GalleryImage {
   final String src, title, where;
   final String fig; // "1.1.1" nếu tên file dạng fig_1_1_1.png, ngược lại ''

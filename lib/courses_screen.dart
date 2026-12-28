@@ -1,3 +1,4 @@
+import 'duck_league.dart' show clearLeague;
 import 'package:flutter/material.dart' hide Text;
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -258,6 +259,7 @@ class CoursesScreen extends ConsumerWidget {
       ref.read(bagProvider.notifier).reset();
       ref.read(metaProvider.notifier).reset();
       clearSessionSaves();
+      clearLeague();
       ref.read(duckProvider.notifier).reset();
       ref.read(duckMuscleProvider.notifier).reset();
     }

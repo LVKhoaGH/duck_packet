@@ -1,55 +1,83 @@
-// game_tab.dart  Tab "Game": chỗ giữ cho các trò chơi sau này.
-import 'package:flutter/material.dart' hide Text;
+// game_tab.dart  Tab "Game": Duck League.
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import 'duck_mood.dart';
-import 'i18n.dart';
+import 'duck.dart';
+import 'duck_cups.dart';
+import 'duck_drills.dart';
+import 'duck_league.dart';
+import 'i18n.dart' show AppLang;
+import 'library.dart';
+import 'models.dart';
+import 'providers.dart';
 import 'theme.dart';
+import 'tracks.dart';
+import 'widgets.dart';
 
-class GameTab extends StatelessWidget {
+class GameTab extends ConsumerStatefulWidget {
   const GameTab({super.key});
+  @override
+  ConsumerState<GameTab> createState() => _GameTabState();
+}
 
-  Widget _locked(IconData icon, String title, String sub) => Container(
-        margin: const EdgeInsets.only(bottom: 10),
-        padding: const EdgeInsets.all(12),
-        decoration: duoCard(border: AppColors.line, fill: AppColors.soft, shadow: AppColors.line),
-        child: Row(children: [
-          Container(
-            width: 46,
-            height: 46,
-            decoration: BoxDecoration(color: AppColors.locked, borderRadius: BorderRadius.circular(14)),
-            child: Icon(icon, color: Colors.white),
-          ),
-          const SizedBox(width: 12),
-          Expanded(
-            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text(title, style: TextStyle(fontSize: 17, fontWeight: FontWeight.w700, color: AppColors.lockedShadow)),
-              Text(sub, style: TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: AppColors.faint)),
-            ]),
-          ),
-          Icon(Icons.lock_rounded, color: AppColors.locked),
-        ]),
-      );
+class _GameTabState extends ConsumerState<GameTab> {
+  String _t(String en, String vi) => AppLang.vi ? vi : en;
+
+  Future<void> _open(Widget page) async {
+    await Navigator.push(context, slideUpRoute(page));
+    if (mounted) setState(() {});
+  }
 
   @override
   Widget build(BuildContext context) {
+    final lg = loadLeague(ref.watch(statsProvider).xp);
+    final course = ref.watch(courseProvider).asData?.value;
+    final qs = course == null ? <Question>[] : leagueQuestions(course);
+    final ready = qs.isNotEmpty;
+    final track = ref.watch(trackProvider);
+    final cups = lg.keys.where((k) => k.startsWith('cup:$track:')).length;
+    final title = TextStyle(fontSize: 26, fontWeight: FontWeight.w700, color: AppColors.ink);
+    final body = TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: AppColors.sub);
     return ListView(padding: const EdgeInsets.fromLTRB(16, 16, 16, 32), children: [
-      Text('Game', style: TextStyle(fontSize: 26, fontWeight: FontWeight.w700, color: AppColors.ink)),
+      Text('Duck League', style: title),
+      const SizedBox(height: 12),
+      const Center(child: DuckView(size: 130, mood: DuckMood.determined)),
+      const SizedBox(height: 16),
+      Container(
+        padding: const EdgeInsets.all(14),
+        decoration: duoCard(border: AppColors.line),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Text(_t('Energy ${lg['energy']}/$kMaxEnergy', 'Năng lượng ${lg['energy']}/$kMaxEnergy'), style: body),
+          Text(_t('Every 10 XP from studying gives 3 energy.', 'Mỗi 10 XP học bài được 3 năng lượng.'), style: body),
+          const SizedBox(height: 8),
+          Text(_t('Running ${lg['run']}', 'Chỉ số chạy ${lg['run']}'), style: body),
+          Text(_t('Cups won $cups', 'Cúp đã thắng $cups'), style: body),
+          if (!ready) Text(_t('This course has no multiple choice questions.', 'Khóa này chưa có câu trắc nghiệm.'), style: body),
+        ]),
+      ),
       const SizedBox(height: 20),
-      const Center(child: DuckFaceView(face: DuckFace.shy, size: 150)),
-      const SizedBox(height: 8),
-      Center(
-        child: Text('Games are coming soon!',
-            style: TextStyle(fontSize: 20, fontWeight: FontWeight.w700, color: AppColors.ink)),
+      Button3D(
+        label: _t('Train running (1 energy)', 'Luyện chạy (1 năng lượng)'),
+        onPressed: ready && lg['energy']! > 0 ? () => _open(RunScreen(questions: qs)) : null,
       ),
-      const SizedBox(height: 4),
-      Center(
-        child: Text('The duck is still building them.',
-            style: TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: AppColors.faint)),
+      const SizedBox(height: 12),
+      Button3D(
+        label: _t('Race', 'Đua giải'),
+        color: AppColors.success,
+        shadow: AppColors.successShadow,
+        onPressed: ready && course != null ? () => _open(CupsScreen(course: course, track: track)) : null,
       ),
-      const SizedBox(height: 24),
-      _locked(Icons.speed_rounded, 'Packet Rush', 'Route packets before time runs out'),
-      _locked(Icons.extension_rounded, 'Subnet Puzzle', 'Fit the subnets into the address space'),
-      _locked(Icons.shield_rounded, 'Firewall Defense', 'Block the bad traffic, let the good through'),
+      const SizedBox(height: 16),
+      for (final d in Drill.values)
+        Padding(
+          padding: const EdgeInsets.only(bottom: 12),
+          child: Button3D(
+            label: '${drillName(d)} ${lg[d.name]} (${_t('1 energy', '1 năng lượng')})',
+            onPressed: course != null && (ready || course.glossary.length >= 3) && lg['energy']! > 0
+                ? () => _open(DrillScreen(drill: d, course: course))
+                : null,
+          ),
+        ),
     ]);
   }
 }

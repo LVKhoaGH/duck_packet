@@ -1,3 +1,4 @@
-DuckPacket v30 (CHUA BIEN DICH) - nut IMG ro rang + thu vien hinh anh trong Mock exam
-DE: lib/image_gallery.dart (them GalleryChip: icon + chu IMG), lib/game_session_screen.dart, lib/learn_tab.dart, lib/exam_screen.dart
-Ap sau v29. Khong doi pubspec.
+duckpacket_v33 (gom v31+v32+v33)
+Moi: lib/duck_league.dart, lib/duck_drills.dart, lib/duck_cups.dart
+De: lib/game_tab.dart, lib/courses_screen.dart
+Khong xoa file nao. Chua bien dich.

@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'duck.dart';
+import 'duck_arcade.dart';
 import 'duck_cups.dart';
 import 'duck_drills.dart';
 import 'duck_league.dart';
@@ -68,6 +69,17 @@ class _GameTabState extends ConsumerState<GameTab> {
         onPressed: ready && course != null ? () => _open(CupsScreen(course: course, track: track)) : null,
       ),
       const SizedBox(height: 16),
+      for (final (id, name) in const [('dash', 'Duck Dash'), ('line', 'Duckling Line'), ('maze', 'Reed Maze')])
+        Padding(
+          padding: const EdgeInsets.only(bottom: 12),
+          child: Button3D(
+            label: '$name · ${_t('best', 'kỷ lục')} ${arcadeBest(id)}',
+            color: AppColors.secondary,
+            onPressed: ready && lg['energy']! > 0
+                ? () => _open(id == 'dash' ? DashScreen(questions: qs) : GridGameScreen(maze: id == 'maze', questions: qs))
+                : null,
+          ),
+        ),
       for (final d in Drill.values)
         Padding(
           padding: const EdgeInsets.only(bottom: 12),

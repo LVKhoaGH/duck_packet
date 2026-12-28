@@ -47,15 +47,15 @@ List<Question> leagueQuestions(Course c) => [
     ];
 
 /// Đề + các đáp án. Câu sai được ghi vào Mistakes.
-class _Quiz extends ConsumerStatefulWidget {
+class LeagueQuiz extends ConsumerStatefulWidget {
   final Question q;
   final void Function(bool ok) onDone;
-  const _Quiz(this.q, this.onDone, {super.key});
+  const LeagueQuiz(this.q, this.onDone, {super.key});
   @override
-  ConsumerState<_Quiz> createState() => _QuizState();
+  ConsumerState<LeagueQuiz> createState() => LeagueQuizState();
 }
 
-class _QuizState extends ConsumerState<_Quiz> {
+class LeagueQuizState extends ConsumerState<LeagueQuiz> {
   late final Question v = !AppLang.vi && widget.q.hasEn ? widget.q.toEn() : widget.q;
   late final List<String> opts = [...v.options]..shuffle();
   String? picked;
@@ -201,7 +201,7 @@ class _RunScreenState extends State<RunScreen> with SingleTickerProviderStateMix
       appBar: AppBar(title: Text(_t('Running', 'Luyện chạy'))),
       body: SafeArea(
         child: asking
-            ? _Quiz(qs[gate % qs.length], _answered, key: ValueKey(gate))
+            ? LeagueQuiz(qs[gate % qs.length], _answered, key: ValueKey(gate))
             : over
                 ? Center(
                     child: Padding(
@@ -305,7 +305,7 @@ class _RaceScreenState extends ConsumerState<RaceScreen> {
             ),
             Expanded(
               child: step < total
-                  ? _Quiz(qs[step], _answered, key: ValueKey(step))
+                  ? LeagueQuiz(qs[step], _answered, key: ValueKey(step))
                   : Center(
                       child: Padding(
                         padding: const EdgeInsets.all(24),

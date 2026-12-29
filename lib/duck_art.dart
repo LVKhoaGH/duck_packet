@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'duck.dart';
 
 Widget gameImg(String n, {double? w, double? h}) =>
-    Image.asset('assets/mascot/game_$n.png', width: w, height: h, fit: BoxFit.contain);
+    Image.asset('assets/mascot/game_$n.png', width: w, height: h, fit: BoxFit.contain, filterQuality: FilterQuality.none);
 
 /// Lát một hình theo chiều ngang, cuộn theo [offset].
 class Scene extends StatelessWidget {

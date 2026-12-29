@@ -345,13 +345,13 @@ class _GridState extends ConsumerState<GridGameScreen> {
                                 if (widget.maze)
                                   for (var y = 0; y < _n; y++)
                                     for (var x = 0; x < _n; x++)
-                                      if (_maze[y][x] == '#') _cell(s, Point(x, y), Transform.scale(scale: 1.35, child: gameImg('bush'))),
+                                      if (_maze[y][x] == '#') _cell(s, Point(x, y), gameImg('bush')),
                                 for (final e in eggs.entries)
                                   _cell(
                                       s,
                                       e.key,
                                       Stack(alignment: Alignment.center, children: [
-                                        Positioned.fill(child: Transform.scale(scale: 1.6, child: gameImg('coin'))),
+                                        Positioned.fill(child: gameImg('coin')),
                                         Text('ABCD'[e.value], style: const TextStyle(fontWeight: FontWeight.w700, color: Colors.black)),
                                       ])),
                                 for (var k = body.length - 1; k >= 0; k--)

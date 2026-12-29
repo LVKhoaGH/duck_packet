@@ -1,3 +1,2 @@
-duckpacket_v35 (gom v31-v35)
-Giai nen de len duck_packet/. Moi: lib/duck_art.dart, assets/mascot/game_*.png. Khong sua pubspec, khong xoa file.
-Hinh: Kenney New Platformer Pack (CC0). Chua bien dich.
+duckpacket_v36 (gom v31-v36)
+Giai nen de len duck_packet/. Hinh pixel: Kenney (CC0). Khong sua pubspec, khong xoa file. Chua bien dich.

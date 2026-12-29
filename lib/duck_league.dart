@@ -295,7 +295,7 @@ class _RaceScreenState extends ConsumerState<RaceScreen> {
               child: Column(children: [
                 _lane(_t('You', 'Bạn'), me, const DuckView(size: 48)),
                 const SizedBox(height: 8),
-                _lane(_t('Rival', 'Đối thủ'), rival, const Icon(Icons.flutter_dash, size: 48, color: AppColors.error)),
+                _lane(_t('Rival', 'Đối thủ'), rival, gameImg('rival', w: 48, h: 48)),
               ]),
             ),
             Expanded(

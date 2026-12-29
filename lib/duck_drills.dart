@@ -5,6 +5,7 @@ import 'package:flutter/scheduler.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'duck.dart';
+import 'duck_art.dart';
 import 'duck_league.dart';
 import 'i18n.dart' show AppLang;
 import 'models.dart';
@@ -184,27 +185,41 @@ class _DrillState extends ConsumerState<DrillScreen> with SingleTickerProviderSt
       );
     }
     final r = rounds[i];
-    const duck = DuckView(size: 48);
+    final duck = LiveDuck(size: 52, air: d == Drill.fly ? (vy < 0 ? 1 : -1) : 0, left: d == Drill.climb && pick == 0);
     final Widget stage = switch (d) {
-      // Bơi: vịt lướt từ trái sang trong làn đã chọn
-      Drill.swim => Container(
-          color: AppColors.tint,
-          child: Align(alignment: Alignment(p * 2 - 1, pick - 1.0), child: duck),
-        ),
-      // Bay: nửa trên = Đúng, nửa dưới = Sai, tường tiến tới
+      Drill.swim => Stack(children: [
+          Positioned.fill(child: Container(color: const Color(0xFF7FD0FF))),
+          Positioned(left: 0, right: 0, top: 0, height: 49, child: strip('water', p * 200)),
+          Align(alignment: const Alignment(0.95, 0.8), child: gameImg('flag', w: 56, h: 56)),
+          Align(alignment: Alignment(0.6 - p, 0.9), child: gameImg('fish', w: 40, h: 40)),
+          Align(alignment: Alignment(p * 2 - 1, (pick - 1) * 0.7), child: duck),
+        ]),
       Drill.fly => GestureDetector(
           behavior: HitTestBehavior.opaque,
           onTapDown: (_) => _act(0),
           child: Stack(children: [
+            Positioned.fill(child: Scene('trees', offset: p * 150)),
+            // tường gỗ chừa hai cửa: trên = Đúng, dưới = Sai
+            for (final a in const [-1.0, 0.0, 1.0])
+              Align(alignment: Alignment(1 - p * 1.6, a), child: gameImg('plank', w: 36, h: 36)),
             Align(alignment: Alignment(-0.6, y * 2 - 1), child: duck),
-            Align(alignment: Alignment(1 - p * 1.6, 0), child: Container(width: 14, height: 14, color: AppColors.streakShadow)),
-            Align(alignment: Alignment.topRight, child: Text(r.choices[0], style: style)),
-            Align(alignment: Alignment.bottomRight, child: Text(r.choices[1], style: style)),
-            if (!moving && !shown) Center(child: Text(_t('Tap to flap', 'Chạm để vỗ cánh'), style: style)),
+            for (var k = 0; k < 2; k++)
+              Align(
+                alignment: k == 0 ? const Alignment(1, -0.5) : const Alignment(1, 0.5),
+                child: Chip(label: Text(r.choices[k])),
+              ),
+            if (!moving && !shown) Align(alignment: Alignment.topCenter, child: Chip(label: Text(_t('Tap to flap', 'Chạm để vỗ cánh')))),
           ]),
         ),
-      // Leo: mỗi câu đúng leo cao thêm một nấc
-      Drill.climb => Align(alignment: Alignment(shown ? (pick == 0 ? -0.5 : 0.5) : 0, 1 - correct / 4), child: duck),
+      Drill.climb => Stack(children: [
+          Positioned.fill(child: Scene('hills')),
+          for (var k = 0; k < 6; k++)
+            Align(alignment: Alignment(k.isEven ? -0.5 : 0.5, 1 - k * 0.4), child: gameImg('plank', w: 44, h: 22)),
+          AnimatedAlign(
+              duration: const Duration(milliseconds: 350),
+              alignment: Alignment(shown ? (pick == 0 ? -0.5 : 0.5) : 0, 1 - correct / 4),
+              child: duck),
+        ]),
     };
     return Scaffold(
       appBar: AppBar(title: Text('${drillName(d)} ${i + 1}/${rounds.length}')),

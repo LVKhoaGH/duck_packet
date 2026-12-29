@@ -8,6 +8,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 
 import 'duck.dart';
+import 'duck_art.dart';
 import 'duck_league.dart';
 import 'i18n.dart' show AppLang;
 import 'models.dart';
@@ -122,9 +123,10 @@ class _DashState extends State<DashScreen> with SingleTickerProviderStateMixin {
                         behavior: HitTestBehavior.opaque,
                         onTapDown: (_) => _jump(),
                         child: Stack(children: [
-                          Positioned(left: 0, right: 0, bottom: ground - 4, child: Container(height: 4, color: AppColors.success)),
-                          Positioned(left: 40, bottom: ground + y, child: const DuckView(size: 56)),
-                          Positioned(left: x, bottom: ground, child: const Icon(Icons.grass_rounded, size: 34, color: AppColors.successShadow)),
+                          Positioned(left: 0, right: 0, top: 0, bottom: ground, child: Scene('hills', offset: -x * 0.2 + score * 100)),
+                          Positioned(left: 0, right: 0, bottom: 0, height: ground, child: strip('ground', -x)),
+                          Positioned(left: 40, bottom: ground + y, child: LiveDuck(air: y)),
+                          Positioned(left: x, bottom: ground, child: gameImg('cactus', w: 44, h: 44)),
                           if (!started) Center(child: Text(_t('Tap to jump', 'Chạm để nhảy'), style: _style)),
                         ]),
                       );
@@ -324,37 +326,53 @@ class _GridState extends ConsumerState<GridGameScreen> {
                   padding: const EdgeInsets.all(12),
                   child: Column(children: [
                     Text(_t('Lives $lives · swipe or arrow keys', 'Mạng $lives · vuốt hoặc phím mũi tên'), style: _style),
-                    Expanded(
-                      flex: 2,
-                      child: ListView(children: [
+                    ConstrainedBox(
+                      constraints: const BoxConstraints(maxHeight: 170),
+                      child: ListView(shrinkWrap: true, children: [
                         Text(v.prompt, style: _style),
                         for (var k = 0; k < opts.length; k++) Text('${'ABCD'[k]}. ${opts[k]}', style: _style.copyWith(color: AppColors.sub)),
                       ]),
                     ),
                     Expanded(
-                      flex: 3,
                       child: Center(
                         child: AspectRatio(
                           aspectRatio: 1,
                           child: LayoutBuilder(builder: (context, c) {
                             final s = c.maxWidth / _n;
                             return Container(
-                              color: AppColors.tint,
+                              color: const Color(0xFFBDE8A0),
                               child: Stack(children: [
                                 if (widget.maze)
                                   for (var y = 0; y < _n; y++)
                                     for (var x = 0; x < _n; x++)
-                                      if (_maze[y][x] == '#') _cell(s, Point(x, y), Container(margin: const EdgeInsets.all(1), color: AppColors.successShadow)),
+                                      if (_maze[y][x] == '#') _cell(s, Point(x, y), Transform.scale(scale: 1.35, child: gameImg('bush'))),
                                 for (final e in eggs.entries)
                                   _cell(
                                       s,
                                       e.key,
-                                      CircleAvatar(
-                                          backgroundColor: AppColors.streak,
-                                          child: Text('ABCD'[e.value], style: const TextStyle(fontWeight: FontWeight.w700, color: Colors.white)))),
-                                for (final p in body.skip(1)) _cell(s, p, const Icon(Icons.circle, color: AppColors.streak)),
-                                _cell(s, body.first, DuckView(size: s)),
-                                if (widget.maze) _cell(s, fox, Icon(Icons.pets_rounded, size: s, color: stun > 0 ? AppColors.locked : AppColors.error)),
+                                      Stack(alignment: Alignment.center, children: [
+                                        Positioned.fill(child: Transform.scale(scale: 1.6, child: gameImg('coin'))),
+                                        Text('ABCD'[e.value], style: const TextStyle(fontWeight: FontWeight.w700, color: Colors.black)),
+                                      ])),
+                                for (var k = body.length - 1; k >= 0; k--)
+                                  AnimatedPositioned(
+                                    key: ValueKey('d$k'),
+                                    duration: const Duration(milliseconds: 300),
+                                    left: body[k].x * s,
+                                    top: body[k].y * s,
+                                    width: s,
+                                    height: s,
+                                    child: Center(child: LiveDuck(size: k == 0 ? s : s * 0.75, left: dir.x < 0)),
+                                  ),
+                                if (widget.maze)
+                                  AnimatedPositioned(
+                                    duration: const Duration(milliseconds: 300),
+                                    left: fox.x * s,
+                                    top: fox.y * s,
+                                    width: s,
+                                    height: s,
+                                    child: Opacity(opacity: stun > 0 ? 0.4 : 1, child: gameImg(ticks.isEven ? 'foe' : 'foe2')),
+                                  ),
                               ]),
                             );
                           }),

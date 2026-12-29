@@ -7,6 +7,7 @@ import 'package:hive_flutter/hive_flutter.dart';
 
 import 'bag.dart';
 import 'duck.dart';
+import 'duck_art.dart';
 import 'i18n.dart' show AppLang;
 import 'models.dart';
 import 'study.dart';
@@ -110,6 +111,7 @@ class _RunScreenState extends State<RunScreen> with SingleTickerProviderStateMix
   Duration _last = Duration.zero;
   double y = 0, vy = 0, next = 1, width = 400;
   final obstacles = <double>[];
+  double run = 0;
   int lives = 3, passed = 0, gate = 0, correct = 0, dodged = 0;
   bool started = false, asking = false, over = false;
 
@@ -139,6 +141,7 @@ class _RunScreenState extends State<RunScreen> with SingleTickerProviderStateMix
         next = 1.2 + _rnd.nextDouble() * 0.8;
       }
       final speed = 220.0 + gate * 30;
+      run += speed * dt;
       var hit = false;
       for (var i = 0; i < obstacles.length; i++) {
         obstacles[i] -= speed * dt;
@@ -222,20 +225,12 @@ class _RunScreenState extends State<RunScreen> with SingleTickerProviderStateMix
                       behavior: HitTestBehavior.opaque,
                       onTapDown: (_) => _jump(),
                       child: Stack(children: [
+                        Positioned(left: 0, right: 0, top: 0, bottom: ground, child: Scene('trees', offset: run * 0.3)),
+                        Positioned(left: 0, right: 0, bottom: 0, height: ground, child: strip('ground', run)),
                         Positioned(left: 16, top: 16, child: Text(_t('Lives $lives', 'Mạng $lives'), style: style)),
                         Positioned(right: 16, top: 16, child: Text(_t('Gate ${gate + 1}/$gates', 'Cổng ${gate + 1}/$gates'), style: style)),
-                        Positioned(left: 0, right: 0, bottom: ground - 4, child: Container(height: 4, color: AppColors.success)),
-                        Positioned(left: 40, bottom: ground + y, child: const DuckView(size: 56)),
-                        for (final x in obstacles)
-                          Positioned(
-                            left: x,
-                            bottom: ground,
-                            child: Container(
-                              width: 24,
-                              height: 36,
-                              decoration: BoxDecoration(color: AppColors.streakShadow, borderRadius: BorderRadius.circular(8)),
-                            ),
-                          ),
+                        Positioned(left: 40, bottom: ground + y, child: LiveDuck(air: y)),
+                        for (final x in obstacles) Positioned(left: x - 8, bottom: ground, child: gameImg('rock', w: 42, h: 42)),
                         if (!started) Center(child: Text(_t('Tap to jump', 'Chạm để nhảy'), style: style)),
                       ]),
                     );

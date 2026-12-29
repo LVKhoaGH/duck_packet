@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'duck.dart';
+import 'duck_art.dart';
 import 'duck_arcade.dart';
 import 'duck_cups.dart';
 import 'duck_drills.dart';
@@ -22,6 +23,7 @@ class GameTab extends ConsumerStatefulWidget {
 }
 
 class _GameTabState extends ConsumerState<GameTab> {
+  bool league = false;
   String _t(String en, String vi) => AppLang.vi ? vi : en;
 
   Future<void> _open(Widget page) async {
@@ -39,8 +41,57 @@ class _GameTabState extends ConsumerState<GameTab> {
     final cups = lg.keys.where((k) => k.startsWith('cup:$track:')).length;
     final title = TextStyle(fontSize: 26, fontWeight: FontWeight.w700, color: AppColors.ink);
     final body = TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: AppColors.sub);
+    Widget card(String name, String pic, String sub, VoidCallback? onTap) => GestureDetector(
+          onTap: onTap,
+          child: Container(
+            clipBehavior: Clip.antiAlias,
+            decoration: duoCard(border: AppColors.line),
+            child: Column(children: [
+              Expanded(
+                child: Stack(children: [
+                  const Positioned.fill(child: Scene('trees')),
+                  Align(alignment: const Alignment(-0.4, 0.8), child: const LiveDuck(size: 60)),
+                  Align(alignment: const Alignment(0.6, 0.8), child: gameImg(pic, w: 46, h: 46)),
+                ]),
+              ),
+              Padding(
+                padding: const EdgeInsets.all(8),
+                child: Column(children: [
+                  Text(name, style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.ink)),
+                  Text(sub, style: body),
+                ]),
+              ),
+            ]),
+          ),
+        );
+    if (!league) {
+      final can = ready && lg['energy']! > 0;
+      String best(String id) => _t('Best ${arcadeBest(id)}', 'Kỷ lục ${arcadeBest(id)}');
+      return ListView(padding: const EdgeInsets.fromLTRB(16, 16, 16, 90), children: [
+        Text('Game', style: title),
+        Text(_t('Energy ${lg['energy']}/$kMaxEnergy', 'Năng lượng ${lg['energy']}/$kMaxEnergy'), style: body),
+        const SizedBox(height: 12),
+        GridView.count(
+          crossAxisCount: 2,
+          shrinkWrap: true,
+          physics: const NeverScrollableScrollPhysics(),
+          mainAxisSpacing: 14,
+          crossAxisSpacing: 14,
+          childAspectRatio: 0.85,
+          children: [
+            card('Duck League', 'flag', _t('Train and race', 'Luyện và đua'), () => setState(() => league = true)),
+            card('Duck Dash', 'cactus', best('dash'), can ? () => _open(DashScreen(questions: qs)) : null),
+            card('Duckling Line', 'coin', best('line'), can ? () => _open(GridGameScreen(maze: false, questions: qs)) : null),
+            card('Reed Maze', 'foe', best('maze'), can ? () => _open(GridGameScreen(maze: true, questions: qs)) : null),
+          ],
+        ),
+      ]);
+    }
     return ListView(padding: const EdgeInsets.fromLTRB(16, 16, 16, 32), children: [
-      Text('Duck League', style: title),
+      Row(children: [
+        IconButton(icon: const Icon(Icons.arrow_back_rounded), onPressed: () => setState(() => league = false)),
+        Text('Duck League', style: title),
+      ]),
       const SizedBox(height: 12),
       const Center(child: DuckView(size: 130, mood: DuckMood.determined)),
       const SizedBox(height: 16),
@@ -69,17 +120,6 @@ class _GameTabState extends ConsumerState<GameTab> {
         onPressed: ready && course != null ? () => _open(CupsScreen(course: course, track: track)) : null,
       ),
       const SizedBox(height: 16),
-      for (final (id, name) in const [('dash', 'Duck Dash'), ('line', 'Duckling Line'), ('maze', 'Reed Maze')])
-        Padding(
-          padding: const EdgeInsets.only(bottom: 12),
-          child: Button3D(
-            label: '$name · ${_t('best', 'kỷ lục')} ${arcadeBest(id)}',
-            color: AppColors.secondary,
-            onPressed: ready && lg['energy']! > 0
-                ? () => _open(id == 'dash' ? DashScreen(questions: qs) : GridGameScreen(maze: id == 'maze', questions: qs))
-                : null,
-          ),
-        ),
       for (final d in Drill.values)
         Padding(
           padding: const EdgeInsets.only(bottom: 12),

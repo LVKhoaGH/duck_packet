@@ -4,11 +4,11 @@ import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import 'duck.dart';
 import 'duck_art.dart';
 import 'duck_league.dart';
 import 'i18n.dart' show AppLang;
 import 'models.dart';
+import 'sfx.dart';
 import 'study.dart';
 import 'theme.dart';
 
@@ -112,6 +112,7 @@ class _DrillState extends ConsumerState<DrillScreen> with SingleTickerProviderSt
     shown = true;
     if (d == Drill.fly) pick = y < 0.5 ? 0 : 1;
     final r = rounds[i];
+    Sfx.play(pick == r.right ? 'correct' : 'wrong');
     if (pick == r.right) {
       correct++;
     } else {
@@ -174,7 +175,7 @@ class _DrillState extends ConsumerState<DrillScreen> with SingleTickerProviderSt
           child: Padding(
             padding: const EdgeInsets.all(24),
             child: Column(mainAxisSize: MainAxisSize.min, children: [
-              DuckView(size: 130, mood: correct > 0 ? DuckMood.cheer : DuckMood.sad),
+              LiveDuck(size: 140, act: correct > 0 ? 'cheer' : 'cry'),
               const SizedBox(height: 12),
               Text('${drillName(d)} +$correct', style: style),
               const SizedBox(height: 16),
@@ -185,7 +186,10 @@ class _DrillState extends ConsumerState<DrillScreen> with SingleTickerProviderSt
       );
     }
     final r = rounds[i];
-    final duck = LiveDuck(size: 52, air: d == Drill.fly ? (vy < 0 ? 1 : -1) : 0, left: d == Drill.climb && pick == 0);
+    final duck = LiveDuck(
+        size: 56,
+        act: shown ? (pick == r.right ? 'cheer' : 'cry') : d.name == 'swim' ? 'swim' : d.name == 'fly' ? 'fly' : 'climb',
+        left: d == Drill.climb && pick == 0);
     final Widget stage = switch (d) {
       Drill.swim => Stack(children: [
           Positioned.fill(child: Container(color: const Color(0xFF7FD0FF))),

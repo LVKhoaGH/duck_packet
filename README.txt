@@ -1,2 +1,2 @@
-duckpacket_v36 (gom v31-v36)
-Giai nen de len duck_packet/. Hinh pixel: Kenney (CC0). Khong sua pubspec, khong xoa file. Chua bien dich.
+duckpacket_v37 (gom v31-v37)
+Giai nen de len duck_packet/. Vit pixel moi: assets/mascot/hero_*.png. Khong sua pubspec, khong xoa file. Chua bien dich.

@@ -1,7 +1,6 @@
 // duck_art.dart  Hình game (Kenney, CC0) và vịt chuyển động.
 import 'dart:math';
 import 'package:flutter/material.dart';
-import 'duck.dart';
 
 Widget gameImg(String n, {double? w, double? h}) =>
     Image.asset('assets/mascot/game_$n.png', width: w, height: h, fit: BoxFit.contain, filterQuality: FilterQuality.none);
@@ -30,17 +29,20 @@ Widget strip(String name, double offset) => ClipRect(
       ]),
     );
 
-/// Vịt nhún, lắc khi đi; [air] > 0 thì vươn người và nghiêng.
+const _frames = {'idle': 8, 'run': 4, 'jump': 2, 'fall': 2, 'hit': 2, 'cheer': 4, 'cry': 4, 'sleep': 4, 'swim': 4, 'fly': 4, 'climb': 4};
+
+/// Vịt pixel của game, chạy theo khung hình.
 class LiveDuck extends StatefulWidget {
-  final double size, air;
+  final double size;
+  final String act;
   final bool left;
-  const LiveDuck({super.key, this.size = 56, this.air = 0, this.left = false});
+  const LiveDuck({super.key, this.size = 56, this.act = 'idle', this.left = false});
   @override
   State<LiveDuck> createState() => _LiveDuckState();
 }
 
 class _LiveDuckState extends State<LiveDuck> with SingleTickerProviderStateMixin {
-  late final AnimationController c = AnimationController(vsync: this, duration: const Duration(milliseconds: 360))..repeat();
+  late final AnimationController c = AnimationController(vsync: this, duration: const Duration(milliseconds: 960))..repeat();
   @override
   void dispose() {
     c.dispose();
@@ -50,23 +52,14 @@ class _LiveDuckState extends State<LiveDuck> with SingleTickerProviderStateMixin
   @override
   Widget build(BuildContext context) => AnimatedBuilder(
         animation: c,
-        child: DuckView(size: widget.size),
-        builder: (_, duck) {
-          final w = sin(c.value * 2 * pi);
-          final air = widget.air != 0;
-          final sy = air ? 1.1 : 1 + 0.07 * w.abs() - 0.04;
-          return Transform.translate(
-            offset: Offset(0, air ? 0 : -w.abs() * widget.size * 0.1),
-            child: Transform.rotate(
-              angle: air ? (widget.left ? 0.22 : -0.22) : w * 0.12,
-              alignment: Alignment.bottomCenter,
-              child: Transform.scale(
-                scaleX: (widget.left ? -1 : 1) * (2 - sy),
-                scaleY: sy,
-                alignment: Alignment.bottomCenter,
-                child: duck,
-              ),
-            ),
+        builder: (_, __) {
+          final i = (c.value * 8).floor() % _frames[widget.act]!;
+          return Transform.scale(
+            scaleX: widget.left ? -1.15 : 1.15,
+            scaleY: 1.15,
+            alignment: Alignment.bottomCenter,
+            child: Image.asset('assets/mascot/hero_${widget.act}_$i.png',
+                width: widget.size, height: widget.size * 52 / 48, gaplessPlayback: true, filterQuality: FilterQuality.none),
           );
         },
       );

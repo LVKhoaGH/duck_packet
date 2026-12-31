@@ -2,7 +2,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import 'duck.dart';
 import 'duck_art.dart';
 import 'duck_arcade.dart';
 import 'duck_cups.dart';
@@ -93,7 +92,7 @@ class _GameTabState extends ConsumerState<GameTab> {
         Text('Duck League', style: title),
       ]),
       const SizedBox(height: 12),
-      const Center(child: DuckView(size: 130, mood: DuckMood.determined)),
+      const Center(child: LiveDuck(size: 130, act: 'cheer')),
       const SizedBox(height: 16),
       Container(
         padding: const EdgeInsets.all(14),

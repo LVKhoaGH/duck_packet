@@ -7,11 +7,11 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 
-import 'duck.dart';
 import 'duck_art.dart';
 import 'duck_league.dart';
 import 'i18n.dart' show AppLang;
 import 'models.dart';
+import 'sfx.dart';
 import 'study.dart';
 import 'theme.dart';
 
@@ -29,7 +29,7 @@ Widget _end(BuildContext context, int score) => Center(
       child: Padding(
         padding: const EdgeInsets.all(24),
         child: Column(mainAxisSize: MainAxisSize.min, children: [
-          DuckView(size: 130, mood: score > 0 ? DuckMood.cheer : DuckMood.sad),
+          LiveDuck(size: 140, act: score > 0 ? 'cheer' : 'cry'),
           Text(_t('Score $score', 'Điểm $score'), style: _style.copyWith(fontSize: 22)),
           const SizedBox(height: 16),
           Button3D(label: _t('Done', 'Xong'), onPressed: () => Navigator.pop(context)),
@@ -77,6 +77,7 @@ class _DashState extends State<DashScreen> with SingleTickerProviderStateMixin {
       x -= (220 + min(score, 40) * 6) * dt;
       if (x < 84 && x + 24 > 52 && y < 30) {
         asking = true;
+        Sfx.play('wrong');
       } else if (x < -24) {
         score++;
         x = width + Random().nextInt(160);
@@ -87,7 +88,10 @@ class _DashState extends State<DashScreen> with SingleTickerProviderStateMixin {
   void _jump() {
     if (asking || over) return;
     started = true;
-    if (y == 0) vy = 520;
+    if (y == 0) {
+      vy = 520;
+      Sfx.play('tap');
+    }
   }
 
   void _answered(bool ok) => setState(() {
@@ -125,7 +129,7 @@ class _DashState extends State<DashScreen> with SingleTickerProviderStateMixin {
                         child: Stack(children: [
                           Positioned(left: 0, right: 0, top: 0, bottom: ground, child: Scene('hills', offset: -x * 0.2 + score * 100)),
                           Positioned(left: 0, right: 0, bottom: 0, height: ground, child: strip('ground', -x)),
-                          Positioned(left: 40, bottom: ground + y, child: LiveDuck(air: y)),
+                          Positioned(left: 40, bottom: ground + y, child: LiveDuck(act: !started ? (revives == 0 ? 'sleep' : 'idle') : y == 0 ? 'run' : vy > 0 ? 'jump' : 'fall')),
                           Positioned(left: x, bottom: ground, child: gameImg('cactus', w: 44, h: 44)),
                           if (!started) Center(child: Text(_t('Tap to jump', 'Chạm để nhảy'), style: _style)),
                         ]),
@@ -214,6 +218,7 @@ class _GridState extends ConsumerState<GridGameScreen> {
   }
 
   void _lose() {
+    Sfx.play('wrong');
     lives--;
     if (lives <= 0) {
       over = true;
@@ -238,6 +243,7 @@ class _GridState extends ConsumerState<GridGameScreen> {
         if (egg != null) {
           if (opts[egg] == v.correctAnswer) {
             score++;
+            Sfx.play('correct');
             if (!widget.maze) keep++;
             stun = 10;
           } else {
@@ -362,7 +368,7 @@ class _GridState extends ConsumerState<GridGameScreen> {
                                     top: body[k].y * s,
                                     width: s,
                                     height: s,
-                                    child: Center(child: LiveDuck(size: k == 0 ? s : s * 0.75, left: dir.x < 0)),
+                                    child: Center(child: LiveDuck(size: k == 0 ? s : s * 0.7, left: dir.x < 0, act: dir == const Point(0, 0) ? 'idle' : 'run')),
                                   ),
                                 if (widget.maze)
                                   AnimatedPositioned(

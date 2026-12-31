@@ -6,10 +6,10 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 
 import 'bag.dart';
-import 'duck.dart';
 import 'duck_art.dart';
 import 'i18n.dart' show AppLang;
 import 'models.dart';
+import 'sfx.dart';
 import 'study.dart';
 import 'theme.dart';
 
@@ -64,6 +64,7 @@ class LeagueQuizState extends ConsumerState<LeagueQuiz> {
   void _pick(String o) {
     if (picked != null) return;
     setState(() => picked = o);
+    Sfx.play(o == v.correctAnswer ? 'correct' : 'wrong');
     if (o != v.correctAnswer) ref.read(studyProvider.notifier).record(qidOf(widget.q), false);
   }
 
@@ -111,7 +112,7 @@ class _RunScreenState extends State<RunScreen> with SingleTickerProviderStateMix
   Duration _last = Duration.zero;
   double y = 0, vy = 0, next = 1, width = 400;
   final obstacles = <double>[];
-  double run = 0;
+  double run = 0, hurt = 0;
   int lives = 3, passed = 0, gate = 0, correct = 0, dodged = 0;
   bool started = false, asking = false, over = false;
 
@@ -142,6 +143,7 @@ class _RunScreenState extends State<RunScreen> with SingleTickerProviderStateMix
       }
       final speed = 220.0 + gate * 30;
       run += speed * dt;
+      hurt = max(0.0, hurt - dt);
       var hit = false;
       for (var i = 0; i < obstacles.length; i++) {
         obstacles[i] -= speed * dt;
@@ -150,6 +152,8 @@ class _RunScreenState extends State<RunScreen> with SingleTickerProviderStateMix
           hit = true;
           lives--;
           passed++;
+          hurt = 0.5;
+          Sfx.play('wrong');
         }
       }
       obstacles.removeWhere((x) {
@@ -194,7 +198,10 @@ class _RunScreenState extends State<RunScreen> with SingleTickerProviderStateMix
   void _jump() {
     if (over || asking) return;
     started = true;
-    if (y == 0) vy = 520;
+    if (y == 0) {
+      vy = 520;
+      Sfx.play('tap');
+    }
   }
 
   @override
@@ -210,7 +217,7 @@ class _RunScreenState extends State<RunScreen> with SingleTickerProviderStateMix
                     child: Padding(
                       padding: const EdgeInsets.all(24),
                       child: Column(mainAxisSize: MainAxisSize.min, children: [
-                        DuckView(size: 130, mood: gain > 0 ? DuckMood.cheer : DuckMood.sad),
+                        LiveDuck(size: 140, act: gain > 0 ? 'cheer' : 'cry'),
                         const SizedBox(height: 12),
                         Text(_t('Running +$gain', 'Chỉ số chạy +$gain'), style: style),
                         const SizedBox(height: 16),
@@ -229,7 +236,7 @@ class _RunScreenState extends State<RunScreen> with SingleTickerProviderStateMix
                         Positioned(left: 0, right: 0, bottom: 0, height: ground, child: strip('ground', run)),
                         Positioned(left: 16, top: 16, child: Text(_t('Lives $lives', 'Mạng $lives'), style: style)),
                         Positioned(right: 16, top: 16, child: Text(_t('Gate ${gate + 1}/$gates', 'Cổng ${gate + 1}/$gates'), style: style)),
-                        Positioned(left: 40, bottom: ground + y, child: LiveDuck(air: y)),
+                        Positioned(left: 40, bottom: ground + y, child: LiveDuck(act: hurt > 0 ? 'hit' : !started ? 'idle' : y == 0 ? 'run' : vy > 0 ? 'jump' : 'fall')),
                         for (final x in obstacles) Positioned(left: x - 8, bottom: ground, child: gameImg('rock', w: 42, h: 42)),
                         if (!started) Center(child: Text(_t('Tap to jump', 'Chạm để nhảy'), style: style)),
                       ]),
@@ -293,7 +300,7 @@ class _RaceScreenState extends ConsumerState<RaceScreen> {
             Padding(
               padding: const EdgeInsets.fromLTRB(16, 12, 16, 0),
               child: Column(children: [
-                _lane(_t('You', 'Bạn'), me, const DuckView(size: 48)),
+                _lane(_t('You', 'Bạn'), me, LiveDuck(size: 48, act: step < total ? 'run' : me > rival ? 'cheer' : 'cry')),
                 const SizedBox(height: 8),
                 _lane(_t('Rival', 'Đối thủ'), rival, gameImg('rival', w: 48, h: 48)),
               ]),

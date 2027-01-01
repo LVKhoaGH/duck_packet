@@ -97,19 +97,6 @@ final trackProvider = NotifierProvider<TrackNotifier, String>(TrackNotifier.new)
 class Bundled {
   static final Map<String, Course> byTrack = {};
 
-  /// Tạm thời: ảnh DCCOR tải từ GitHub (cần mạng).
-  static void _remoteImages(dynamic v) {
-    if (v is Map) {
-      final img = v['image'];
-      if (img is String && !img.startsWith('http')) {
-        v['image'] = 'https://raw.githubusercontent.com/LVKhoaGH/duck_packet/main/assets/courses/dccor/images/${img.split('/').last}';
-      }
-      v.values.forEach(_remoteImages);
-    } else if (v is List) {
-      v.forEach(_remoteImages);
-    }
-  }
-
   static Future<void> load() async {
     try {
       final manifest = await AssetManifest.loadFromAssetBundle(rootBundle);
@@ -125,7 +112,6 @@ class Bundled {
           try {
             final j = jsonDecode(await rootBundle.loadString(f));
             if (j is! Map) continue;
-            if (t.id == 'dccor') _remoteImages(j);
             final c = Course.fromJson(Map<String, dynamic>.from(j));
             if (title.isEmpty) title = c.title;
             chapters.addAll(c.chapters);

@@ -185,7 +185,7 @@ class _CourseImageState extends ConsumerState<CourseImage> {
         }
         final b = s.data;
         if (b != null) return _frame(() => _mem(b, src), src);
-        if (id == 'encor' || id == 'ccba') return _frame(() => _asset(id, src), src);
+        if (id == 'encor' || id == 'ccba' || id == 'dccor') return _frame(() => _asset(id, src), src);
         return _missing('Image not found: $src (course: $id)\nImport the .zip (JSON + images) again, or the image files together with the JSON.');
       },
     );

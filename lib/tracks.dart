@@ -44,7 +44,15 @@ const kCcbaExam = ExamProfile(
   types: {'multiple_choice'},
 );
 
-ExamProfile examProfileFor(String track) => track == 'ccba' ? kCcbaExam : kEncorExam;
+/// DCCOR 350-601 v1.2: 120 phút. Thứ tự: 1 Network, 2 Compute, 3 Storage, 4 Automation, 5 Security.
+const kDccorExam = ExamProfile(
+  questions: 100,
+  minutes: 120,
+  pass: 82.5,
+  weights: {1: 25, 2: 25, 3: 20, 4: 15, 5: 15},
+);
+
+ExamProfile examProfileFor(String track) => track == 'ccba' ? kCcbaExam : (track == 'dccor' ? kDccorExam : kEncorExam);
 
 // ───────────────────────── track list ─────────────────────────
 class Track {
@@ -60,6 +68,7 @@ class Track {
 const kTracks = [
   Track('encor', 'CCNP ENCOR', 'Cisco 350-401 · Enterprise Core', Icons.router_rounded, AppColors.primary, AppColors.primaryShadow, true),
   Track('ccba', 'CCBA', 'IIBA · Business Analysis (BABOK)', Icons.business_center_rounded, AppColors.success, AppColors.successShadow, true),
+  Track('dccor', 'CCNP DCCOR', 'Cisco 350-601 · Data Center Core', Icons.dns_rounded, Color(0xFF7B61FF), Color(0xFF5A43C9), true),
   Track(kTrackCustom, 'Custom', 'Import your own JSON files', Icons.edit_note_rounded, AppColors.streak, AppColors.streakShadow, false),
 ];
 
@@ -88,6 +97,19 @@ final trackProvider = NotifierProvider<TrackNotifier, String>(TrackNotifier.new)
 class Bundled {
   static final Map<String, Course> byTrack = {};
 
+  /// Tạm thời: ảnh DCCOR tải từ GitHub (cần mạng).
+  static void _remoteImages(dynamic v) {
+    if (v is Map) {
+      final img = v['image'];
+      if (img is String && !img.startsWith('http')) {
+        v['image'] = 'https://raw.githubusercontent.com/LVKhoaGH/duck_packet/main/assets/courses/dccor/images/${img.split('/').last}';
+      }
+      v.values.forEach(_remoteImages);
+    } else if (v is List) {
+      v.forEach(_remoteImages);
+    }
+  }
+
   static Future<void> load() async {
     try {
       final manifest = await AssetManifest.loadFromAssetBundle(rootBundle);
@@ -103,6 +125,7 @@ class Bundled {
           try {
             final j = jsonDecode(await rootBundle.loadString(f));
             if (j is! Map) continue;
+            if (t.id == 'dccor') _remoteImages(j);
             final c = Course.fromJson(Map<String, dynamic>.from(j));
             if (title.isEmpty) title = c.title;
             chapters.addAll(c.chapters);
@@ -137,6 +160,7 @@ Course? combineCourses(Course? base, Course? user) {
 String trackLabel(String id, List<UserCourse> users) {
   if (id == 'encor') return 'ENCOR';
   if (id == 'ccba') return 'CCBA';
+  if (id == 'dccor') return 'DCCOR';
   for (final c in users) {
     if (c.id == id) return c.name;
   }

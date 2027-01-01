@@ -24,6 +24,8 @@ const kCcbaNames = {
 /// BABOK v3: chương 3..8 là 6 knowledge area (nhận diện theo chapter_id dạng "babok_ch03").
 const kBabokKa = {3: 'BAPM', 4: 'EC', 5: 'RLCM', 6: 'SA', 7: 'RADD', 8: 'SE'};
 
+const kDccorNames = {1: 'Network', 2: 'Compute', 3: 'Storage Network', 4: 'Automation & AI', 5: 'Security'};
+
 const kDomainNames = {
   1: 'Architecture',
   2: 'Virtualization',
@@ -220,6 +222,17 @@ List<DomainStat> domainStats(Course c) {
   final reCode = RegExp(r'^\s*(RADD|EC|RLCM|BAPM|SA|SE)\b');
   final reBabok = RegExp(r'babok_ch0*(\d+)', caseSensitive: false);
   for (final ch in c.chapters) {
+    final dc = RegExp(r'^dccor_ch0*(\d+)').firstMatch(ch.id);
+    if (dc != null) {
+      // chia theo Part của sách: 1-7 Network, 8-11 Storage, 12-15 Compute, 16-17 Automation, 18-20 Security
+      final n = int.parse(dc.group(1)!);
+      final o = n <= 7 ? 1 : n <= 11 ? 3 : n <= 15 ? 2 : n <= 17 ? 4 : n <= 20 ? 5 : 99;
+      final g = groups.putIfAbsent('dc$o', () => DomainStat(kDccorNames[o] ?? 'Review', o));
+      for (final node in ch.nodes) {
+        g.qs.addAll(node.questions);
+      }
+      continue;
+    }
     final m = re.firstMatch(ch.title);
     final mc = m == null ? reCode.firstMatch(ch.title) : null;
     var code = mc?.group(1) ?? '';

@@ -35,6 +35,8 @@ flutter:
     - assets/courses/encor/images/
     - assets/courses/ccba/
     - assets/courses/ccba/images/
+    - assets/courses/dccor/
+    - assets/courses/dccor/images/
   fonts:
     - family: Nunito
       fonts:
